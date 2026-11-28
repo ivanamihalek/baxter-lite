@@ -1,0 +1,66 @@
+{
+ "rcsb_id": "5FGW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Extracellular streptodornase D",
+  "pdbx_mutation": "H188G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 262
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q675N6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q675N6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 1314,
+   "rcsb_gene_name": [
+    {
+     "value": "sda1"
+    },
+    {
+     "value": "sdaD2"
+    },
+    {
+     "value": "HKU360_01468"
+    },
+    {
+     "value": "SD90_06600"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Extracellular streptodornase D"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sda1"
+       },
+       {
+        "type": "ORF",
+        "value": "SP119_1411"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

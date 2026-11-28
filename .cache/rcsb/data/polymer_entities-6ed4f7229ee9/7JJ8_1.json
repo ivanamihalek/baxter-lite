@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7JJ8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Zinc-binding lipoprotein AdcA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 299
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8CWN2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8CWN2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae (strain ATCC BAA-255 / R6)",
+   "ncbi_taxonomy_id": 171101,
+   "rcsb_gene_name": [
+    {
+     "value": "adcA"
+    },
+    {
+     "value": "spr1975"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Zinc-binding lipoprotein AdcA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "adcA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "spr1975"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "rcsb_id": "1L2W",
+ "struct": {
+  "title": "Crystal Structure of the Yersinia Virulence Effector YopE Chaperone-binding Domain in Complex with its Secretion Chaperone, SycE"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CHAPERONE",
+  "text": "CHAPERONE AND VIRULENCE PROTEIN, CHAPERONE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.0
+  ],
+  "deposited_polymer_entity_instance_count": 12
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 69
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Outer membrane virulence protein yopE"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 123
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "YopE regulator"
+   }
+  }
+ ]
+}

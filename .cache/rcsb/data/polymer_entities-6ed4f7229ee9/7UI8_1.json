@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7UI8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Split ester bond-containing adhesin repeat domain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 128
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "S1N325"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "S1N325"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus columbae",
+   "ncbi_taxonomy_id": 1355,
+   "rcsb_gene_name": [
+    {
+     "value": "I568_02374"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "TQXA domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "I568_02374"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

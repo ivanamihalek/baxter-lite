@@ -1,0 +1,119 @@
+{
+ "rcsb_id": "4RDC",
+ "struct": {
+  "title": "The crystal structure of a solute-binding protein (N280D mutant) from Anabaena variabilis ATCC 29413 in complex with proline"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSPORT PROTEIN",
+  "text": "structural genomics, PSI-Biology, protein structure initiative, midwest center for structural genomics, MCSG, TRANSPORT PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.198
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "PRO",
+     "name": "PROLINE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MG",
+     "name": "MAGNESIUM ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GOL",
+     "name": "GLYCEROL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "FMT",
+     "name": "FORMIC ACID"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 395
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Amino acid/amide ABC transporter substrate-binding protein, HAAT family"
+   }
+  }
+ ]
+}

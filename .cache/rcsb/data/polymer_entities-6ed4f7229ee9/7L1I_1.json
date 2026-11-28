@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "7L1I_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MarR family multidrug resistance pump transcriptional regulator",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 179
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0D5YII6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0D5YII6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "marR_1"
+    },
+    {
+     "value": "NCTC13305_00397"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transcriptional regulator, MarR-family"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ABUW_1856"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

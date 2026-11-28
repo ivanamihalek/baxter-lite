@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3ZSC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PECTATE TRISACCHARIDE-LYASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 340
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9WYR4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WYR4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "THERMOTOGA MARITIMA",
+   "ncbi_taxonomy_id": 2336,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectate trisaccharide-lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pelA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0433"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

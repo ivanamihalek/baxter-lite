@@ -1,0 +1,112 @@
+{
+ "rcsb_id": "9G2A",
+ "struct": {
+  "title": "Staphylococcus aureus MazF in complex with nanobody 4"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Toxin-antotoxin system, Ribonuclease, nanobody, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.04659385326
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MPO",
+     "name": "3[N-MORPHOLINO]PROPANE SULFONIC ACID"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "EPE",
+     "name": "4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 133
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Endoribonuclease MazF"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 134
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Nanobody 4"
+   }
+  }
+ ]
+}

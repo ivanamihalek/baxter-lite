@@ -1,0 +1,106 @@
+{
+ "rcsb_id": "6XQR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 244
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6XEC0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6XEC0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "bla OXA-48"
+    },
+    {
+     "value": "bla_1"
+    },
+    {
+     "value": "bla_2"
+    },
+    {
+     "value": "bla_5"
+    },
+    {
+     "value": "blaOXA-48"
+    },
+    {
+     "value": "B6R99_29845"
+    },
+    {
+     "value": "GJD56_28020"
+    },
+    {
+     "value": "GJJ04_29145"
+    },
+    {
+     "value": "KPE71T_00045"
+    },
+    {
+     "value": "SAMEA3538918_02768"
+    },
+    {
+     "value": "SAMEA3538961_03054"
+    },
+    {
+     "value": "SAMEA3673128_05462"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase OXA-48"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "OXA-48"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla OXA-48"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-48"
+       },
+       {
+        "type": "ORF",
+        "value": "KPE71T_00045"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3727706_05517"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

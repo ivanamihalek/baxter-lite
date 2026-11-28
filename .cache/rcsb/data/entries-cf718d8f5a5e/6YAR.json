@@ -1,0 +1,112 @@
+{
+ "rcsb_id": "6YAR",
+ "struct": {
+  "title": "Crystal structure of a Selenium-derivatized complex of the bacterial cellulose secretion regulators BcsR and BcsQ, crystallized in the presence of AppCp"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "SIGNALING PROTEIN",
+  "text": "Bacterial biofilms, Bacterial cellulose, Bacterial secretion system, ATP binding protein, SIGNALING PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.9
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MG",
+     "name": "MAGNESIUM ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ATP",
+     "name": "ADENOSINE-5'-TRIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 62
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Bacterial cellulose secretion regulator BcsR"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 261
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Bacterial cellulose secretion regulator BcsQ"
+   }
+  }
+ ]
+}

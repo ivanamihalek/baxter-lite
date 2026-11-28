@@ -1,0 +1,181 @@
+{
+ "rcsb_id": "6GRI",
+ "struct": {
+  "title": "E. coli Microcin synthetase McbBCD complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "BIOSYNTHETIC PROTEIN",
+  "text": "microcin, DNA gyrase, heterocyclization, posttranslational modification, BIOSYNTHETIC PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.7
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ZN",
+     "name": "ZINC ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "SO4",
+     "name": "SULFATE ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "FMN",
+     "name": "FLAVIN MONONUCLEOTIDE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "CL",
+     "name": "CHLORIDE ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B2",
+      "C2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B2",
+      "C2",
+      "D2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "octameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 396
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Microcin B17-processing protein McbD"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 272
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Microcin B17-processing protein McbC"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 295
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Microcin B17-processing protein McbB"
+   }
+  }
+ ]
+}

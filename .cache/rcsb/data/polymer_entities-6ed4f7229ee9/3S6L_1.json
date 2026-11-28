@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3S6L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hep_Hag family",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 178
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3JFX2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3JFX2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei",
+   "ncbi_taxonomy_id": 320372,
+   "rcsb_gene_name": [
+    {
+     "value": "BURPS1710b_A2381"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hep_Hag family"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BURPS1710b_A2381"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

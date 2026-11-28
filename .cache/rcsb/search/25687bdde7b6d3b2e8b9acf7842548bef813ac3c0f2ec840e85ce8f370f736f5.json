@@ -1,0 +1,366 @@
+{
+ "request": {
+  "query": {
+   "type": "group",
+   "logical_operator": "and",
+   "nodes": [
+    {
+     "type": "group",
+     "logical_operator": "and",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "2"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_entity_polymer_type",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "Protein"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_sample_sequence_length",
+        "operator": "range",
+        "negation": false,
+        "value": {
+         "from": 100,
+         "to": 600,
+         "include_lower": true,
+         "include_upper": true
+        }
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.resolution_combined",
+        "operator": "less_or_equal",
+        "negation": false,
+        "value": 2.8
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "exptl.method",
+        "operator": "in",
+        "negation": false,
+        "value": [
+         "X-RAY DIFFRACTION",
+         "ELECTRON MICROSCOPY"
+        ]
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "UniProt"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "or",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 1
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 2
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "full_text",
+       "parameters": {
+        "value": "\"fluoroquinolone\""
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "and",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.type",
+          "operator": "in",
+          "negation": false,
+          "value": [
+           "GO",
+           "InterPro",
+           "Pfam"
+          ]
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.name",
+          "operator": "contains_phrase",
+          "negation": false,
+          "value": "fluoroquinolone"
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "return_type": "polymer_entity",
+  "rows": 400,
+  "sort": []
+ },
+ "total_count": 196,
+ "result_set": [
+  "2XTX_1",
+  "5BTA_1",
+  "5BTA_2",
+  "5BS8_1",
+  "5BS8_2",
+  "1V0C_1",
+  "2VQY_1",
+  "5BTC_2",
+  "5BTG_1",
+  "5BTI_1",
+  "5BTI_2",
+  "5BTC_1",
+  "5BTG_2",
+  "2BUE_1",
+  "5BTD_1",
+  "5BTD_2",
+  "5BTF_2",
+  "5BTL_2",
+  "5BTN_2",
+  "5BTN_1",
+  "5BTF_1",
+  "5BTL_1",
+  "6NLG_1",
+  "6NLF_1",
+  "6NLJ_1",
+  "6ZT4_1",
+  "6NLM_1",
+  "6NLN_1",
+  "6NLI_1",
+  "6NLK_1",
+  "6NLL_1",
+  "6ZT5_2",
+  "6ZT5_1",
+  "6GFM_1",
+  "8VTY_18",
+  "8VTY_21",
+  "8VTY_3",
+  "8VTY_35",
+  "8VTY_37",
+  "8VTY_40",
+  "8VTY_41",
+  "8VTY_42",
+  "8VTY_5",
+  "8VTY_8",
+  "8VTY_9",
+  "8VTY_11",
+  "8VTY_13",
+  "8VTY_14",
+  "8VTY_20",
+  "8VTY_33",
+  "8VTY_36",
+  "8VTY_39",
+  "8VTY_43",
+  "8VTY_48",
+  "8VTY_53",
+  "8VTY_7",
+  "8VTY_10",
+  "8VTY_12",
+  "8VTY_15",
+  "8VTY_16",
+  "8VTY_17",
+  "8VTY_34",
+  "8VTY_38",
+  "8VTY_4",
+  "8VTY_44",
+  "8VTY_51",
+  "8VTY_6",
+  "8VTU_10",
+  "8VTU_13",
+  "8VTU_16",
+  "8VTU_17",
+  "8VTU_21",
+  "8VTU_33",
+  "8VTU_35",
+  "8VTU_36",
+  "8VTU_40",
+  "8VTU_51",
+  "8VTU_7",
+  "8VTV_10",
+  "8VTV_11",
+  "8VTV_14",
+  "8VTV_17",
+  "8VTV_18",
+  "8VTV_21",
+  "8VTV_3",
+  "8VTV_33",
+  "8VTV_37",
+  "8VTV_39",
+  "8VTV_40",
+  "8VTV_41",
+  "8VTV_43",
+  "8VTV_44",
+  "8VTV_5",
+  "8VTV_51",
+  "8VTV_9",
+  "8VTW_10",
+  "8VTW_12",
+  "8VTW_15",
+  "8VTW_17",
+  "8VTW_21",
+  "8VTW_35",
+  "8VTW_36",
+  "8VTW_38",
+  "8VTW_39",
+  "8VTW_40",
+  "8VTW_42",
+  "8VTX_12",
+  "8VTX_3",
+  "8VTX_34",
+  "8VTX_38",
+  "8VTX_39",
+  "8VTX_40",
+  "8VTX_41",
+  "8VTX_5",
+  "8VTU_11",
+  "8VTU_14",
+  "8VTU_15",
+  "8VTU_37",
+  "8VTU_39",
+  "8VTU_4",
+  "8VTU_42",
+  "8VTU_43",
+  "8VTU_44",
+  "8VTU_5",
+  "8VTV_12",
+  "8VTV_13",
+  "8VTV_15",
+  "8VTV_16",
+  "8VTV_34",
+  "8VTV_36",
+  "8VTV_38",
+  "8VTV_7",
+  "8VTV_8",
+  "8VTW_20",
+  "8VTW_3",
+  "8VTW_34",
+  "8VTW_41",
+  "8VTW_53",
+  "8VTW_6",
+  "8VTW_7",
+  "8VTW_8",
+  "8VTX_11",
+  "8VTX_14",
+  "8VTX_17",
+  "8VTX_20",
+  "8VTX_33",
+  "8VTX_35",
+  "8VTX_37",
+  "8VTX_44",
+  "8VTX_8",
+  "8VTU_12",
+  "8VTU_18",
+  "8VTU_20",
+  "8VTU_3",
+  "8VTU_34",
+  "8VTU_38",
+  "8VTU_41",
+  "8VTU_48",
+  "8VTU_6",
+  "8VTU_8",
+  "8VTU_9",
+  "8VTV_20",
+  "8VTV_35",
+  "8VTV_4",
+  "8VTV_42",
+  "8VTV_48",
+  "8VTV_6",
+  "8VTW_11",
+  "8VTW_13",
+  "8VTW_14",
+  "8VTW_16",
+  "8VTW_18",
+  "8VTW_33",
+  "8VTW_37",
+  "8VTW_4",
+  "8VTW_43",
+  "8VTW_44",
+  "8VTW_48",
+  "8VTW_5",
+  "8VTW_51",
+  "8VTW_9",
+  "8VTX_10",
+  "8VTX_13",
+  "8VTX_15",
+  "8VTX_16",
+  "8VTX_18",
+  "8VTX_21",
+  "8VTX_36",
+  "8VTX_4",
+  "8VTX_42",
+  "8VTX_43",
+  "8VTX_48",
+  "8VTX_51",
+  "8VTX_6",
+  "8VTX_7",
+  "8VTX_9"
+ ]
+}

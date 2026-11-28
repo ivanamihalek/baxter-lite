@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8FEF_9",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ABC-transporter integral membrane protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 289
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "9",
+  "uniprot_ids": [
+   "A0QNR1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QNR1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis MC2 155",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fatty acid transport system permease protein YrbE1B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yrbE1B"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_0133"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

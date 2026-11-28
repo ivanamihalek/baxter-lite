@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1L9Y_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FEZ-1 b-lactamase",
+  "pdbx_mutation": "Y228A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9K578"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9K578"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Fluoribacter gormanii",
+   "ncbi_taxonomy_id": 464,
+   "rcsb_gene_name": [
+    {
+     "value": "blaFEZ-1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "FEZ-1 protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaFEZ-1"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC11401_02334"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

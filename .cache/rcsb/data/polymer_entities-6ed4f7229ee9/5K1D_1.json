@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5K1D_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 366
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q99QC1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q99QC1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacter aerogenes",
+   "ncbi_taxonomy_id": 548,
+   "rcsb_gene_name": [
+    {
+     "value": "blaCMY-10"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase CMY-10"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaCMY-10"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

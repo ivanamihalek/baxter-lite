@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "2C8F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MONO-ADP-RIBOSYLTRANSFERASE C3",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 211
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P15879"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P15879"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "CLOSTRIDIUM BOTULINUM",
+   "ncbi_taxonomy_id": 1491,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mono-ADP-ribosyltransferase C3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "C3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6IEY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Esterase",
+  "pdbx_mutation": "catalytic inactive mutant S156A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 317
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "I6N3G4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "I6N3G4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "uncultured bacterium",
+   "ncbi_taxonomy_id": 77133,
+   "rcsb_gene_name": [
+    {
+     "value": "estDL136"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Esterase EstDL136"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "estDL136"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

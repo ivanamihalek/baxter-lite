@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1KLL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "mitomycin-binding protein",
+  "pdbx_mutation": "L19M, L25M"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 130
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O05205"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O05205"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces lavendulae",
+   "ncbi_taxonomy_id": 1914,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mitomycin-binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mrd"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

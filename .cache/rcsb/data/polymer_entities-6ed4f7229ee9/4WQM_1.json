@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4WQM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toluene-4-monooxygenase electron transfer component",
+  "pdbx_mutation": "K270S K271S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 326
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q03304"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q03304"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas mendocina",
+   "ncbi_taxonomy_id": 300,
+   "rcsb_gene_name": [
+    {
+     "value": "tmoF"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toluene-4-monooxygenase system, ferredoxin--NAD(+) reductase component"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tmoF"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

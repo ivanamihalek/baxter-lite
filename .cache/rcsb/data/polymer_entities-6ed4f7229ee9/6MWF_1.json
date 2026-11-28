@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6MWF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3JRA0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3JRA0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei (strain 1710b)",
+   "ncbi_taxonomy_id": 320372,
+   "rcsb_gene_name": [
+    {
+     "value": "ispF"
+    },
+    {
+     "value": "BURPS1710b_2511"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ispF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BURPS1710b_2511"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

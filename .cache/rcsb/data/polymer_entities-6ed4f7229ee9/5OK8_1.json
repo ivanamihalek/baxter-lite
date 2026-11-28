@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5OK8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LPP20 lipoprotein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 175
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A0V1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A0V1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori (strain J99 / ATCC 700824)",
+   "ncbi_taxonomy_id": 85963,
+   "rcsb_gene_name": [
+    {
+     "value": "lpp20"
+    },
+    {
+     "value": "jhp_1349"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "LPP20 lipoprotein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lpp20"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "jhp_1349"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

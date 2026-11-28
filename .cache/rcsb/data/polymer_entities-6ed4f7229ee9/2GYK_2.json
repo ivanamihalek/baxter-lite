@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "2GYK_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Colicin-E9",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 134
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P09883"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09883"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "col"
+    },
+    {
+     "value": "cei"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Colicin-E9"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "col"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cei"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/CBN",
+ "body": {
+  "chem_comp": {
+   "formula": "C35 H37 Cl N2 O11",
+   "formula_weight": 697.128,
+   "id": "CBN",
+   "name": "CLOROBIOCIN",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2002-02-14T00:00:00.000+00:00",
+   "pdbx_modified_date": "2011-06-04T00:00:00.000+00:00",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "CBN",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "CBN",
+    "date": "2002-02-14T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "CBN",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "CBN",
+    "descriptor": "O=C(c1ccc(O)c(c1)C\\C=C(/C)C)NC4=C(O)c5ccc(OC3OC(C(OC)C(OC(=O)c2ccc(n2)C)C3O)(C)C)c(Cl)c5OC4=O",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "CO[C@@H]1[C@@H](OC(=O)c2[nH]c(C)cc2)[C@@H](O)[C@H](Oc3ccc4C(=C(NC(=O)c5ccc(O)c(CC=C(C)C)c5)C(=O)Oc4c3Cl)O)OC1(C)C",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "CO[CH]1[CH](OC(=O)c2[nH]c(C)cc2)[CH](O)[CH](Oc3ccc4C(=C(NC(=O)c5ccc(O)c(CC=C(C)C)c5)C(=O)Oc4c3Cl)O)OC1(C)C",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "Cc1ccc([nH]1)C(=O)O[C@H]2[C@H]([C@@H](OC([C@@H]2OC)(C)C)Oc3ccc4c(c3Cl)OC(=O)C(=C4O)NC(=O)c5ccc(c(c5)CC=C(C)C)O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "Cc1ccc([nH]1)C(=O)OC2C(C(OC(C2OC)(C)C)Oc3ccc4c(c3Cl)OC(=O)C(=C4O)NC(=O)c5ccc(c(c5)CC=C(C)C)O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "InChI=1S/C35H37ClN2O11/c1-16(2)7-9-18-15-19(10-13-22(18)39)31(42)38-25-26(40)20-11-14-23(24(36)28(20)47-33(25)44)46-34-27(41)29(30(45-6)35(4,5)49-34)48-32(43)21-12-8-17(3)37-21/h7-8,10-15,27,29-30,34,37,39-41H,9H2,1-6H3,(H,38,42)/t27-,29+,30-,34-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "CBN",
+    "descriptor": "FJAQNRBDVKIIKK-LFLQOBSNSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "CBN",
+    "identifier": "N-[8-chloro-7-({6-deoxy-5-methyl-4-O-methyl-3-O-[(5-methyl-1H-pyrrol-2-yl)carbonyl]-beta-D-gulopyranosyl}oxy)-4-hydroxy-2-oxo-2H-chromen-3-yl]-4-hydroxy-3-(3-methylbut-2-en-1-yl)benzamide",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "CBN",
+    "identifier": "[(3R,4S,5R,6S)-6-[8-chloro-4-hydroxy-3-[[4-hydroxy-3-(3-methylbut-2-enyl)phenyl]carbonylamino]-2-oxo-chromen-7-yl]oxy-5-hydroxy-3-methoxy-2,2-dimethyl-oxan-4-yl] 5-methyl-1H-pyrrole-2-carboxylate",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "CBN",
+   "drugbank_id": "DB03966",
+   "rcsb_id": "CBN"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C35H37ClN2O11/c1-16(2)7-9-18-15-19(10-13-22(18)39)31(42)38-25-26(40)20-11-14-23(24(36)28(20)47-33(25)44)46-34-27(41)29(30(45-6)35(4,5)49-34)48-32(43)21-12-8-17(3)37-21/h7-8,10-15,27,29-30,34,37,39-41H,9H2,1-6H3,(H,38,42)/t27-,29+,30-,34-/m1/s1",
+   "InChIKey": "FJAQNRBDVKIIKK-LFLQOBSNSA-N",
+   "SMILES": "Cc1ccc([nH]1)C(=O)OC2C(C(OC(C2OC)(C)C)Oc3ccc4c(c3Cl)OC(=O)C(=C4O)NC(=O)c5ccc(c(c5)CC=C(C)C)O)O",
+   "SMILES_stereo": "Cc1ccc([nH]1)C(=O)O[C@H]2[C@H]([C@@H](OC([C@@H]2OC)(C)C)Oc3ccc4c(c3Cl)OC(=O)C(=C4O)NC(=O)c5ccc(c(c5)CC=C(C)C)O)O",
+   "comp_id": "CBN"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 86,
+   "atom_count_chiral": 4,
+   "atom_count_heavy": 49,
+   "bond_count": 90,
+   "bond_count_aromatic": 22,
+   "comp_id": "CBN",
+   "initial_deposition_date": "2002-02-14T00:00:00.000+00:00",
+   "initial_release_date": "2002-06-19T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2011-06-04T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "CBN",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB03966",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "CBN",
+    "ordinal": 2,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "54706138",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "CBN",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "39868-96-7",
+    "resource_name": "CAS"
+   },
+   {
+    "comp_id": "CBN",
+    "ordinal": 4,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL303984",
+    "resource_name": "ChEMBL"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "CBN",
+    "name": "CLOROBIOCIN",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "CBN",
+    "name": "N-[8-chloro-7-({6-deoxy-5-methyl-4-O-methyl-3-O-[(5-methyl-1H-pyrrol-2-yl)carbonyl]-beta-D-gulopyranosyl}oxy)-4-hydroxy-2-oxo-2H-chromen-3-yl]-4-hydroxy-3-(3-methylbut-2-en-1-yl)benzamide",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "CBN",
+    "name": "[(3R,4S,5R,6S)-6-[8-chloro-4-hydroxy-3-[[4-hydroxy-3-(3-methylbut-2-enyl)phenyl]carbonylamino]-2-oxo-chromen-7-yl]oxy-5-hydroxy-3-methoxy-2,2-dimethyl-oxan-4-yl] 5-methyl-1H-pyrrole-2-carboxylate",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "CBN",
+    "name": "Chlorobiocin",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "CBN",
+    "name": "Clorobiocin",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "CBN",
+    "interaction_type": "target",
+    "name": "DNA topoisomerase 2-beta",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q02880",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "CBN",
+    "interaction_type": "target",
+    "name": "DNA topoisomerase 2-alpha",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P11388",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "CBN",
+    "interaction_type": "target",
+    "name": "DNA gyrase subunit B",
+    "ordinal": 3,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0AES6",
+    "reference_database_name": "UniProt"
+   }
+  ],
+  "rcsb_id": "CBN"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "6SUL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Phosphotransferase enzyme family protein, amicoumacin kinase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 335
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A8FAR5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8FAR5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus pumilus",
+   "ncbi_taxonomy_id": 1408,
+   "rcsb_gene_name": [
+    {
+     "value": "C6X97_15155"
+    },
+    {
+     "value": "EJB14_06995"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside phosphotransferase domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BPUM_0640"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

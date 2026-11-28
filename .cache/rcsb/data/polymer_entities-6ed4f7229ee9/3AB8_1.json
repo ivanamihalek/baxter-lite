@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3AB8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative uncharacterized protein TTHA0350",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 268
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5SLE3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5SLE3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": [
+    {
+     "value": "TTHA0350"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "UspA domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA0350"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

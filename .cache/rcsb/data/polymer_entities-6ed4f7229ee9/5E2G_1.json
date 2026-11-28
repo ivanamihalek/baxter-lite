@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5E2G_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 361
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B4EPS2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B4EPS2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia cenocepacia",
+   "ncbi_taxonomy_id": 216591,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    },
+    {
+     "value": "BCAS0156"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "ORF",
+        "value": "BCAS0156"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

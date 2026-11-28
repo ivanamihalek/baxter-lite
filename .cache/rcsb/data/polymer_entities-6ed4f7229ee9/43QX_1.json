@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "43QX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adaptive-response sensory kinase SasA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8DMT2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8DMT2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermosynechococcus vestitus BP-1",
+   "ncbi_taxonomy_id": 197221,
+   "rcsb_gene_name": [
+    {
+     "value": "sasA"
+    },
+    {
+     "value": "tlr0029"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adaptive-response sensory kinase SasA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sasA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "tlr0029"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

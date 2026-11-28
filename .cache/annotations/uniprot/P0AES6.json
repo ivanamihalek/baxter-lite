@@ -1,0 +1,770 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P0AES6.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "P0AES6",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 42,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 42,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton acceptor (ATPase activity)",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "8248233"
+     }
+    ]
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 5,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 5,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "10734094"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 46,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 46,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:456216"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ADP",
+     "id": "ChEBI:CHEBI:456216"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 73,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 73,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 94,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 94,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29103"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "K(+)",
+     "id": "ChEBI:CHEBI:29103"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 97,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 97,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29103"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "K(+)",
+     "id": "ChEBI:CHEBI:29103"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 100,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 100,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29103"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "K(+)",
+     "id": "ChEBI:CHEBI:29103"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 102,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 103,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 103,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 103,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29101"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "Na(+)",
+     "id": "ChEBI:CHEBI:29101"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 105,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 105,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29101"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "Na(+)",
+     "id": "ChEBI:CHEBI:29101"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 109,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 109,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 115,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 120,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25202966"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 117,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 117,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29103"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "K(+)",
+     "id": "ChEBI:CHEBI:29103"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 121,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 121,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29103"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "K(+)",
+     "id": "ChEBI:CHEBI:29103"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 335,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 337,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:30616"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "10734094"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "25849408"
+     }
+    ],
+    "ligand": {
+     "name": "ATP",
+     "id": "ChEBI:CHEBI:30616"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 424,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 424,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18420"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "12051843"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "18642932"
+     }
+    ],
+    "ligand": {
+     "name": "Mg(2+)",
+     "id": "ChEBI:CHEBI:18420",
+     "label": "1",
+     "note": "catalytic"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 498,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 498,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18420"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "12051843"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "18642932"
+     }
+    ],
+    "ligand": {
+     "name": "Mg(2+)",
+     "id": "ChEBI:CHEBI:18420",
+     "label": "1",
+     "note": "catalytic"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 498,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 498,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18420"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "12051843"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "18642932"
+     }
+    ],
+    "ligand": {
+     "name": "Mg(2+)",
+     "id": "ChEBI:CHEBI:18420",
+     "label": "2"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 500,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 500,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18420"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "12051843"
+     },
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "18642932"
+     }
+    ],
+    "ligand": {
+     "name": "Mg(2+)",
+     "id": "ChEBI:CHEBI:18420",
+     "label": "2"
+    }
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 337,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 337,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Transition state stabilizer",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000305",
+      "source": "PubMed",
+      "id": "9657678"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 449,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 449,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Interaction with DNA",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 452,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 452,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Interaction with DNA",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000255",
+      "source": "HAMAP-Rule",
+      "id": "MF_01898"
+     }
+    ]
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI000016552C"
+  }
+ }
+}

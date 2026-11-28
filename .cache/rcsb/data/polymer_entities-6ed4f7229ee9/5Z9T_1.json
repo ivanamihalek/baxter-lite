@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "5Z9T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "alginate lyase AlyF-OU02",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 536
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABV4LRX4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABV4LRX4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio splendidus",
+   "ncbi_taxonomy_id": 29497,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Polysaccharide lyase 6 family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ACED33_10915"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "9I9Y",
+ "struct": {
+  "title": "Visualization of the full-length Tse5-CT toxic fragment inside T6SS-dependent Tse5 effector"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Toxin, Type VI Secretion System, Pseudomonas aeruginosa, Rearrangement hotspot (Rhs)"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.22
+  ],
+  "deposited_polymer_entity_instance_count": 3
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 149
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin protein Tse5"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 1121
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin protein Tse5"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 73
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin protein Tse5"
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "5NJB_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metalloprotease PmbA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 450
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0AFK0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AFK0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "pmbA"
+    },
+    {
+     "value": "tldE"
+    },
+    {
+     "value": "b4235"
+    },
+    {
+     "value": "JW4194"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metalloprotease PmbA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pmbA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "tldE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4235"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4194"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

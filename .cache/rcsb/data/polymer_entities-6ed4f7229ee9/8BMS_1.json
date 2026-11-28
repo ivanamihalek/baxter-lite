@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8BMS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Energy-coupling factor transporter ATP-binding protein EcfA1",
+  "pdbx_mutation": "E169Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 282
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1GBJ0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1GBJ0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842 = JCM 1002",
+   "ncbi_taxonomy_id": 390333,
+   "rcsb_gene_name": [
+    {
+     "value": "ecfA1"
+    },
+    {
+     "value": "cbiO1"
+    },
+    {
+     "value": "Ldb0424"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Energy-coupling factor transporter ATP-binding protein EcfA1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ecfA1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cbiO1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Ldb0424"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

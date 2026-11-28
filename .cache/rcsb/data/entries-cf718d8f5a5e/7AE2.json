@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "7AE2",
+ "struct": {
+  "title": "Crystal structure of HEPN(H107A-Y109F) toxin in complex with MNT antitoxin"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN/ANTITOXIN",
+  "text": "toxin-antitoxin system, MNT-HEPN, AMPylation, TOXIN/ANTITOXIN, TOXIN-ANTITOXIN complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.0
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 150
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "MNT ANTITOXIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 157
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEPN toxin"
+   }
+  }
+ ]
+}

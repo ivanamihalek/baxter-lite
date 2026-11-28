@@ -1,0 +1,102 @@
+{
+ "rcsb_id": "9NSZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase OXA-23",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 273
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9L4P2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9L4P2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "OXA-23"
+    },
+    {
+     "value": "ari-1"
+    },
+    {
+     "value": "bla-OXA-23"
+    },
+    {
+     "value": "bla_2"
+    },
+    {
+     "value": "bla_3"
+    },
+    {
+     "value": "blaOXA"
+    },
+    {
+     "value": "blaOXA-23"
+    },
+    {
+     "value": "ABUW_0563"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase OXA-23"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "OXA-23"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ari-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-OXA-23"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_3"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-23"
+       },
+       {
+        "type": "ORF",
+        "value": "ABUW_0563"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

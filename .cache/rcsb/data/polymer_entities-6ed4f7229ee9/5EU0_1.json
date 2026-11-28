@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5EU0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bartonella effector protein (Bep) substrate of VirB T4SS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 224
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E6YJU0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E6YJU0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bartonella rochalimae ATCC BAA-1498",
+   "ncbi_taxonomy_id": 685782,
+   "rcsb_gene_name": [
+    {
+     "value": "BARRO_10061"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "protein adenylyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BARRO_10061"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

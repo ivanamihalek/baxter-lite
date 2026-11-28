@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3O01_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell invasion protein sipD",
+  "pdbx_mutation": "C244S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 308
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q56026"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56026"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "sipD"
+    },
+    {
+     "value": "sspD"
+    },
+    {
+     "value": "STM2883"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell invasion protein SipD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sipD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sspD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM2883"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

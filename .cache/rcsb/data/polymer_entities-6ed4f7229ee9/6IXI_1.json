@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6IXI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Periplasmic solute binding protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 275
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C6XF58"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C6XF58"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Candidatus Liberibacter asiaticus str. psy62",
+   "ncbi_taxonomy_id": 537021,
+   "rcsb_gene_name": [
+    {
+     "value": "CLIBASIA_02120"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Periplasmic solute binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CLIBASIA_02120"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

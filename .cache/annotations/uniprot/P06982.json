@@ -1,0 +1,18 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P06982.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "Inactive",
+  "primaryAccession": "P06982",
+  "inactiveReason": {
+   "inactiveReasonType": "DEMERGED",
+   "mergeDemergeTo": [
+    "P0AES6",
+    "P0AES7",
+    "P0AES8"
+   ]
+  },
+  "extraAttributes": {
+   "uniParcId": "UPI000016552C"
+  }
+ }
+}

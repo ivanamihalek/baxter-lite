@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4EQW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Coenzyme A disulfide reductase",
+  "pdbx_mutation": "Y361F, Y419F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 437
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FIA5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FIA5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus",
+   "ncbi_taxonomy_id": 367830,
+   "rcsb_gene_name": [
+    {
+     "value": "cdr"
+    },
+    {
+     "value": "SAUSA300_0873"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Coenzyme A disulfide reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAUSA300_0873"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

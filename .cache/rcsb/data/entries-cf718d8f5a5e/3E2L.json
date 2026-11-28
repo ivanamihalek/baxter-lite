@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "3E2L",
+ "struct": {
+  "title": "Crystal Structure of the KPC-2 Beta-lactamase/Beta-lactamase inhibitor protein (BLIP)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE/HYDROLASE INHIBITOR",
+  "text": "Beta-lactamase, Beta-lactamase inhibitor protein, protein-protein complex, BLIP, KPC-2, Antibiotic resistance, Hydrolase, Plasmid, Secreted, HYDROLASE-HYDROLASE INHIBITOR COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.87
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 264
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Carbapenemase"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 165
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Beta-lactamase inhibitory protein"
+   }
+  }
+ ]
+}

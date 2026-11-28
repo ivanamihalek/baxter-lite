@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "5MI8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Elongation factor Tu 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 402
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0CE47"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0CE47"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli HS",
+   "ncbi_taxonomy_id": 331112,
+   "rcsb_gene_name": [
+    {
+     "value": "tuf1"
+    },
+    {
+     "value": "EcHS_A3535"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Elongation factor Tu 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tufA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3339"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3301"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "6K9T",
+ "struct": {
+  "title": "Crystal structure of a class C beta-lactamase in complex with cefotaxime"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE",
+  "text": "ACC-1 class C beta-lactamase, Acyl-enzyme complex, Cefotaxime, HYDROLASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.459
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "CEF",
+     "name": "CEFOTAXIME, C3' cleaved, open, bound form"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 370
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Beta-lactamase"
+   }
+  }
+ ]
+}

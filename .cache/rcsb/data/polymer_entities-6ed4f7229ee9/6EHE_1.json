@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6EHE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "OmpT protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 319
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3AME7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3AME7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae serotype O1 (strain ATCC 39541 / Classical Ogawa 395 / O395)",
+   "ncbi_taxonomy_id": 345073,
+   "rcsb_gene_name": [
+    {
+     "value": "ompT"
+    },
+    {
+     "value": "VC0395_A1445"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "OmpT protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ompT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC0395_A1445"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

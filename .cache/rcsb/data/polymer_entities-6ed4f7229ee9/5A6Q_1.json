@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5A6Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FUCOSE-BINDING LECTIN PA-IIL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 114
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2ZE85"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2ZE85"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PSEUDOMONAS AERUGINOSA",
+   "ncbi_taxonomy_id": 208963,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fucose-binding lectin PA-IIL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lecB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA14_20610"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

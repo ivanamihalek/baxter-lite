@@ -1,0 +1,93 @@
+{
+ "rcsb_id": "5F8Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin binding fucosylated histo-blood group antigen,Adhesin,Adhesin binding fucosylated histo-blood group antigen",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 466
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O52269",
+   "Q6DSZ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O52269"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6DSZ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 210,
+   "rcsb_gene_name": [
+    {
+     "value": "babA2"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 210,
+   "rcsb_gene_name": [
+    {
+     "value": "babA"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 210,
+   "rcsb_gene_name": [
+    {
+     "value": "babA2"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adhesin binding fucosylated histo-blood group antigen"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "babA2"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "babA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

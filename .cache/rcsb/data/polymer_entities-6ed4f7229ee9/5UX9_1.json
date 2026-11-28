@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5UX9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chloramphenicol acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 221
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5DZD6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5DZD6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio fischeri (strain ATCC 700601 / ES114)",
+   "ncbi_taxonomy_id": 312309,
+   "rcsb_gene_name": [
+    {
+     "value": "VF_A0790"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chloramphenicol acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VF_A0790"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "5G37",
+ "struct": {
+  "title": "MR structure of the binary mosquito larvicide BinAB at pH 5"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "TOXIN, BINAB INSECTICIDAL TOXIN, PORE FORMING TOXIN, XFEL, SERIAL FEMTOSECOND CRYSTALLOGRAPHY, DE NOVO MIRAS PHASING, IN VIVO CRYSTALS"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 448
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "LARVICIDAL TOXIN 51 KDA PROTEIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 366
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "41.9 KDA INSECTICIDAL TOXIN"
+   }
+  }
+ ]
+}

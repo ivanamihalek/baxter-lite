@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6A0T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Homoserine dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 332
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5SL04"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5SL04"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": [
+    {
+     "value": "TTHA0489"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Homoserine dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA0489"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

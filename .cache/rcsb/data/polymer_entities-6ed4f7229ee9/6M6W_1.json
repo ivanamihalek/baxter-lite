@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6M6W_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin-antitoxin system antidote Mnt family",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 139
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ECH7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ECH7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shewanella oneidensis MR-1",
+   "ncbi_taxonomy_id": 211586,
+   "rcsb_gene_name": [
+    {
+     "value": "SO_3165"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein adenylyltransferase MntA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mntA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SO_3165"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

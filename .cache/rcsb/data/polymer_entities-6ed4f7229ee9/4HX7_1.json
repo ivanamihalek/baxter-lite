@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4HX7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Transcriptional regulator MntR",
+  "pdbx_mutation": "E11K"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 141
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P54512"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P54512"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "mntR"
+    },
+    {
+     "value": "yqhN"
+    },
+    {
+     "value": "BSU24520"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "HTH-type transcriptional regulator MntR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mntR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yqhN"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU24520"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

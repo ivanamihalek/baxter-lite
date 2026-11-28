@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1XZP_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable tRNA modification GTPase trmE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 150
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q9WYA4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WYA4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima",
+   "ncbi_taxonomy_id": 2336,
+   "rcsb_gene_name": [
+    {
+     "value": "TrmE"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA modification GTPase MnmE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mnmE"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "trmE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0267"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

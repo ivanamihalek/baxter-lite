@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "5J8X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-alanyl-D-alanine carboxypeptidase DacA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 387
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AEB2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AEB2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "dacA"
+    },
+    {
+     "value": "pfv"
+    },
+    {
+     "value": "b0632"
+    },
+    {
+     "value": "JW0627"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanyl-D-alanine carboxypeptidase DacA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dacA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pfv"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0632"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0627"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

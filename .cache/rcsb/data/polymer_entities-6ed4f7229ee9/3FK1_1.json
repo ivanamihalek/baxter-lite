@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3FK1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "3-phosphoshikimate 1-carboxyvinyltransferase",
+  "pdbx_mutation": "Thr97Ile, Pro101Ser"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 427
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A6D3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A6D3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "aroA"
+    },
+    {
+     "value": "b0908"
+    },
+    {
+     "value": "JW0891"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "3-phosphoshikimate 1-carboxyvinyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aroA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0908"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0891"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

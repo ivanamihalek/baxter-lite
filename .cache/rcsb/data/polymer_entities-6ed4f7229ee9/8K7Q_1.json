@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "8K7Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lipase 2",
+  "pdbx_mutation": "S116A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 408
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0U1MWF9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0U1MWF9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "lip"
+    },
+    {
+     "value": "BN1321_80040"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "triacylglycerol lipase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lip"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1321_80040"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

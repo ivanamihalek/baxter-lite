@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1M2X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "class B carbapenemase BlaB-1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 223
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O08498"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O08498"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Elizabethkingia meningoseptica",
+   "ncbi_taxonomy_id": 238,
+   "rcsb_gene_name": [
+    {
+     "value": "blaB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metallo-beta-lactamase type 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaB1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

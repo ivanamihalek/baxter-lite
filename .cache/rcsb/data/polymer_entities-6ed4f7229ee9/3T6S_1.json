@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "3T6S_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CerJ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 357
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "H2L2M1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "H2L2M1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces tendae",
+   "ncbi_taxonomy_id": 1932,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CerJ"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

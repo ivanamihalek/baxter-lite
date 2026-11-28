@@ -1,0 +1,89 @@
+{
+ "rcsb_id": "5GGW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 364
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B7SNP8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B7SNP8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaEC"
+       },
+       {
+        "type": "ORF",
+        "value": "C6669_06645"
+       },
+       {
+        "type": "ORF",
+        "value": "CCS08_01890"
+       },
+       {
+        "type": "ORF",
+        "value": "CR538_23215"
+       },
+       {
+        "type": "ORF",
+        "value": "DS732_02540"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_01745"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_28765"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8603_04322"
+       },
+       {
+        "type": "ORF",
+        "value": "NY836_19450"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

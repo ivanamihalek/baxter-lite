@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "4AX1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "METALLO-BETA-LACTAMASE AIM-1",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 303
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B5DCA0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B5DCA0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PSEUDOMONAS AERUGINOSA",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metallo-beta-lactamase AIM-1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaAIM-1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "rcsb_id": "6RO0_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Islet-activating protein S3",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 227
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P04979"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P04979"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bordetella pertussis",
+   "ncbi_taxonomy_id": 520,
+   "rcsb_gene_name": [
+    {
+     "value": "ptxS3"
+    },
+    {
+     "value": "ptxC"
+    },
+    {
+     "value": "ptxC_1"
+    },
+    {
+     "value": "ptxC_2"
+    },
+    {
+     "value": "CYO81_20245"
+    },
+    {
+     "value": "ERS004697_00106"
+    },
+    {
+     "value": "ERS004704_00094"
+    },
+    {
+     "value": "ERS004709_00174"
+    },
+    {
+     "value": "ERS005128_00196"
+    },
+    {
+     "value": "ERS005179_00179"
+    },
+    {
+     "value": "ERS014547_00747"
+    },
+    {
+     "value": "ERS014550_01623"
+    },
+    {
+     "value": "NCTC10911_00250"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis toxin subunit 3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ptxC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BP3787"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

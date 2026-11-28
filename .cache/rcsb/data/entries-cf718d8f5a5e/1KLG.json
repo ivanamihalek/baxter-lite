@@ -1,0 +1,89 @@
+{
+ "rcsb_id": "1KLG",
+ "struct": {
+  "title": "Crystal structure of HLA-DR1/TPI(23-37, Thr28-->Ile mutant) complexed with staphylococcal enterotoxin C3 variant 3B2 (SEC3-3B2)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "IMMUNE SYSTEM/TOXIN",
+  "text": "HLA-DR1/TPI, enterotoxin C3, human melanoma antigen, CD4+ T cells, IMMUNE SYSTEM-TOXIN COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.4
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 177
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HLA CLASS II HISTOCOMPATIBILITY ANTIGEN, DR ALPHA CHAIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 190
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HLA CLASS II HISTOCOMPATIBILITY ANTIGEN, DR-1 BETA CHAIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 15
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Triosephosphate isomerase peptide"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 239
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "ENTEROTOXIN TYPE C-3"
+   }
+  }
+ ]
+}

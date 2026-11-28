@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3ETW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 119
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5I6B0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5I6B0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Fusobacterium nucleatum",
+   "ncbi_taxonomy_id": 851,
+   "rcsb_gene_name": [
+    {
+     "value": "fadA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adhesion A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fadA"
+       },
+       {
+        "type": "ORF",
+        "value": "DNF10_04660"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1O8F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PECTATE LYASE C",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 353
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P11073"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P11073"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ERWINIA CHRYSANTHEMI",
+   "ncbi_taxonomy_id": 556,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectate lyase C"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pelC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

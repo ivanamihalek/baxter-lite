@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4WI0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cellulosomal scaffoldin adaptor protein B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 168
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7WYN3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7WYN3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acetivibrio cellulolyticus",
+   "ncbi_taxonomy_id": 35830,
+   "rcsb_gene_name": [
+    {
+     "value": "scaB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cellulosomal scaffoldin adaptor protein B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "scaB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

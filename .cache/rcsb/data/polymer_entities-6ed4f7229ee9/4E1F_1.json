@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "4E1F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "VgrG protein",
+  "pdbx_mutation": "E16Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 396
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3AIG7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3AIG7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "VC_1416"
+    },
+    {
+     "value": "VgrG1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Actin cross-linking toxin VgrG1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vgrG1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "vgrG-1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC0395_A1026"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

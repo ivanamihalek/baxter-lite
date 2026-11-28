@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5JNF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Linear gramicidin synthase subunit A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 587
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q70LM7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q70LM7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brevibacillus parabrevis",
+   "ncbi_taxonomy_id": 54914,
+   "rcsb_gene_name": [
+    {
+     "value": "lgrA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Linear gramicidin synthase subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lgrA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

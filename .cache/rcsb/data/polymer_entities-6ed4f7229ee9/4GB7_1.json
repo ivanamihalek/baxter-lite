@@ -1,0 +1,59 @@
+{
+ "rcsb_id": "4GB7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "6-aminohexanoate-dimer hydrolase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 422
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A6L8PZN3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A6L8PZN3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 198094,
+   "rcsb_gene_name": [
+    {
+     "value": "BAS3101"
+    },
+    {
+     "value": "BA_3346"
+    },
+    {
+     "value": "GBAA_3346"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "6-aminohexanoate-dimer hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GBAA_3346"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

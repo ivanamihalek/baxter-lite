@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5JR4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type 1 fimbiral adhesin FimH",
+  "pdbx_mutation": "A27V, V163A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 279
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1R2J4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1R2J4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain UTI89 / UPEC)",
+   "ncbi_taxonomy_id": 364106,
+   "rcsb_gene_name": [
+    {
+     "value": "fimH"
+    },
+    {
+     "value": "UTI89_C5017"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 1 fimbiral adhesin FimH"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "UTI89_C5017"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

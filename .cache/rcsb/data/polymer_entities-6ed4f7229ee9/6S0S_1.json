@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6S0S_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Kanamycin B dioxygenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 288
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6L732"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6L732"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces kanamyceticus",
+   "ncbi_taxonomy_id": 1967,
+   "rcsb_gene_name": [
+    {
+     "value": "kanJ"
+    },
+    {
+     "value": "kacB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Kanamycin B dioxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "kanJ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kacB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

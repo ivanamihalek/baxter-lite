@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6P90_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "4-hydroxy-tetrahydrodipicolinate synthase",
+  "pdbx_mutation": "H56Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 292
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9I4W3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I4W3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "dapA"
+    },
+    {
+     "value": "PA1010"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "4-hydroxy-tetrahydrodipicolinate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dapA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA1010"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

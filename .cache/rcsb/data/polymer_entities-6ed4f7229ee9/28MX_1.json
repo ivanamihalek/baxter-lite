@@ -1,0 +1,172 @@
+{
+ "rcsb_id": "28MX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CsoR-like sulfur transferase-regulated gene B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 466
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "G5ELA4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G5ELA4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "cstB"
+    },
+    {
+     "value": "pksB"
+    },
+    {
+     "value": "ACR79_07025"
+    },
+    {
+     "value": "CNH36_00185"
+    },
+    {
+     "value": "DQU50_10665"
+    },
+    {
+     "value": "EIH03_09430"
+    },
+    {
+     "value": "EP54_06780"
+    },
+    {
+     "value": "EQ90_14360"
+    },
+    {
+     "value": "G6Y24_10060"
+    },
+    {
+     "value": "GO793_08295"
+    },
+    {
+     "value": "GO814_02890"
+    },
+    {
+     "value": "GO941_08520"
+    },
+    {
+     "value": "GO942_14170"
+    },
+    {
+     "value": "GQX52_14545"
+    },
+    {
+     "value": "GZ130_12005"
+    },
+    {
+     "value": "M1K003_0679"
+    },
+    {
+     "value": "SAMEA4552975_01688"
+    },
+    {
+     "value": "SAMEA70153168_00919"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CsoR-like sulfur transferase-regulated gene B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cstB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pksB"
+       },
+       {
+        "type": "ORF",
+        "value": "ACR79_07025"
+       },
+       {
+        "type": "ORF",
+        "value": "CNH36_00185"
+       },
+       {
+        "type": "ORF",
+        "value": "DQU50_10665"
+       },
+       {
+        "type": "ORF",
+        "value": "EIH03_09430"
+       },
+       {
+        "type": "ORF",
+        "value": "EP54_06780"
+       },
+       {
+        "type": "ORF",
+        "value": "EQ90_14360"
+       },
+       {
+        "type": "ORF",
+        "value": "G6Y24_10060"
+       },
+       {
+        "type": "ORF",
+        "value": "GO793_08295"
+       },
+       {
+        "type": "ORF",
+        "value": "GO814_02890"
+       },
+       {
+        "type": "ORF",
+        "value": "GO941_08520"
+       },
+       {
+        "type": "ORF",
+        "value": "GO942_14170"
+       },
+       {
+        "type": "ORF",
+        "value": "GQX52_14545"
+       },
+       {
+        "type": "ORF",
+        "value": "GZ130_12005"
+       },
+       {
+        "type": "ORF",
+        "value": "M1K003_0679"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4552975_01688"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70153168_00919"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

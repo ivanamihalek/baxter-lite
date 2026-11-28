@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1R17_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "fibrinogen-binding protein SdrG",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 343
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KI13"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KI13"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus epidermidis",
+   "ncbi_taxonomy_id": 1282,
+   "rcsb_gene_name": [
+    {
+     "value": "SDRG"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Serine-aspartate repeat-containing protein G"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sdrG"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

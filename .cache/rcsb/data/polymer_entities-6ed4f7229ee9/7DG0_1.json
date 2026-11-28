@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7DG0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DAC domain-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 175
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A014M399"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A014M399"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycoplasma ovipneumoniae 14811",
+   "ncbi_taxonomy_id": 1188239,
+   "rcsb_gene_name": [
+    {
+     "value": "MOVI_0530"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DAC domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "MOVI_0530"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

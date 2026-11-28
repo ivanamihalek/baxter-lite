@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "8Y8M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thiamine pyrophosphate-binding protein",
+  "pdbx_mutation": "A27I, V29I, G417S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 558
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A6M5J4S0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A6M5J4S0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Herbiconiux sp. SALV-R1",
+   "ncbi_taxonomy_id": 3092664,
+   "rcsb_gene_name": [
+    {
+     "value": "HL652_19860"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "9FBO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chitinase 60",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 446
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B1VBB0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B1VBB0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Moritella marina",
+   "ncbi_taxonomy_id": 90736,
+   "rcsb_gene_name": [
+    {
+     "value": "chi60"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Moritella marina",
+   "ncbi_taxonomy_id": 90736,
+   "rcsb_gene_name": [
+    {
+     "value": "chi60"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chitinase 60"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "chi60"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

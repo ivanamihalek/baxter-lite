@@ -1,0 +1,97 @@
+{
+ "rcsb_id": "5NPO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase TEM",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P62593"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P62593"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "bla"
+    },
+    {
+     "value": "blaT-3"
+    },
+    {
+     "value": "blaT-4"
+    },
+    {
+     "value": "blaT-5"
+    },
+    {
+     "value": "blaT-6"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase TEM"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bla"
+       }
+      ]
+     },
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaT-3"
+       }
+      ]
+     },
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaT-4"
+       }
+      ]
+     },
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaT-5"
+       }
+      ]
+     },
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaT-6"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2IPK_4",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enterotoxin type C-3",
+  "pdbx_mutation": "K70S, L72F, A73K, H74W"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 240
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "4",
+  "uniprot_ids": [
+   "P0A0L5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A0L5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus Mu50",
+   "ncbi_taxonomy_id": 158878,
+   "rcsb_gene_name": [
+    {
+     "value": "entC3"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enterotoxin type C-3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "entC3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

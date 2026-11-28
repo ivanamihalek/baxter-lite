@@ -1,0 +1,86 @@
+{
+ "rcsb_id": "6TMC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase class B VIM-2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 266
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9K2N0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9K2N0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "blaVIM-2"
+    },
+    {
+     "value": "bla vim-2"
+    },
+    {
+     "value": "bla-VIM-2"
+    },
+    {
+     "value": "blasVIM-2"
+    },
+    {
+     "value": "blaVIM2"
+    },
+    {
+     "value": "blm"
+    },
+    {
+     "value": "VIM-2"
+    },
+    {
+     "value": "PAERUG_P32_London_17_VIM_2_10_11_06255"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaVIM-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla vim-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blm"
+       },
+       {
+        "type": "ORF",
+        "value": "PAERUG_P19_London_7_VIM_2_05_10_01672"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

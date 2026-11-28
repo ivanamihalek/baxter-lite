@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3FQA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glutamate-1-semialdehyde 2,1-aminomutase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 427
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P24630"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P24630"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Synechococcus elongatus PCC 6301",
+   "ncbi_taxonomy_id": 269084,
+   "rcsb_gene_name": [
+    {
+     "value": "hemL"
+    },
+    {
+     "value": "gsa"
+    },
+    {
+     "value": "syc0881_c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glutamate-1-semialdehyde 2,1-aminomutase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hemL"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "gsa"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "syc0881_c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

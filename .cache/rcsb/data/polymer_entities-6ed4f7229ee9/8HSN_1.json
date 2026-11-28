@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8HSN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fructotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 400
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABV1UM43"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABV1UM43"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces peucetius subsp. caesius ATCC 27952",
+   "ncbi_taxonomy_id": 316280,
+   "rcsb_gene_name": [
+    {
+     "value": "CGZ69_03210"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "NosD domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ABT276_00335"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

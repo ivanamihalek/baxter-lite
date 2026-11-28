@@ -1,0 +1,69 @@
+{
+ "rcsb_id": "4QLP_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Alanine and proline rich protein, tuberculosis necrotizing toxin (TNT)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 199
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "O05442"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O05442"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "HKBT1_4118"
+    },
+    {
+     "value": "Rv3902c"
+    },
+    {
+     "value": "Rv3903c"
+    },
+    {
+     "value": "RVBD_3902c"
+    },
+    {
+     "value": "RVBD_3903c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Outer membrane channel protein CpnT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cpnT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3903c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

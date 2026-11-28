@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6U3U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Shiga toxin 2K subunit A",
+  "pdbx_mutation": "E167Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "L0I969"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "L0I969"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "stx2A"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "rRNA N-glycosylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stx2A"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

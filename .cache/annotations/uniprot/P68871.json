@@ -1,0 +1,634 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P68871.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "P68871",
+  "features": [
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 2,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 2,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:58248"
+     }
+    ],
+    "ligand": {
+     "name": "(2R)-2,3-bisphosphoglycerate",
+     "id": "ChEBI:CHEBI:58248"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 3,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 3,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:58248"
+     }
+    ],
+    "ligand": {
+     "name": "(2R)-2,3-bisphosphoglycerate",
+     "id": "ChEBI:CHEBI:58248"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 64,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 64,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "distal binding residue",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:60344"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18248"
+     }
+    ],
+    "ligand": {
+     "name": "heme b",
+     "id": "ChEBI:CHEBI:60344"
+    },
+    "ligandPart": {
+     "name": "Fe",
+     "id": "ChEBI:CHEBI:18248"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 83,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 83,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:58248"
+     }
+    ],
+    "ligand": {
+     "name": "(2R)-2,3-bisphosphoglycerate",
+     "id": "ChEBI:CHEBI:58248"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 93,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 93,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "proximal binding residue",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:60344"
+     },
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18248"
+     }
+    ],
+    "ligand": {
+     "name": "heme b",
+     "id": "ChEBI:CHEBI:60344"
+    },
+    "ligandPart": {
+     "name": "Fe",
+     "id": "ChEBI:CHEBI:18248"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 144,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 144,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:58248"
+     }
+    ],
+    "ligand": {
+     "name": "(2R)-2,3-bisphosphoglycerate",
+     "id": "ChEBI:CHEBI:58248"
+    }
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 8,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 9,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 26,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 27,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 30,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 31,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 36,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 37,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 38,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 39,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 46,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 47,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 53,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 54,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 57,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 58,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 60,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 60,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Not glycated",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "7358733"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 72,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 73,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 75,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 76,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 83,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 83,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Not glycated",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "7358733"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 85,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 86,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 93,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 94,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 96,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 96,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Not glycated",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "7358733"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 105,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 106,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 111,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 112,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 120,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 121,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 123,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 124,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 129,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 130,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 141,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 142,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   },
+   {
+    "type": "Site",
+    "location": {
+     "start": {
+      "value": 145,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 146,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "(Microbial infection) Cleavage; by N.americanus apr-2",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "12552433"
+     }
+    ]
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI00000015C9"
+  }
+ }
+}

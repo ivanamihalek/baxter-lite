@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9XPI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hemophore HasA",
+  "pdbx_mutation": "F11L, G12A, G13N, Y14L, S15T, I16L, H17A, D18E, Y19F, L20F, G21N, Q22E, T26Y, N41S, S58T, A61K, N62D, Q63G, N79S, E80P, Q88T, S91A, S93T, D96N, T103S, S104T, Q109V, V110N, D112E, S114T, G116S, L120W, S121T, L123E, A125E, Q126E, Q134K, V136I, G145T, E148L, T149Q, G153S, I154L, D156K, D157Q, V162I, Q168E, V169I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 176
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q54450"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q54450"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Serratia marcescens",
+   "ncbi_taxonomy_id": 615,
+   "rcsb_gene_name": [
+    {
+     "value": "hasA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hemophore HasA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hasA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

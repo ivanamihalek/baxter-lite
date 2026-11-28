@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OGQ_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Apocytochrome f",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 333
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q93SW9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q93SW9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nostoc sp.",
+   "ncbi_taxonomy_id": 103690,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytochrome f"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "petA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "all2452"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

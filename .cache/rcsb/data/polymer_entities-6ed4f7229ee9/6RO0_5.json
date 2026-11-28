@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "6RO0_5",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pertussis toxin subunit 5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 133
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "5",
+  "uniprot_ids": [
+   "P04981"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P04981"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bordetella pertussis",
+   "ncbi_taxonomy_id": 520,
+   "rcsb_gene_name": [
+    {
+     "value": "ptxE"
+    },
+    {
+     "value": "ERS004697_00105"
+    },
+    {
+     "value": "ERS004704_00093"
+    },
+    {
+     "value": "ERS004709_00175"
+    },
+    {
+     "value": "ERS005128_00197"
+    },
+    {
+     "value": "ERS005179_00180"
+    },
+    {
+     "value": "ERS014547_00748"
+    },
+    {
+     "value": "ERS014550_01624"
+    },
+    {
+     "value": "ERS018341_00090"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis toxin subunit 5"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ptxE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BP3786"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

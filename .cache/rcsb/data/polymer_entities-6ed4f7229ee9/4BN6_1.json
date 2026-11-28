@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4BN6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "COPPER INDUCED NITROREDUCTASE D",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 201
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9CED0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9CED0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "LACTOCOCCUS LACTIS",
+   "ncbi_taxonomy_id": 272623,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Nitroreductase domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ytjD"
+       },
+       {
+        "type": "ORF",
+        "value": "L174788"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

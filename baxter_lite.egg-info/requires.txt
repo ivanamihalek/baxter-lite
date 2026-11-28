@@ -6,6 +6,7 @@ requests-cache
 python-pptx
 jinja2
 pyyaml
+openpyxl>=3.1.5
 
 [dev]
 pytest

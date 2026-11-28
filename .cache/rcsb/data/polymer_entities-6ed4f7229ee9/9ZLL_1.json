@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9ZLL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative conjugative transfer protein",
+  "pdbx_mutation": "E269Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 561
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1J0HS39"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1J0HS39"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter sp. NEB 394",
+   "ncbi_taxonomy_id": 2743575,
+   "rcsb_gene_name": [
+    {
+     "value": "ABAC_0086"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative conjugative transfer protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ABAC_0086"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4GT8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor protein vraS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 139
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7A2Q0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7A2Q0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 158878,
+   "rcsb_gene_name": [
+    {
+     "value": "SAV1885"
+    },
+    {
+     "value": "vraS"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor protein VraS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vraS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAV1885"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

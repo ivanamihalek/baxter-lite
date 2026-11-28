@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9I9Y_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin protein Tse5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 149
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q9I0F4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I0F4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa PAO1",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "tse5"
+    },
+    {
+     "value": "PA2684"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin protein Tse5"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tse5"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA2684"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "2DLN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-ALANINE--D-ALANINE LIGASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 306
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P07862"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P07862"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanine--D-alanine ligase B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ddlB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ddl"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0092"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0090"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

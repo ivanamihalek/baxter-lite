@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "7DTN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallo-beta-lactamase type 2",
+  "pdbx_mutation": "D81E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 228
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P52699"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P52699"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Serratia marcescens",
+   "ncbi_taxonomy_id": 615,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metallo-beta-lactamase IMP-1"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

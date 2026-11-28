@@ -1,0 +1,134 @@
+{
+ "rcsb_id": "6R7E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FimA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 160
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P04128"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P04128"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimA"
+    },
+    {
+     "value": "fimA_3"
+    },
+    {
+     "value": "fimA_4"
+    },
+    {
+     "value": "AKG99_10950"
+    },
+    {
+     "value": "AM464_16225"
+    },
+    {
+     "value": "AUQ13_11250"
+    },
+    {
+     "value": "B1K96_24765"
+    },
+    {
+     "value": "B9M99_24745"
+    },
+    {
+     "value": "B9T59_08995"
+    },
+    {
+     "value": "C4J69_04805"
+    },
+    {
+     "value": "C5P44_07805"
+    },
+    {
+     "value": "C6B13_05790"
+    },
+    {
+     "value": "CIJ94_16820"
+    },
+    {
+     "value": "CR538_22075"
+    },
+    {
+     "value": "DNQ45_01525"
+    },
+    {
+     "value": "DS732_03935"
+    },
+    {
+     "value": "DTM27_25935"
+    },
+    {
+     "value": "ECONIH1_25830"
+    },
+    {
+     "value": "HMPREF3040_05526"
+    },
+    {
+     "value": "MS6198_50780"
+    },
+    {
+     "value": "NCTC9010_04482"
+    },
+    {
+     "value": "NCTC9036_04290"
+    },
+    {
+     "value": "NCTC9117_05374"
+    },
+    {
+     "value": "SAMEA3472056_01238"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type-1 fimbrial protein, A chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pilA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4314"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4277"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

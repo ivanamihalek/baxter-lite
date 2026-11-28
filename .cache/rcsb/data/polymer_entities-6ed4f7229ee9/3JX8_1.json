@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3JX8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative lipoprotein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A6LGH9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A6LGH9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Parabacteroides distasonis ATCC 8503",
+   "ncbi_taxonomy_id": 435591,
+   "rcsb_gene_name": [
+    {
+     "value": "BDI_3087"
+    },
+    {
+     "value": "YP_001304415.1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative lipoprotein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BDI_3087"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

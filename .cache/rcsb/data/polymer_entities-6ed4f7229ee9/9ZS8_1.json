@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9ZS8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Reaction center protein H chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 245
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3J170"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3J170"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Cereibacter sphaeroides",
+   "ncbi_taxonomy_id": 1063,
+   "rcsb_gene_name": [
+    {
+     "value": "puhA"
+    },
+    {
+     "value": "RHOS4_18960"
+    },
+    {
+     "value": "RSP_0291"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Reaction center protein H chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "puhA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RHOS4_18960"
+       },
+       {
+        "type": "ORF",
+        "value": "RSP_0291"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

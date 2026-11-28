@@ -1,0 +1,24 @@
+# Published virulence, pathogenicity and drug-resistance mutations, used by scripts/03_design_mutation.py to
+# prefer a substitution that somebody has already observed in the wild or in the laboratory.
+#
+# The file is curated by hand and may legitimately be empty: with no entries the script simply never awards the
+# `known_vpr` bonus, and every invented mutation stays a heuristic. Grow it as kits get reviewed.
+#
+# One record per mutation:
+#
+#   - uniprot: Q6JP75          # UniProt accession of the protein (matched against the ligand block's
+#                              # target_entity.uniprot); omit to match any protein
+#     gene: blaSFC-1           # free text, for the teacher documentation
+#     mutation: E166A          # wild-type residue, position, replacement; `Glu166Ala` is understood as well
+#     numbering: author        # `author` (PDB author numbering, the default) or `label` (SEQRES position)
+#     note: >                  # one sentence, quoted verbatim in the teacher notes
+#       Catalytic glutamate; the E166A acyl-enzyme is the trapped intermediate of SFC-1 carbapenemase.
+#     reference: 10.1074/jbc.M112.342279
+#                              # a DOI, which becomes the `source` of the mutation block as
+#                              # https://doi.org/..., or a URL, used as it stands. A record without a
+#                              # reference makes this file itself the `source`.
+#
+# UniProt numbering is deliberately not an option: this step knows only the numbering of the coordinate file.
+# Translate a published UniProt position into author or label numbering before adding it here.
+
+mutations: []

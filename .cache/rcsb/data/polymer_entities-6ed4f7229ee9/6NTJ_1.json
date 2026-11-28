@@ -1,0 +1,105 @@
+{
+ "rcsb_id": "6NTJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside N(3)-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 302
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C4NV15"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C4NV15"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacteriaceae",
+   "ncbi_taxonomy_id": 543,
+   "rcsb_gene_name": [
+    {
+     "value": "aacC"
+    },
+    {
+     "value": "aac3-VI"
+    },
+    {
+     "value": "aac3-VI_1"
+    },
+    {
+     "value": "NCTC13462_00209"
+    },
+    {
+     "value": "pAPEC1990_61_126"
+    },
+    {
+     "value": "pAR060302_0140"
+    },
+    {
+     "value": "pAR060302_133"
+    },
+    {
+     "value": "peH4H_0115"
+    },
+    {
+     "value": "SAMEA3485113_05325"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(3)-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacC6"
+       },
+       {
+        "type": "ORF",
+        "value": "pAPEC1990_61_126"
+       },
+       {
+        "type": "ORF",
+        "value": "pAR060302_0140"
+       },
+       {
+        "type": "ORF",
+        "value": "pAR060302_133"
+       },
+       {
+        "type": "ORF",
+        "value": "peH4H_0115"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS58_P0024"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS79_P0021"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

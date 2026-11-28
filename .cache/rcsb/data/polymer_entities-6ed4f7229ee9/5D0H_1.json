@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5D0H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cyclase",
+  "pdbx_mutation": "K153E,D209G,A219Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 177
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ACG7XHX2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ACG7XHX2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium avium subsp. avium 10-9275",
+   "ncbi_taxonomy_id": 1391991,
+   "rcsb_gene_name": [
+    {
+     "value": "O972_06080"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PH-sensitive adenylate cyclase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "MAA44156_03016"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

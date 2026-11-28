@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "11TU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "alpha/beta-hydrolase macrolide esterase EstT",
+  "pdbx_mutation": "S102A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 284
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A2A9A3A8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A2A9A3A8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus cereus",
+   "ncbi_taxonomy_id": 1396,
+   "rcsb_gene_name": [
+    {
+     "value": "CN307_07515"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "9LTK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "R215F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AAN5PFI7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AAN5PFI7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila subsp. pneumophila (strain Philadelphia 1 / ATCC 33152 / DSM 7513)",
+   "ncbi_taxonomy_id": 446,
+   "rcsb_gene_name": [
+    {
+     "value": "lpg1618"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaOXA"
+       },
+       {
+        "type": "ORF",
+        "value": "JBJ86_02775"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

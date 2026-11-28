@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1H9K_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MOLYBDENUM-BINDING-PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 145
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q44529"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q44529"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "AZOTOBACTER VINELANDII",
+   "ncbi_taxonomy_id": 354,
+   "rcsb_gene_name": [
+    {
+     "value": "MODG"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Potential molybdenum-pterin-binding-protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "modG"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4MEB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Predicted protein",
+  "pdbx_mutation": "D158S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 331
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DY66"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DY66"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter sp. RUH2624",
+   "ncbi_taxonomy_id": 575564,
+   "rcsb_gene_name": [
+    {
+     "value": "HMPREF0014_00517"
+    },
+    {
+     "value": "ZP_05823503"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CFTR inhibitory factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cif"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HMPREF0014_00517"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

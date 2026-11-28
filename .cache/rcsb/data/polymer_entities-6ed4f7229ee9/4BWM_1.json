@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4BWM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA POLYMERASE I, THERMOSTABLE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 540
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P19821"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P19821"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "THERMUS AQUATICUS",
+   "ncbi_taxonomy_id": 271,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA polymerase I, thermostable"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "polA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pol1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

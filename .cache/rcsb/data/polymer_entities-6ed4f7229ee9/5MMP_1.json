@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5MMP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 234
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AES7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AES7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O157:H7",
+   "ncbi_taxonomy_id": 83334,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrB"
+    },
+    {
+     "value": "Z5190"
+    },
+    {
+     "value": "ECs4634"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Z5190"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECs4634"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "4HR7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Biotin carboxylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 449
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P24182"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P24182"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "accC"
+    },
+    {
+     "value": "fabG"
+    },
+    {
+     "value": "b3256"
+    },
+    {
+     "value": "JW3224"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Biotin carboxylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "accC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "fabG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3256"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3224"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

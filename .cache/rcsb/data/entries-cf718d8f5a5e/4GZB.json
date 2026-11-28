@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "4GZB",
+ "struct": {
+  "title": "Crystal structure of native AmpC beta-lactamase from Pseudomonas aeruginosa PAO1"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE",
+  "text": "beta-lactamase fold, hydrolase, antibiotic resistance"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.79
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "EDO",
+     "name": "1,2-ETHANEDIOL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 371
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Beta-lactamase"
+   }
+  }
+ ]
+}

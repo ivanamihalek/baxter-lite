@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8TMS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pectinesterase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 306
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1M5Z711"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1M5Z711"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Butyrivibrio fibrisolvens",
+   "ncbi_taxonomy_id": 831,
+   "rcsb_gene_name": [
+    {
+     "value": "SAMN02745229_01989"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectinesterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "SAMN02745229_01989"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

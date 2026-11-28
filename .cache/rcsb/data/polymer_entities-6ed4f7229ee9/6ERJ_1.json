@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "6ERJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type-1 fimbrial protein, a chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 164
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2WR29"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2WR29"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella paratyphi A (strain ATCC 9150 / SARB42)",
+   "ncbi_taxonomy_id": 295319,
+   "rcsb_gene_name": [
+    {
+     "value": "fimA"
+    },
+    {
+     "value": "SPA2182"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 1 fimbrial protein subunit FimA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SPA2182"
+       },
+       {
+        "type": "ORF",
+        "value": "GNB70_001452"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

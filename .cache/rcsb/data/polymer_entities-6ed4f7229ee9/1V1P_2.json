@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "1V1P_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Exotoxin 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 213
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q9ZFS5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9ZFS5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "set1"
+    },
+    {
+     "value": "ERS072840_02173"
+    },
+    {
+     "value": "NCTC7878_00468"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Exotoxin 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "set1"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC7878_00468"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1531725_02063"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

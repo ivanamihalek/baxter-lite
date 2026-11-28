@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "7MDA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional cystathionine gamma-lyase/homocysteine desulfhydrase",
+  "pdbx_mutation": "Y103A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 380
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3K724"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3K724"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "mccB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cystathionine gamma-synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "metB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NWMN_0425"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

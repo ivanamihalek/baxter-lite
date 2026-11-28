@@ -1,0 +1,59 @@
+{
+ "rcsb_id": "5J5V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cysteine synthase A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 323
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A454A691"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A454A691"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O157:H7",
+   "ncbi_taxonomy_id": 83334,
+   "rcsb_gene_name": [
+    {
+     "value": "cysK"
+    },
+    {
+     "value": "Z3680"
+    },
+    {
+     "value": "ECs3286"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cysteine synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECP_2438"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

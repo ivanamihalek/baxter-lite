@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "1KLL",
+ "struct": {
+  "title": "Molecular basis of mitomycin C resictance in streptomyces: Crystal structures of the MRD protein with and without a drug derivative"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ANTIMICROBIAL PROTEIN",
+  "text": "Mitomycin C, antibiotic resistance, SAD, anomalous diffraction, domain swapping, p-staking, ANTIMICROBIAL PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.5
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MC",
+     "name": "1,2-CIS-1-HYDROXY-2,7-DIAMINO-MITOSENE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 130
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "mitomycin-binding protein"
+   }
+  }
+ ]
+}

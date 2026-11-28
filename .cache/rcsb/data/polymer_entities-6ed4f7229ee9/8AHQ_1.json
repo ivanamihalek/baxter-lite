@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8AHQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enoyl-CoA hydratase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A4PHM7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A4PHM7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces virginiae",
+   "ncbi_taxonomy_id": 1961,
+   "rcsb_gene_name": [
+    {
+     "value": "virD"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enoyl-CoA hydratase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "virD"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

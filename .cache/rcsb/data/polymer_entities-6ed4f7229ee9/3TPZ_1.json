@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "3TPZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribosomal RNA small subunit methyltransferase A",
+  "pdbx_mutation": "L114P"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 273
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P06992"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P06992"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b0051"
+    },
+    {
+     "value": "JW0050"
+    },
+    {
+     "value": "ksgA"
+    },
+    {
+     "value": "rsmA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosomal RNA small subunit methyltransferase A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rsmA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ksgA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0051"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0050"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

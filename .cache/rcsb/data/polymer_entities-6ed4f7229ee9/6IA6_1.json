@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6IA6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ELP3 family, ELP3 family",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 450
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1C7D1B7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1C7D1B7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Dehalococcoides mccartyi BTF08",
+   "ncbi_taxonomy_id": 1193806,
+   "rcsb_gene_name": [
+    {
+     "value": "btf_573"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA uridine(34) acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "cbdbA595"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

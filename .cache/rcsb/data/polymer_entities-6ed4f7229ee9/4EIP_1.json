@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4EIP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative FAD-monooxygenase",
+  "pdbx_mutation": "E36D, Q37A, T38A, R46K, G48S, Q117A, F216V, A231S, R239N, T241V"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 549
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KI25"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KI25"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lechevalieria aerocolonigenes",
+   "ncbi_taxonomy_id": 68170,
+   "rcsb_gene_name": [
+    {
+     "value": "rbmD"
+    },
+    {
+     "value": "rebC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative FAD-monooxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rbmD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rebC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5J43_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "tRNA nuclease CdiA",
+  "pdbx_mutation": "H190A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 239
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q0T963"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0T963"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O6:K15:H31 (strain 536 / UPEC)",
+   "ncbi_taxonomy_id": 362663,
+   "rcsb_gene_name": [
+    {
+     "value": "cdiA"
+    },
+    {
+     "value": "ECP_4580"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA nuclease CdiA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdiA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECP_4580"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

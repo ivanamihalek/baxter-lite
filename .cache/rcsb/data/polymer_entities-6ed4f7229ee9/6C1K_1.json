@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6C1K_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ion transport protein",
+  "pdbx_mutation": "C235I, H123R"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 285
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A8EVM5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8EVM5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Arcobacter butzleri (strain RM4018)",
+   "ncbi_taxonomy_id": 367737,
+   "rcsb_gene_name": [
+    {
+     "value": "Abu_1752"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ion transport protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Abu_1752"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

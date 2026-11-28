@@ -1,0 +1,91 @@
+{
+ "rcsb_id": "6CON_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CoA-transferase subunit alpha",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 305
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WPW1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPW1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "gctA"
+    },
+    {
+     "value": "CRX58_09925"
+    },
+    {
+     "value": "ERS007663_04080"
+    },
+    {
+     "value": "ERS007665_02371"
+    },
+    {
+     "value": "ERS023446_02783"
+    },
+    {
+     "value": "ERS027646_00148"
+    },
+    {
+     "value": "ERS027654_03521"
+    },
+    {
+     "value": "ERS027656_00696"
+    },
+    {
+     "value": "ERS124361_01188"
+    },
+    {
+     "value": "SAMEA2682864_02618"
+    },
+    {
+     "value": "SAMEA2683035_00650"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cholesterol ring-cleaving hydrolase IpdA subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ipdA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3551"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY03C7.05c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

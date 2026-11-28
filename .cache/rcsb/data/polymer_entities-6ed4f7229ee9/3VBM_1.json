@@ -1,0 +1,38 @@
+{
+ "rcsb_id": "3VBM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Galactoside O-acetyltransferase",
+  "pdbx_mutation": "S84T"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 205
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D7WGJ0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D7WGJ0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus cereus",
+   "ncbi_taxonomy_id": 699184,
+   "rcsb_gene_name": [
+    {
+     "value": "antd"
+    },
+    {
+     "value": "BCSJ1_02085"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

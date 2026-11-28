@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6RYA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Septation initiation protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 343
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5ZTK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5ZTK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila subsp. pneumophila",
+   "ncbi_taxonomy_id": 91891,
+   "rcsb_gene_name": [
+    {
+     "value": "D1H98_09620"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sid related protein-like"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "lpg2154"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

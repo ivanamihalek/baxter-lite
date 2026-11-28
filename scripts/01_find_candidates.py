@@ -1,8 +1,8 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 """Search the PDB for bacterial protein-ligand structures suitable for an exercise kit, and rank them.
 
-Usage: python scripts/01_find_candidates.py [-o candidates.json] [--max N] [--theme THEME ...]
-       [--organism NAME_OR_TAXID] [--resolution MAX_A] [--length MIN:MAX] [--no-vpr] [--verbose]
+Usage: python scripts/01_find_candidates.py [-o candidates.json] [--table candidates.xlsx] [--max N]
+       [--theme THEME ...] [--organism NAME_OR_TAXID] [--resolution MAX_A] [--length MIN:MAX] [--no-vpr] [--verbose]
 
 The code falls into three groups that do not depend on each other:
 query construction (`build_*`), network access (`run_search`, `fetch_data`), and result handling
@@ -11,9 +11,7 @@ See doc/01_find_candidates.md.
 """
 
 import argparse
-import fnmatch
 import functools
-import hashlib
 import json
 import logging
 import re
@@ -25,15 +23,19 @@ from typing import Any, Dict, Final, FrozenSet, Iterable, List, Mapping, Optiona
 
 import httpx
 import yaml
+from openpyxl import Workbook
+from openpyxl.styles import Font
+from openpyxl.utils import get_column_letter
 
+from baxterlite.additives import is_additive, load_additives
+from baxterlite.cache import DEFAULT_CACHE, ResponseCache
+from baxterlite.cache import digest as _digest
 from baxterlite.log import get_logger
 
 SCRIPT: Final[str] = "scripts/01_find_candidates.py"
 LOGGER_NAME: Final[str] = "01_find_candidates"
 REPO: Final[Path] = Path(__file__).resolve().parents[1]
 THEMES_FILE: Final[Path] = REPO / "data" / "vpr_themes.yaml"
-ADDITIVES_FILE: Final[Path] = REPO / "data" / "additives.yaml"
-DEFAULT_CACHE: Final[Path] = REPO / ".cache"
 
 BACTERIA_TAXID: Final[str] = "2"
 ALLOWED_METHODS: Final[Tuple[str, ...]] = ("X-RAY DIFFRACTION", "ELECTRON MICROSCOPY")
@@ -109,6 +111,14 @@ RECORD_KEYS: Final[Tuple[str, ...]] = ("pdb_id", "entity_id", "url", "title", "k
                                        "mutation", "mutation_source", "vpr_themes", "vpr_themes_confirmed",
                                        "search_pass", "score", "reasons", "other_entries")
 
+# The ranked table written to the spreadsheet: column name and width in characters.
+TABLE_SHEET: Final[str] = "candidates"
+TABLE_SEPARATOR: Final[str] = "; "
+TABLE_COLUMNS: Final[Tuple[Tuple[str, int], ...]] = (("#", 5), ("PDB", 7), ("ent", 5), ("score", 7), ("res", 6),
+                                                     ("organism", 30), ("gene", 12), ("UniProt", 12), ("ligands", 18),
+                                                     ("mutation", 24), ("reasons", 120))
+TABLE_TWO_DECIMALS: Final[FrozenSet[str]] = frozenset({"score", "res"})
+
 # `pdbx_mutation` values that mean "no mutation".
 _NO_MUTATION: Final[FrozenSet[str]] = frozenset({"", "no", "none", "n/a", "na", "?", ".", "wt", "wild type",
                                                  "wild-type"})
@@ -168,19 +178,6 @@ def load_themes(path: Path = THEMES_FILE) -> Dict[str, Tuple[str, ...]]:
         raw = yaml.safe_load(handle) or {}
     keys = ("themes", "annotation_types", "mutation_words")
     return {key: tuple(str(item) for item in raw.get(key) or ()) for key in keys}
-
-
-def load_additives(path: Path = ADDITIVES_FILE) -> Tuple[str, ...]:
-    """Read data/additives.yaml: chemical component ids (shell wildcards allowed), upper-cased."""
-    with Path(path).open(encoding="utf-8") as handle:
-        raw = yaml.safe_load(handle) or {}
-    return tuple(str(item).upper() for item in raw.get("additives") or ())
-
-
-def is_additive(comp_id: str, additives: Iterable[str]) -> bool:
-    """True if the chemical component id matches one of the additive patterns."""
-    upper = comp_id.upper()
-    return any(fnmatch.fnmatchcase(upper, pattern) for pattern in additives)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -295,36 +292,6 @@ def iter_terminals(query_dict: Mapping[str, Any]) -> Iterable[Dict[str, Any]]:
 # ---------------------------------------------------------------------------------------------------------------
 # Network access, with a file cache under .cache/
 # ---------------------------------------------------------------------------------------------------------------
-
-def _digest(payload: Any) -> str:
-    return hashlib.sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()
-
-
-class ResponseCache:
-    """JSON files under `<root>/rcsb/`; a `None` root disables caching."""
-
-    def __init__(self, root: Optional[Path]) -> None:
-        self.root = Path(root) / "rcsb" if root else None
-
-    def _path(self, kind: str, key: str) -> Path:
-        return self.root / kind / f"{key}.json"
-
-    def get(self, kind: str, key: str) -> Optional[Any]:
-        if self.root is None:
-            return None
-        path = self._path(kind, key)
-        if not path.is_file():
-            return None
-        with path.open(encoding="utf-8") as handle:
-            return json.load(handle)
-
-    def put(self, kind: str, key: str, value: Any) -> None:
-        if self.root is None:
-            return
-        path = self._path(kind, key)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(value, indent=1) + "\n", encoding="utf-8")
-
 
 def search_request(spec: SearchSpec) -> Dict[str, Any]:
     """The part of a search request that determines its result; also the cache key."""
@@ -717,21 +684,39 @@ def _cell(value: Any, width: int) -> str:
     return text if len(text) <= width else text[:width - 1] + "~"
 
 
-def format_table(records: Sequence[Mapping[str, Any]]) -> str:
-    """A fixed-width table, one row per candidate followed by an indented line of score reasons."""
-    header = (f"{'#':>3}  {'PDB':<5}{'ent':>4}  {'score':>6}  {'res':>5}  {'organism':<28}  {'gene':<10}  "
-              f"{'UniProt':<10}  {'ligands':<16}  mutation")
-    lines = [header, "-" * len(header)]
+def table_rows(records: Sequence[Mapping[str, Any]]) -> List[List[Any]]:
+    """One row per candidate in rank order, with the columns of TABLE_COLUMNS."""
+    rows = []
     for rank, rec in enumerate(records, start=1):
-        resolution = f"{rec['resolution']:.2f}" if rec["resolution"] is not None else "-"
-        ligands = ",".join(rec["ligand_ids"]) or ("partner" if rec["protein_entity_count"] >= 2 else "")
-        mutation = _cell(rec["mutation"], 24) if rec["known_mutation"] else "-"
-        row = (f"{rank:>3}  {rec['pdb_id']:<5}{rec['entity_id']:>4}  {rec['score']:>6.2f}  {resolution:>5}  "
-               f"{_cell(rec['organism'], 28):<28}  {_cell(rec['gene'], 10):<10}  {rec['uniprot']:<10}  "
-               f"{_cell(ligands, 16):<16}  {mutation}")
-        lines.append(row)
-        lines.append(f"{'':>10}{'; '.join(rec['reasons'])}")
-    return "\n".join(lines)
+        ligands = ",".join(rec["ligand_ids"]) or ("partner" if rec["protein_entity_count"] >= 2 else None)
+        mutation = rec["mutation"] if rec["known_mutation"] else None
+        rows.append([rank, rec["pdb_id"], rec["entity_id"], rec["score"], rec["resolution"], rec["organism"],
+                     rec["gene"], rec["uniprot"], ligands, mutation, TABLE_SEPARATOR.join(rec["reasons"])])
+    return rows
+
+
+def write_table(records: Sequence[Mapping[str, Any]], path: Path) -> None:
+    """The ranked table as a spreadsheet, with a bold, frozen and filterable header row."""
+    path = Path(path)
+    if path.parent != Path(""):
+        path.parent.mkdir(parents=True, exist_ok=True)
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = TABLE_SHEET
+    sheet.append([name for name, _ in TABLE_COLUMNS])
+    for cell in sheet[1]:
+        cell.font = Font(bold=True)
+    for row in table_rows(records):
+        sheet.append(row)
+    for index, (name, width) in enumerate(TABLE_COLUMNS, start=1):
+        letter = get_column_letter(index)
+        sheet.column_dimensions[letter].width = width
+        if name in TABLE_TWO_DECIMALS:
+            for row in range(2, len(records) + 2):
+                sheet[f"{letter}{row}"].number_format = "0.00"
+    sheet.freeze_panes = "A2"
+    sheet.auto_filter.ref = sheet.dimensions
+    workbook.save(path)
 
 
 def parse_length(text: str) -> Tuple[int, int]:
@@ -754,6 +739,8 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Find and rank candidate PDB entries for exercise kits.")
     parser.add_argument("-o", "--output", type=Path, default=Path("candidates.json"),
                         help="where to write the candidate records (default: candidates.json)")
+    parser.add_argument("--table", type=Path, metavar="PATH",
+                        help="where to write the ranked table as a spreadsheet (default: OUTPUT with suffix .xlsx)")
     parser.add_argument("--max", type=int, default=20, help="number of candidates to report (default: 20)")
     parser.add_argument("--theme", action="extend", nargs="+", metavar="THEME",
                         help="VPR theme(s) for pass A, replacing the list in data/vpr_themes.yaml")
@@ -770,6 +757,8 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     args = parser.parse_args(argv)
     if args.max < 1:
         parser.error("--max must be at least 1")
+    if args.output.suffix.lower() == ".xlsx":
+        parser.error("-o writes JSON; use --table for the spreadsheet")
     return args
 
 
@@ -796,9 +785,10 @@ def main(argv: Optional[List[str]] = None) -> int:
         msg = "no candidates passed the filters"
         log.error(msg)
         return 1
+    table_path = args.table or args.output.with_suffix(".xlsx")
     write_candidates(records, args.output)
-    print(format_table(records))
-    msg = f"wrote {len(records)} candidates to {args.output}"
+    write_table(records, table_path)
+    msg = f"wrote {len(records)} candidates to {args.output}, ranked table to {table_path}"
     log.info(msg)
     return 0
 

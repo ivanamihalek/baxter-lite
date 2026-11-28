@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7F8C_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Erm(38)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q79N53"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q79N53"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis",
+   "ncbi_taxonomy_id": 1772,
+   "rcsb_gene_name": [
+    {
+     "value": "erm(38)"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Erm(38)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "erm(38)"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

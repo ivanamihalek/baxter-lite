@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4K6L_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytolethal distending toxin subunit B homolog",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 255
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q8Z6A7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8Z6A7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhi",
+   "ncbi_taxonomy_id": 90370,
+   "rcsb_gene_name": [
+    {
+     "value": "cdtB"
+    },
+    {
+     "value": "STY1886"
+    },
+    {
+     "value": "t1111"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytolethal distending toxin subunit B homolog"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdtB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STY1886"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "t1111"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

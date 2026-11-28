@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6EHC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Outer membrane protein U",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 309
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A5F934"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A5F934"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae serotype O1 (strain ATCC 39541 / Classical Ogawa 395 / O395)",
+   "ncbi_taxonomy_id": 345073,
+   "rcsb_gene_name": [
+    {
+     "value": "ompU"
+    },
+    {
+     "value": "VC0395_A0162"
+    },
+    {
+     "value": "VC395_0650"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Outer membrane protein U"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ompU"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC0395_A0162"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC395_0650"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

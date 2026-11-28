@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4TZH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LIC12234",
+  "pdbx_mutation": "M49L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 190
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q72Q78"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q72Q78"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Leptospira interrogans",
+   "ncbi_taxonomy_id": 173,
+   "rcsb_gene_name": [
+    {
+     "value": "LIC_12234"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Disease resistance R13L4/SHOC-2-like LRR domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LIC_12234"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3N3U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adenosine monophosphate-protein transferase ibpA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 299
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q06277"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q06277"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Histophilus somni",
+   "ncbi_taxonomy_id": 228400,
+   "rcsb_gene_name": [
+    {
+     "value": "HSM_1489"
+    },
+    {
+     "value": "ibpA"
+    },
+    {
+     "value": "p76"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein adenylyltransferase and cysteine protease IbpA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ibpA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "p76"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HSM_1489"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

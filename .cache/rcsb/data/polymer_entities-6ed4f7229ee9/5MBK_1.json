@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "5MBK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta subunit of photoactivated adenylyl cyclase",
+  "pdbx_mutation": "Y7F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 353
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A7BT71"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A7BT71"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Beggiatoa sp. PS",
+   "ncbi_taxonomy_id": 422289,
+   "rcsb_gene_name": [
+    {
+     "value": "BGP_1043"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

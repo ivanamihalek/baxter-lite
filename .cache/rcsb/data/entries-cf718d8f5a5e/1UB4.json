@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "1UB4",
+ "struct": {
+  "title": "crystal structure of MazEF complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "DNA BINDING PROTEIN",
+  "text": "toxin, antidote, programmed cell death, post-segregation, addiction module, Structural Genomics, PSI, Protein Structure Initiative, New York SGX Research Center for Structural Genomics, NYSGXRC, DNA binding protein"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.7
+  ],
+  "deposited_polymer_entity_instance_count": 3
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 85
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "MazE protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 110
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "MazF protein"
+   }
+  }
+ ]
+}

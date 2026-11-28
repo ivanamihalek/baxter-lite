@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1DM0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SHIGA TOXIN A SUBUNIT",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 287
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9FBI2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9FBI2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shigella dysenteriae",
+   "ncbi_taxonomy_id": 622,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Shiga toxin subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stxA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

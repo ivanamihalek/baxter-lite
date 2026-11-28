@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4GHM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "NADPH-dependent 7-cyano-7-deazaguanine reductase",
+  "pdbx_mutation": "H233A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 290
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KTK0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KTK0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae O1 biovar El Tor",
+   "ncbi_taxonomy_id": 243277,
+   "rcsb_gene_name": [
+    {
+     "value": "queF"
+    },
+    {
+     "value": "VC_0902"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "NADPH-dependent 7-cyano-7-deazaguanine reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "queF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_0902"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

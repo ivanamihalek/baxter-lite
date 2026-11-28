@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1NS7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GALACTOSE MUTAROTASE",
+  "pdbx_mutation": "E304A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 347
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9ZB17"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9ZB17"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactococcus lactis",
+   "ncbi_taxonomy_id": 1358,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aldose 1-epimerase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "galM"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

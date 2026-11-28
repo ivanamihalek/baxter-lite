@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4ARX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PESTICIDAL CRYSTAL PROTEIN CRY1AC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 579
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P05068"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P05068"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BACILLUS THURINGIENSIS SEROVAR KURSTAKI",
+   "ncbi_taxonomy_id": 29339,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pesticidal crystal protein Cry1Ac"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cry1Ac"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cry1A(c)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cry218"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cryIA(c)"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

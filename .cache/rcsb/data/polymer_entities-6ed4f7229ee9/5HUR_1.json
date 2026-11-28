@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5HUR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thermonuclease",
+  "pdbx_mutation": "L25T/G50F/V51N/I92K/P117G/H124L/S128A/Del44-49"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 143
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00644"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00644"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "nuc"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Thermonuclease"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nuc"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8YO2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallo-beta-lactamase VIM-2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 232
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5U7L7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5U7L7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacteriaceae",
+   "ncbi_taxonomy_id": 543,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metallo-beta-lactamase VIM-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "VIM-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaVIM-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "VIM2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

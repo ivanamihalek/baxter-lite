@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5IWH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Endoribonuclease HigB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 117
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7A225"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7A225"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Proteus vulgaris",
+   "ncbi_taxonomy_id": 585,
+   "rcsb_gene_name": [
+    {
+     "value": "higB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endoribonuclease HigB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "higB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

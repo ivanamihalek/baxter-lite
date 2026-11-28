@@ -1,0 +1,87 @@
+{
+ "rcsb_id": "3HUN",
+ "struct": {
+  "title": "Crystal structure of Penicillin binding protein 4 from Staphylococcus aureus COL in complex with Ampicillin"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE/Antibiotics",
+  "text": "Penicillin binding protein 4, Ampicillin, beta-lactamase, Serine type D-Ala, D-Ala-carboxypeptidase, Antibiotics, HYDROLASE-Antibiotics complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.0
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ZZ7",
+     "name": "(2R,4S)-2-[(R)-{[(2R)-2-amino-2-phenylacetyl]amino}(carboxy)methyl]-5,5-dimethyl-1,3-thiazolidine-4-carboxylic acid"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 453
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Penicillin-binding protein 4"
+   }
+  }
+ ]
+}

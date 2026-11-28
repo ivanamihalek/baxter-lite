@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2WPS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TRIMERIC AUTOTRANSPORTER ADHESIN FRAGMENT",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 107
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ZL64"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZL64"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA ENTERICA SUBSP. ENTERICA SEROVAR TYPHIMURIUM",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Autotransporter adhesin SadA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sadA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM3691"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

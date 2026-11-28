@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "8S1P_28",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative RNA-binding protein YlmH",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 275
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "28",
+  "uniprot_ids": [
+   "P71020"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P71020"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis str. 168",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "ylmH"
+    },
+    {
+     "value": "BSU15410"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosome-associated protein quality control protein P2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rqcP2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ylmH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU15410"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

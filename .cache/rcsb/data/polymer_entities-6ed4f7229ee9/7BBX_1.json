@@ -1,0 +1,171 @@
+{
+ "rcsb_id": "7BBX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Transaldolase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 352
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5F6E9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5F6E9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": [
+    {
+     "value": "tal"
+    },
+    {
+     "value": "E8M68_10680"
+    },
+    {
+     "value": "F9Z35_1423"
+    },
+    {
+     "value": "TUM15744_11190"
+    },
+    {
+     "value": "TUM15745_13730"
+    },
+    {
+     "value": "TUM15746_13410"
+    },
+    {
+     "value": "TUM15747_14120"
+    },
+    {
+     "value": "TUM15749_15370"
+    },
+    {
+     "value": "TUM15750_11410"
+    },
+    {
+     "value": "TUM15751_15520"
+    },
+    {
+     "value": "TUM15759_11670"
+    },
+    {
+     "value": "TUM15760_12360"
+    },
+    {
+     "value": "TUM15761_09930"
+    },
+    {
+     "value": "TUM15764_14310"
+    },
+    {
+     "value": "TUM15765_13050"
+    },
+    {
+     "value": "TUM15766_06460"
+    },
+    {
+     "value": "TUM15768_14740"
+    },
+    {
+     "value": "TUM15770_09320"
+    },
+    {
+     "value": "TUM15771_08190"
+    },
+    {
+     "value": "TUM15772_10900"
+    },
+    {
+     "value": "TUM15774_13280"
+    },
+    {
+     "value": "TUM15776_12130"
+    },
+    {
+     "value": "TUM15780_14920"
+    },
+    {
+     "value": "TUM15781_07470"
+    },
+    {
+     "value": "TUM15782_07520"
+    },
+    {
+     "value": "TUM15784_12210"
+    },
+    {
+     "value": "TUM15785_13660"
+    },
+    {
+     "value": "TUM15786_07850"
+    },
+    {
+     "value": "TUM15787_13260"
+    },
+    {
+     "value": "TUM15789_13310"
+    },
+    {
+     "value": "TUM15790_01750"
+    },
+    {
+     "value": "TUM15791_13450"
+    },
+    {
+     "value": "TUM15792_03840"
+    },
+    {
+     "value": "TUM15793_14160"
+    },
+    {
+     "value": "TUM15796_12040"
+    },
+    {
+     "value": "TUM15797_11040"
+    },
+    {
+     "value": "TUM15798_01870"
+    },
+    {
+     "value": "WHOO_01512"
+    },
+    {
+     "value": "WHOO_01712"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transaldolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tal"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NGO_1610"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "6UI5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "2-polyprenyl-6-methoxyphenol hydroxylase-like FAD-dependent oxidoreductase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 500
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1MX79"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1MX79"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces sp. NRRL 11266",
+   "ncbi_taxonomy_id": 299254,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative FAD-dependent monooxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tmn9"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

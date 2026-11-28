@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1JOE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AUTOINDUCER-2 PRODUCTION PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 167
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P44007"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P44007"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Haemophilus influenzae Rd",
+   "ncbi_taxonomy_id": 71421,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "S-ribosylhomocysteine lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "luxS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HI_0491"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

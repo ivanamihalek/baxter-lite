@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "3VR6_4",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "V-type sodium ATPase subunit G",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 115
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "4",
+  "uniprot_ids": [
+   "P43455"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P43455"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus hirae",
+   "ncbi_taxonomy_id": 1354,
+   "rcsb_gene_name": [
+    {
+     "value": "ntpG"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "V-type sodium ATPase subunit G"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ntpG"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ntpQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EHR_08255"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

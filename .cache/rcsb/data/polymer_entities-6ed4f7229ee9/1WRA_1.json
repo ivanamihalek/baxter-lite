@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1WRA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Teichoic acid phosphorylcholine esterase/choline binding protein E (cbpE)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 308
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8DQ62"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8DQ62"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae R6",
+   "ncbi_taxonomy_id": 171101,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Teichoic acid phosphorylcholine esterase/choline binding protein E (CbpE)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lytD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "spr0831"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

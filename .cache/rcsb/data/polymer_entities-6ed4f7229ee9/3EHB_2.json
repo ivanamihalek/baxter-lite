@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3EHB_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytochrome c oxidase subunit 2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 298
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P08306"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08306"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paracoccus denitrificans",
+   "ncbi_taxonomy_id": 266,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytochrome c oxidase subunit 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ctaC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "coiI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ctaB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

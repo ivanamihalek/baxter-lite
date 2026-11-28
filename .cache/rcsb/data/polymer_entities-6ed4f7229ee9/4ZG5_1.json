@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4ZG5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "5'-nucleotidase SurE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B2S5B9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B2S5B9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brucella abortus S19",
+   "ncbi_taxonomy_id": 430066,
+   "rcsb_gene_name": [
+    {
+     "value": "surE"
+    },
+    {
+     "value": "BAbS19_I08450"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "5'-nucleotidase SurE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "surE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BAbS19_I08450"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6SZ4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "glucuronoyl esterase OtCE15A",
+  "pdbx_mutation": "H408A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 421
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B1ZMF4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B1ZMF4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Opitutus terrae PB90-1",
+   "ncbi_taxonomy_id": 452637,
+   "rcsb_gene_name": [
+    {
+     "value": "Oter_0116"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative acetyl xylan esterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Oter_0116"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

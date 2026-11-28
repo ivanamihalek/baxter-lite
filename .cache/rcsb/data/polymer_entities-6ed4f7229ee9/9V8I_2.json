@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9V8I_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "YxiDCTD",
+  "pdbx_mutation": "H528A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 141
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "E0TXK9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E0TXK9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus spizizenii ATCC 6633 = JCM 2499",
+   "ncbi_taxonomy_id": 703612,
+   "rcsb_gene_name": [
+    {
+     "value": "yxiD"
+    },
+    {
+     "value": "BSUW23_19605"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative DNA binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yxiD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSUW23_19605"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

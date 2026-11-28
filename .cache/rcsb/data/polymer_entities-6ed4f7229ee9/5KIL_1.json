@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5KIL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CmlA protein",
+  "pdbx_mutation": "E377D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 551
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F2RB80"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F2RB80"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces venezuelae (strain ATCC 10712 / CBS 650.69 / DSM 40230 / JCM 4526 / NBRC 13096 / PD 04745)",
+   "ncbi_taxonomy_id": 953739,
+   "rcsb_gene_name": [
+    {
+     "value": "SVEN_0921"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "4-amino-L-phenylalanyl-[CmlP-peptidyl-carrier-protein] 3-hydroxylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cmlA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SVEN_0921"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

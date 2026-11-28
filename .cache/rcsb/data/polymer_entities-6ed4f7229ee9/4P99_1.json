@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "4P99_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MpAFP_RII tetra-tandemer",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 437
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A075B5G5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A075B5G5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Marinomonas primoryensis",
+   "ncbi_taxonomy_id": 178399,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "MpAFP_RII tetra-tandemer"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

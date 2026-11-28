@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2Z1U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hydrogenase expression/formation protein HypE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 343
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q72F88"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q72F88"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Desulfovibrio vulgaris subsp. vulgaris",
+   "ncbi_taxonomy_id": 882,
+   "rcsb_gene_name": [
+    {
+     "value": "hypE"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hydrogenase expression/formation protein HypE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hypE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "DVU_0326"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

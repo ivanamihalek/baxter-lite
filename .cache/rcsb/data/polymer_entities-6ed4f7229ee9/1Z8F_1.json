@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1Z8F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Guanylate kinase",
+  "pdbx_mutation": "A58C,T157C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 228
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WKE9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WKE9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "gmk"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Guanylate kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gmk"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1389"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY21B4.06"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

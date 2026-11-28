@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3JWN_4",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FimH protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 279
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "4",
+  "uniprot_ids": [
+   "A0A0R4I961"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0R4I961"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 488477,
+   "rcsb_gene_name": [
+    {
+     "value": "ECP_4655"
+    },
+    {
+     "value": "fimh"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "FimH protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ECP_4655"
+       },
+       {
+        "type": "ORF",
+        "value": "fimh"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

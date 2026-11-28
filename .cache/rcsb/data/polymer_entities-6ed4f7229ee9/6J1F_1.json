@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6J1F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hydrogenase regulation HoxX",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 582
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O67224"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O67224"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus (strain VF5)",
+   "ncbi_taxonomy_id": 224324,
+   "rcsb_gene_name": [
+    {
+     "value": "hoxX"
+    },
+    {
+     "value": "aq_1156"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hydrogenase regulation HoxX"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hoxX"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_1156"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

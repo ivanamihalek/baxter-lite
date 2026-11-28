@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4MN4_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chromosome partition protein MukB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 163
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P22523"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P22523"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 511145,
+   "rcsb_gene_name": [
+    {
+     "value": "mukB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chromosome partition protein MukB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mukB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0924"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0907"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

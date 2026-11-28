@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8R39_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidyl-prolyl cis-trans isomerase",
+  "pdbx_mutation": "Y16F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 208
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A5IGB8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A5IGB8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila",
+   "ncbi_taxonomy_id": 446,
+   "rcsb_gene_name": [
+    {
+     "value": "C3927_03235"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Outer membrane protein MIP"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mip"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LPC_2500"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

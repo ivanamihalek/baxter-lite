@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9T6H_36",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Small ribosomal subunit protein uS5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "36",
+  "uniprot_ids": [
+   "Q2A5F3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2A5F3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Francisella tularensis",
+   "ncbi_taxonomy_id": 263,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS5"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "FTL_0253"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8OWU_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PIM7",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 117
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0AAT8XUD2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AAT8XUD2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus cereus BAG3X2-1",
+   "ncbi_taxonomy_id": 1053183,
+   "rcsb_gene_name": [
+    {
+     "value": "CN296_08815"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PIM7"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CN296_08815"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

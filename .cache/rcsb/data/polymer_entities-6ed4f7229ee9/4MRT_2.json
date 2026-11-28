@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4MRT_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "4'-phosphopantetheinyl transferase sfp",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 232
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P39135"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P39135"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "BSU03570"
+    },
+    {
+     "value": "lpa-8"
+    },
+    {
+     "value": "sfp"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "4'-phosphopantetheinyl transferase Sfp"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sfp"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "lpa-8"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU03570"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

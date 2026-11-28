@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4HZ5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA topoisomerase IV, B subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 216
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "H7C794"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "H7C794"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis",
+   "ncbi_taxonomy_id": 226185,
+   "rcsb_gene_name": [
+    {
+     "value": "parE"
+    },
+    {
+     "value": "EF_1615"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA topoisomerase 4 subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EF_1615"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

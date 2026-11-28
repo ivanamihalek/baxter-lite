@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4AM8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PUTRESCINE CARBAMOYLTRANSFERASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 355
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q837U7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q837U7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ENTEROCOCCUS FAECALIS",
+   "ncbi_taxonomy_id": 1351,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putrescine carbamoyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ptcA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "agcB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "argF-2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EF_0732"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

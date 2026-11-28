@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5G6T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BETA-HEXOSAMINIDASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 352
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9HZK0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9HZK0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PSEUDOMONAS AERUGINOSA",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-hexosaminidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nagZ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA3005"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

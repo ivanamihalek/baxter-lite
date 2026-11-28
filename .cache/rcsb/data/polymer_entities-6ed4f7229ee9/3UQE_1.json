@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "3UQE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "6-phosphofructokinase isozyme 2",
+  "pdbx_mutation": "Y23D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 309
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P06999"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P06999"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b1723"
+    },
+    {
+     "value": "JW5280"
+    },
+    {
+     "value": "PFK2"
+    },
+    {
+     "value": "pfkB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP-dependent 6-phosphofructokinase isozyme 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pfkB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1723"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5280"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

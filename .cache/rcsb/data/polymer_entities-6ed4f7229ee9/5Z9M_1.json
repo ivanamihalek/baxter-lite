@@ -1,0 +1,116 @@
+{
+ "rcsb_id": "5Z9M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 207
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AES6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AES6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrB"
+    },
+    {
+     "value": "acrB"
+    },
+    {
+     "value": "cou"
+    },
+    {
+     "value": "himB"
+    },
+    {
+     "value": "hisU"
+    },
+    {
+     "value": "nalC"
+    },
+    {
+     "value": "parA"
+    },
+    {
+     "value": "pcbA"
+    },
+    {
+     "value": "b3699"
+    },
+    {
+     "value": "JW5625"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "acrB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cou"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "himB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hisU"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nalC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "parA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pcbA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3699"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5625"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

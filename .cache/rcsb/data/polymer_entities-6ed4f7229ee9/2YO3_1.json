@@ -1,0 +1,101 @@
+{
+ "rcsb_id": "2YO3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GENERAL CONTROL PROTEIN GCN4, PUTATIVE INNER MEMBRANE PROTEIN, GENERAL CONTROL PROTEIN GCN4",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 268
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P03069",
+   "Q8ZL64"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P03069"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZL64"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SACCHAROMYCES CEREVISIAE",
+   "ncbi_taxonomy_id": 4932,
+   "rcsb_gene_name": null
+  },
+  {
+   "scientific_name": "SALMONELLA ENTERICA SUBSP. ENTERICA SEROVAR TYPHIMURIUM",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": null
+  },
+  {
+   "scientific_name": "SACCHAROMYCES CEREVISIAE",
+   "ncbi_taxonomy_id": 4932,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "General control transcription factor GCN4"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "GCN4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "AAS101"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "AAS3"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ARG9"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YEL009C"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Autotransporter adhesin SadA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sadA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM3691"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

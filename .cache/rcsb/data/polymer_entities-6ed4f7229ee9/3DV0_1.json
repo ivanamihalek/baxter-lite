@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "3DV0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pyruvate dehydrogenase E1 component subunit alpha",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 369
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P21873"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P21873"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus stearothermophilus",
+   "ncbi_taxonomy_id": null,
+   "rcsb_gene_name": [
+    {
+     "value": "pdhA"
+    }
+   ]
+  },
+  {
+   "scientific_name": null,
+   "ncbi_taxonomy_id": 1422,
+   "rcsb_gene_name": [
+    {
+     "value": "pdhA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pyruvate dehydrogenase E1 component subunit alpha"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pdhA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

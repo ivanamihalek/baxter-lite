@@ -1,0 +1,126 @@
+{
+ "rcsb_id": "6YAY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bacterial cellulose secretion regulator BcsQ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DP92"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DP92"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "bcsQ"
+    },
+    {
+     "value": "yhjQ"
+    },
+    {
+     "value": "A8C65_00290"
+    },
+    {
+     "value": "ACU57_05335"
+    },
+    {
+     "value": "BMT91_17060"
+    },
+    {
+     "value": "BON75_10030"
+    },
+    {
+     "value": "BvCmsHHP019_01723"
+    },
+    {
+     "value": "BvCmsSINP011_05061"
+    },
+    {
+     "value": "C2U48_15650"
+    },
+    {
+     "value": "D3O91_11725"
+    },
+    {
+     "value": "D9H68_14440"
+    },
+    {
+     "value": "D9I18_15755"
+    },
+    {
+     "value": "D9I97_13990"
+    },
+    {
+     "value": "DAH34_22885"
+    },
+    {
+     "value": "DAH37_19450"
+    },
+    {
+     "value": "E2127_16420"
+    },
+    {
+     "value": "E2128_18010"
+    },
+    {
+     "value": "E2129_18145"
+    },
+    {
+     "value": "E2134_17810"
+    },
+    {
+     "value": "EAI42_04085"
+    },
+    {
+     "value": "EC1094V2_71"
+    },
+    {
+     "value": "NCTC10429_00778"
+    },
+    {
+     "value": "NCTC11022_03734"
+    },
+    {
+     "value": "NCTC9058_01652"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cellulose biosynthesis protein BcsQ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bcsQ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yhjQ"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

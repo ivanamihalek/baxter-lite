@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2WL4_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ACETYL-COA ACETYLTRANSFERASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 392
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P07097"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P07097"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ZOOGLOEA RAMIGERA",
+   "ncbi_taxonomy_id": 350,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Acetyl-CoA acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "phaA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "phbA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

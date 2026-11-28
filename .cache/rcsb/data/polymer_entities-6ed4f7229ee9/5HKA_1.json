@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5HKA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CFTR inhibitory factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 301
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2ZD27"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2ZD27"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa (strain UCBPP-PA14)",
+   "ncbi_taxonomy_id": 208963,
+   "rcsb_gene_name": [
+    {
+     "value": "PA14_26090"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CFTR inhibitory factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cif"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA14_26090"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

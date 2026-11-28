@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6II6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative RTX-toxin",
+  "pdbx_mutation": "C3351S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 371
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F1CLG9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F1CLG9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio vulnificus",
+   "ncbi_taxonomy_id": 672,
+   "rcsb_gene_name": [
+    {
+     "value": "rtxA1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative RTX-toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rtxA1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

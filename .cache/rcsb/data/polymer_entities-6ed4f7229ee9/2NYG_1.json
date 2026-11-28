@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2NYG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "YokD protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 273
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O32003"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O32003"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": [
+    {
+     "value": "yokD"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SPbeta prophage-derived aminoglycoside N(3')-acetyltransferase-like protein YokD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yokD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU21630"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

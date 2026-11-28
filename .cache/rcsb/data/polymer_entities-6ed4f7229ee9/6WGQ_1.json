@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6WGQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 361
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2V5I6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2V5I6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shigella flexneri",
+   "ncbi_taxonomy_id": 623,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    },
+    {
+     "value": "S4573"
+    },
+    {
+     "value": "SAMEA3710568_04045"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SF4308"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

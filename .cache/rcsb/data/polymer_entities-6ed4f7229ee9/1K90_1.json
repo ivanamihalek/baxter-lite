@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1K90_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CALMODULIN-SENSITIVE ADENYLATE CYCLASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 510
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P40136"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P40136"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 1392,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Calmodulin-sensitive adenylate cyclase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cya"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "pXO1-122"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BXA0141"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GBAA_pXO1_0142"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "rcsb_id": "9LTY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Isopeptide-forming domain-containing fimbrial protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 440
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A855UGT2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A855UGT2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis OG1RF",
+   "ncbi_taxonomy_id": 474186,
+   "rcsb_gene_name": [
+    {
+     "value": "EbpC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endocarditis and biofilm-associated pilus major subunit EbpC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ebpC"
+       },
+       {
+        "type": "ORF",
+        "value": "DAI13_05520"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13379_02729"
+       },
+       {
+        "type": "ORF",
+        "value": "P0083_05390"
+       },
+       {
+        "type": "ORF",
+        "value": "P0D81_11565"
+       },
+       {
+        "type": "ORF",
+        "value": "P0E79_03855"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

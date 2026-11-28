@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6EA3_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "adenylation domain of Fuscachelin synthetase component H",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 557
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q47NS0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q47NS0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermobifida fusca (strain YX)",
+   "ncbi_taxonomy_id": 269800,
+   "rcsb_gene_name": [
+    {
+     "value": "Tfu_1866"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Amino acid adenylation"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Tfu_1866"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

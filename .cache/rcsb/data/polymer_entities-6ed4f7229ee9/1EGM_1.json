@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "1EGM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROPANEDIOL DEHYDRATASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 554
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q59470"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q59470"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella oxytoca",
+   "ncbi_taxonomy_id": 571,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Diol dehydrase alpha subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pddA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pduC"
+       },
+       {
+        "type": "ORF",
+        "value": "F6W21_13300"
+       },
+       {
+        "type": "ORF",
+        "value": "I8Y21_000957"
+       },
+       {
+        "type": "ORF",
+        "value": "RYF40_000212"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

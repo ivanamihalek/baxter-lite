@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "6B8A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA-binding transcriptional regulator",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 203
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9I4X0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I4X0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "mvfR"
+    },
+    {
+     "value": "AO964_20870"
+    },
+    {
+     "value": "AOY09_01875"
+    },
+    {
+     "value": "B0B20_09895"
+    },
+    {
+     "value": "PAERUG_E15_London_28_01_14_10887"
+    },
+    {
+     "value": "PAERUG_P32_London_17_VIM_2_10_11_05492"
+    },
+    {
+     "value": "PAMH19_4335"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multiple virulence factor regulator MvfR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mvfR"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA1003"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

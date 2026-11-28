@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2WDY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HOLO-[ACYL-CARRIER-PROTEIN] SYNTHASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 143
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O86785"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O86785"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOMYCES COELICOLOR",
+   "ncbi_taxonomy_id": 1902,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Holo-[acyl-carrier-protein] synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "acpS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SCO4744"
+       },
+       {
+        "type": "ORF",
+        "value": "SC6G4.22c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

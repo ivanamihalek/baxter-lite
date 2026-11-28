@@ -1,0 +1,79 @@
+{
+ "rcsb_id": "6XL9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA-directed RNA polymerase subunit alpha",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 329
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A7Z4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A7Z4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O157:H7",
+   "ncbi_taxonomy_id": 83334,
+   "rcsb_gene_name": [
+    {
+     "value": "rpoA"
+    },
+    {
+     "value": "Z4665"
+    },
+    {
+     "value": "ECs4160"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA-directed RNA polymerase subunit alpha"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpoA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pez"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "phs"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sez"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3295"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3257"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

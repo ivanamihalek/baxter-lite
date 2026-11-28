@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5KCN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein activator LpoA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 543
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P45299"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P45299"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Haemophilus influenzae",
+   "ncbi_taxonomy_id": 71421,
+   "rcsb_gene_name": [
+    {
+     "value": "lpoA"
+    },
+    {
+     "value": "HI_1655"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein activator LpoA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lpoA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HI_1655"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

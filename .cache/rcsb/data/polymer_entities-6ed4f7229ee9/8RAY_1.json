@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8RAY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ParA family protein",
+  "pdbx_mutation": "D60A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 255
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1CVJ3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1CVJ3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Myxococcus xanthus DK 1622",
+   "ncbi_taxonomy_id": 246197,
+   "rcsb_gene_name": [
+    {
+     "value": "MXAN_7477"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chromosome partitioning protein ParA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MXAN_7477"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6R5C_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pro-Pro endopeptidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 198
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q183R7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q183R7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Peptoclostridium difficile",
+   "ncbi_taxonomy_id": 1496,
+   "rcsb_gene_name": [
+    {
+     "value": "zmp1"
+    },
+    {
+     "value": "ppep-1"
+    },
+    {
+     "value": "CD630_28300"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pro-Pro endopeptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "zmp1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ppep-1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CD630_28300"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

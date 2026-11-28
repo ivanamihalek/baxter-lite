@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8TNE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pectinesterase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 364
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E0S1Z9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E0S1Z9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Butyrivibrio proteoclasticus",
+   "ncbi_taxonomy_id": 43305,
+   "rcsb_gene_name": [
+    {
+     "value": "pme8A"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectinesterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pme8A"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "bpr_I1084"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "2VBQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AMINOGLYCOSIDE 6'-N-ACETYLTRANSFERASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 165
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9R381"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9R381"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA CHOLERAESUIS",
+   "ncbi_taxonomy_id": 28901,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(6')-acetyltransferase type 1"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

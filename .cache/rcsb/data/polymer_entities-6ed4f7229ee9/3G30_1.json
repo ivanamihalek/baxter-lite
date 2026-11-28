@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "3G30_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase CTX-M-9a",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9L5C8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9L5C8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaCTX-M-9"
+    },
+    {
+     "value": "blaCTX-M-9a"
+    },
+    {
+     "value": "CTX-M"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaCTX-M-9a"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla CTX-M-9"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-9"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-9b"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS51_P0174"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

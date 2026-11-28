@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2QIR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside 6-N-acetyltransferase type Ib11",
+  "pdbx_mutation": "L106Q, S107L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 196
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8GLI5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8GLI5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "aac(6')-Ib"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(6')-acetyltransferase type 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aac(6')-Ib"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

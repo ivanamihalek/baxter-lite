@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3DXP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "putative acyl-CoA dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 359
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q473P7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q473P7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Ralstonia eutropha JMP134",
+   "ncbi_taxonomy_id": 264198,
+   "rcsb_gene_name": [
+    {
+     "value": "YP_295230.1"
+    },
+    {
+     "value": "Reut_A1007"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Reut_A1007"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

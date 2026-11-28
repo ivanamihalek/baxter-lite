@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4QC6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional AAC/APH",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 179
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7ATH7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7ATH7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus warneri",
+   "ncbi_taxonomy_id": 1292,
+   "rcsb_gene_name": [
+    {
+     "value": "aacA-aphD"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional AAC/APH"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacA-aphD"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3AJ6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Main hemagglutinin component",
+  "pdbx_mutation": "F179I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 286
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DPR0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DPR0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium botulinum",
+   "ncbi_taxonomy_id": 1491,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Main hemagglutinin component type C"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "HA-33"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "antP-33"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ha1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

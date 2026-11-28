@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5MUN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lys-gingipain W83",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 214
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q51817"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q51817"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Porphyromonas gingivalis",
+   "ncbi_taxonomy_id": 837,
+   "rcsb_gene_name": [
+    {
+     "value": "kgp"
+    },
+    {
+     "value": "prtK"
+    },
+    {
+     "value": "prtP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lys-gingipain W83"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "kgp"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "prtK"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "prtP"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

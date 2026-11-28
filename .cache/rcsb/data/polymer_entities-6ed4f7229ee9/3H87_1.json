@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3H87_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 156
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFB9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFB9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "MT0314"
+    },
+    {
+     "value": "Rv0301"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonuclease VapC2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vapC2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0301"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

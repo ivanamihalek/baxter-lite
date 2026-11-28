@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8P2H_9",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L6",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 178
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "9",
+  "uniprot_ids": [
+   "Q2FW21"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FW21"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL6"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_02496"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

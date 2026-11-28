@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2PYH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Poly(beta-D-mannuronate) C5 epimerase 4",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 377
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q44493"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q44493"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Azotobacter vinelandii",
+   "ncbi_taxonomy_id": 354,
+   "rcsb_gene_name": [
+    {
+     "value": "algE4"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mannuronan C5-epimerase AlgE4"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "algE4"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

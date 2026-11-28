@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "3DV0_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 428
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P11961"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P11961"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus stearothermophilus",
+   "ncbi_taxonomy_id": null,
+   "rcsb_gene_name": [
+    {
+     "value": "pdhC"
+    }
+   ]
+  },
+  {
+   "scientific_name": null,
+   "ncbi_taxonomy_id": 1422,
+   "rcsb_gene_name": [
+    {
+     "value": "pdhC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pdhC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

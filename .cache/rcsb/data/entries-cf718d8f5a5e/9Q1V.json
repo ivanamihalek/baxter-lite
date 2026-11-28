@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "9Q1V",
+ "struct": {
+  "title": "Crystal Structure of de novo design FimH minibinder F7 complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "DE NOVO PROTEIN",
+  "text": "de novo design, multidrug-resistant, bacterial infections, Bacterial Adhesins, Miniprotein Inhibitors, DE NOVO PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.75
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 165
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Type 1 fimbrin D-mannose specific adhesin"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 68
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "FimH minibinder F7"
+   }
+  }
+ ]
+}

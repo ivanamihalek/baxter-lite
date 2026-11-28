@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5E68_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "S-ribosylhomocysteine lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 179
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8Z4D7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8Z4D7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhi",
+   "ncbi_taxonomy_id": 90370,
+   "rcsb_gene_name": [
+    {
+     "value": "luxS"
+    },
+    {
+     "value": "STY2943"
+    },
+    {
+     "value": "t2714"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "S-ribosylhomocysteine lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "luxS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STY2943"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "t2714"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

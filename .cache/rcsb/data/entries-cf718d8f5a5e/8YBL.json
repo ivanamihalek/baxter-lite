@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "8YBL",
+ "struct": {
+  "title": "Crystal structure of nanobody SEB-Nb3 bound to staphylococcal enterotoxin B (SEB)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ANTITOXIN",
+  "text": "antibody, nanobody, toxin, staphylococcal enterotoxin B (SEB), antitoxin"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.33
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 240
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Enterotoxin type B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 128
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "nanobody SEB-Nb3"
+   }
+  }
+ ]
+}

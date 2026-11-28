@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "4GXO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MarR family regulatory protein",
+  "pdbx_mutation": "C13E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 140
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3KA72"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3KA72"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 426430,
+   "rcsb_gene_name": [
+    {
+     "value": "NWMN_2286"
+    },
+    {
+     "value": "sarZ"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "HTH-type transcriptional regulator SarZ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NWMN_2286"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

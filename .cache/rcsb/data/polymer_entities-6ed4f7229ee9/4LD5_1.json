@@ -1,0 +1,225 @@
+{
+ "rcsb_id": "4LD5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MepR",
+  "pdbx_mutation": "Q18P"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 145
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5Y812"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5Y812"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "mepR"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "MarR family regulatory protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mepR"
+       },
+       {
+        "type": "ORF",
+        "value": "ACR79_09305"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1321_80052"
+       },
+       {
+        "type": "ORF",
+        "value": "CNH36_01895"
+       },
+       {
+        "type": "ORF",
+        "value": "DQU50_09355"
+       },
+       {
+        "type": "ORF",
+        "value": "E1948_01710"
+       },
+       {
+        "type": "ORF",
+        "value": "E1948_06500"
+       },
+       {
+        "type": "ORF",
+        "value": "EIG94_00835"
+       },
+       {
+        "type": "ORF",
+        "value": "EIH03_04040"
+       },
+       {
+        "type": "ORF",
+        "value": "EP54_02880"
+       },
+       {
+        "type": "ORF",
+        "value": "EQ90_08705"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS391062_01871"
+       },
+       {
+        "type": "ORF",
+        "value": "G0Z31_05155"
+       },
+       {
+        "type": "ORF",
+        "value": "G6Y24_06545"
+       },
+       {
+        "type": "ORF",
+        "value": "GF599_06325"
+       },
+       {
+        "type": "ORF",
+        "value": "GO793_15615"
+       },
+       {
+        "type": "ORF",
+        "value": "GO814_10745"
+       },
+       {
+        "type": "ORF",
+        "value": "GO941_13505"
+       },
+       {
+        "type": "ORF",
+        "value": "GO942_09445"
+       },
+       {
+        "type": "ORF",
+        "value": "GQX37_11080"
+       },
+       {
+        "type": "ORF",
+        "value": "GQX52_00855"
+       },
+       {
+        "type": "ORF",
+        "value": "GZ130_07485"
+       },
+       {
+        "type": "ORF",
+        "value": "GZ164_04595"
+       },
+       {
+        "type": "ORF",
+        "value": "H2649_05255"
+       },
+       {
+        "type": "ORF",
+        "value": "LB359_03350"
+       },
+       {
+        "type": "ORF",
+        "value": "M1K003_0421"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC10702_00659"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13131_05788"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC5664_00388"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC7878_00347"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC7972_01611"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8317_00285"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029512_01461"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029528_01243"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1466929_01741"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1531725_01811"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078260_01697"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078588_01240"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2080344_01299"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2081063_00451"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4008575_01717"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4552975_01438"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70146418_01252"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70153168_00678"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

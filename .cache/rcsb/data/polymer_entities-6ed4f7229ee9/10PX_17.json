@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "10PX_17",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L21",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 101
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "17",
+  "uniprot_ids": [
+   "P60492"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P60492"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein bL21"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplU"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1783"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

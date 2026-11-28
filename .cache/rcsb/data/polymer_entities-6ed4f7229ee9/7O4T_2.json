@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7O4T_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative acyltransferase Rv0859",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 403
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "O53871"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O53871"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "fadA"
+    },
+    {
+     "value": "Rv0859"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative acyltransferase Rv0859"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fadA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0859"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

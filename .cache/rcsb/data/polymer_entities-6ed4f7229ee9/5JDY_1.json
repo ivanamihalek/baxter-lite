@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5JDY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Methyl transferase",
+  "pdbx_mutation": "Y7F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 247
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9LBJ0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9LBJ0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia glumae",
+   "ncbi_taxonomy_id": 337,
+   "rcsb_gene_name": [
+    {
+     "value": "toxA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Methyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "toxA"
+       },
+       {
+        "type": "ORF",
+        "value": "I6H06_01570"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "9W3A",
+ "struct": {
+  "title": "Crystal structure of PfiAT toxin-antitoxin complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "PfiAT, toxin-antitoxin, ParE family, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.3
+  ],
+  "deposited_polymer_entity_instance_count": 10
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B4",
+      "C2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A6",
+      "B4"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "decameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 115
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PfiT protein 1"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 83
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PfiA protein 1"
+   }
+  }
+ ]
+}

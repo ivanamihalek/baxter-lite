@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5W7O_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribonuclease H",
+  "pdbx_mutation": "D132N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 132
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q9KEI9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KEI9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus halodurans (strain ATCC BAA-125 / DSM 18197 / FERM 7344 / JCM 9153 / C-125)",
+   "ncbi_taxonomy_id": 272558,
+   "rcsb_gene_name": [
+    {
+     "value": "rnhA"
+    },
+    {
+     "value": "BH0863"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonuclease H"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rnhA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BH0863"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

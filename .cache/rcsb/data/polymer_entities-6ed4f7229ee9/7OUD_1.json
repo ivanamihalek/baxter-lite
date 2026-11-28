@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7OUD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FAD-dependent monooxygenase GrhO5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 537
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KSX7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KSX7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces sp. JP95",
+   "ncbi_taxonomy_id": 195040,
+   "rcsb_gene_name": [
+    {
+     "value": "grhO5"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative FAD-dependent monooxygenase GrhO5"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "grhO5"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4G6T",
+ "struct": {
+  "title": "Structure of the HopA1-SchA Chaperone-Effector Complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CHAPERONE",
+  "text": "Chaperone Effector, secretion chaperone, CHAPERONE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.56
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 82
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Type III effector HopA1"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 128
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Type III chaperone protein ShcA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6KMQ",
+ "struct": {
+  "title": "2.3 Angstrom resolution structure of dimeric HigBA toxin-antitoxin complex from E. coli"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN/ANTITOXIN",
+  "text": "Toxin-antitoxin complex, HigBA, endoribonuclease, protein-protein complex, PROTEIN BINDING"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.35
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 118
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "mRNA interferase toxin HigB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 138
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Antitoxin HigA"
+   }
+  }
+ ]
+}

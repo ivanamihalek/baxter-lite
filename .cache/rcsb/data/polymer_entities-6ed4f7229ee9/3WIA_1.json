@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3WIA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Nitrite reductase",
+  "pdbx_mutation": "N-terminal 1-37 deletion mutant"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 287
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5L1X8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5L1X8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Geobacillus kaustophilus",
+   "ncbi_taxonomy_id": 235909,
+   "rcsb_gene_name": [
+    {
+     "value": "GK0767"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Copper-containing nitrite reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GK0767"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

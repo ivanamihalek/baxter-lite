@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "3PUW_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Maltose transport system permease protein malF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 514
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P02916"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P02916"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b4033"
+    },
+    {
+     "value": "ECDH10B_4222"
+    },
+    {
+     "value": "JW3993"
+    },
+    {
+     "value": "malF"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Maltose/maltodextrin transport system permease protein MalF"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "malF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4033"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3993"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

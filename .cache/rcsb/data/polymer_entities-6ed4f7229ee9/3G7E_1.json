@@ -1,0 +1,501 @@
+{
+ "rcsb_id": "3G7E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 203
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C3SLN3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C3SLN3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "ECs4634"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "ORF",
+        "value": "ABE91_019910"
+       },
+       {
+        "type": "ORF",
+        "value": "ACU57_14935"
+       },
+       {
+        "type": "ORF",
+        "value": "B6R15_002614"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_00384"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_03254"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_04745"
+       },
+       {
+        "type": "ORF",
+        "value": "BCB93_002343"
+       },
+       {
+        "type": "ORF",
+        "value": "BG944_002306"
+       },
+       {
+        "type": "ORF",
+        "value": "BGM66_001322"
+       },
+       {
+        "type": "ORF",
+        "value": "BK300_04805"
+       },
+       {
+        "type": "ORF",
+        "value": "BMT91_10450"
+       },
+       {
+        "type": "ORF",
+        "value": "BTB68_001500"
+       },
+       {
+        "type": "ORF",
+        "value": "BTQ06_07025"
+       },
+       {
+        "type": "ORF",
+        "value": "BvCmsKKP061_01959"
+       },
+       {
+        "type": "ORF",
+        "value": "C0P57_002067"
+       },
+       {
+        "type": "ORF",
+        "value": "C1Q91_001841"
+       },
+       {
+        "type": "ORF",
+        "value": "C2R31_003545"
+       },
+       {
+        "type": "ORF",
+        "value": "C3F40_17215"
+       },
+       {
+        "type": "ORF",
+        "value": "C6669_09190"
+       },
+       {
+        "type": "ORF",
+        "value": "C719_001774"
+       },
+       {
+        "type": "ORF",
+        "value": "C7B02_15315"
+       },
+       {
+        "type": "ORF",
+        "value": "C9160_19130"
+       },
+       {
+        "type": "ORF",
+        "value": "C9194_15865"
+       },
+       {
+        "type": "ORF",
+        "value": "CCS08_08690"
+       },
+       {
+        "type": "ORF",
+        "value": "CF22_002093"
+       },
+       {
+        "type": "ORF",
+        "value": "CG702_11550"
+       },
+       {
+        "type": "ORF",
+        "value": "CIG67_24645"
+       },
+       {
+        "type": "ORF",
+        "value": "CQ842_11990"
+       },
+       {
+        "type": "ORF",
+        "value": "CQ842_19430"
+       },
+       {
+        "type": "ORF",
+        "value": "CR538_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "CTR35_001142"
+       },
+       {
+        "type": "ORF",
+        "value": "CWS33_14860"
+       },
+       {
+        "type": "ORF",
+        "value": "D4M65_11795"
+       },
+       {
+        "type": "ORF",
+        "value": "D9D43_11505"
+       },
+       {
+        "type": "ORF",
+        "value": "DD762_09165"
+       },
+       {
+        "type": "ORF",
+        "value": "DIV22_14835"
+       },
+       {
+        "type": "ORF",
+        "value": "DL968_12440"
+       },
+       {
+        "type": "ORF",
+        "value": "DS732_26895"
+       },
+       {
+        "type": "ORF",
+        "value": "DTL43_15245"
+       },
+       {
+        "type": "ORF",
+        "value": "E2863_04385"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_15965"
+       },
+       {
+        "type": "ORF",
+        "value": "E6D34_08775"
+       },
+       {
+        "type": "ORF",
+        "value": "ECs4634"
+       },
+       {
+        "type": "ORF",
+        "value": "EIZ93_13665"
+       },
+       {
+        "type": "ORF",
+        "value": "EN85_003423"
+       },
+       {
+        "type": "ORF",
+        "value": "EPS97_07585"
+       },
+       {
+        "type": "ORF",
+        "value": "EWK56_18880"
+       },
+       {
+        "type": "ORF",
+        "value": "EXX87_23415"
+       },
+       {
+        "type": "ORF",
+        "value": "F7F11_14145"
+       },
+       {
+        "type": "ORF",
+        "value": "F7N46_06355"
+       },
+       {
+        "type": "ORF",
+        "value": "F9461_19660"
+       },
+       {
+        "type": "ORF",
+        "value": "F9B07_10285"
+       },
+       {
+        "type": "ORF",
+        "value": "FGAF848_47340"
+       },
+       {
+        "type": "ORF",
+        "value": "FIJ20_15230"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_15115"
+       },
+       {
+        "type": "ORF",
+        "value": "FKO60_15930"
+       },
+       {
+        "type": "ORF",
+        "value": "FOI11_017140"
+       },
+       {
+        "type": "ORF",
+        "value": "FOI11_06040"
+       },
+       {
+        "type": "ORF",
+        "value": "FPS11_23445"
+       },
+       {
+        "type": "ORF",
+        "value": "FV293_16155"
+       },
+       {
+        "type": "ORF",
+        "value": "FWK02_05940"
+       },
+       {
+        "type": "ORF",
+        "value": "G3V95_06880"
+       },
+       {
+        "type": "ORF",
+        "value": "G4A38_07195"
+       },
+       {
+        "type": "ORF",
+        "value": "G4A47_06595"
+       },
+       {
+        "type": "ORF",
+        "value": "GAI89_17115"
+       },
+       {
+        "type": "ORF",
+        "value": "GAJ12_11420"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_18045"
+       },
+       {
+        "type": "ORF",
+        "value": "GOP25_14750"
+       },
+       {
+        "type": "ORF",
+        "value": "GQM21_15925"
+       },
+       {
+        "type": "ORF",
+        "value": "GRW05_18300"
+       },
+       {
+        "type": "ORF",
+        "value": "GUC01_19465"
+       },
+       {
+        "type": "ORF",
+        "value": "HEP30_003995"
+       },
+       {
+        "type": "ORF",
+        "value": "HEP34_000477"
+       },
+       {
+        "type": "ORF",
+        "value": "HI055_002025"
+       },
+       {
+        "type": "ORF",
+        "value": "HKA49_003820"
+       },
+       {
+        "type": "ORF",
+        "value": "HMV95_19155"
+       },
+       {
+        "type": "ORF",
+        "value": "HV109_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "HV209_21895"
+       },
+       {
+        "type": "ORF",
+        "value": "HVW43_16515"
+       },
+       {
+        "type": "ORF",
+        "value": "HVY77_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "HX136_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "I6H02_14000"
+       },
+       {
+        "type": "ORF",
+        "value": "IDONEFKE_04354"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_001584"
+       },
+       {
+        "type": "ORF",
+        "value": "J5U05_002434"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_000365"
+       },
+       {
+        "type": "ORF",
+        "value": "JNA68_11705"
+       },
+       {
+        "type": "ORF",
+        "value": "JNP96_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC10082_02399"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC10279_01108"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC11181_02322"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC11341_02415"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8009_00855"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8333_00039"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8500_05706"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8960_02654"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9073_06496"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9706_02311"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9962_03132"
+       },
+       {
+        "type": "ORF",
+        "value": "NOI85_18035"
+       },
+       {
+        "type": "ORF",
+        "value": "NQD80_04065"
+       },
+       {
+        "type": "ORF",
+        "value": "NY836_30360"
+       },
+       {
+        "type": "ORF",
+        "value": "OFN31_09390"
+       },
+       {
+        "type": "ORF",
+        "value": "P6223_003158"
+       },
+       {
+        "type": "ORF",
+        "value": "Q2V20_17505"
+       },
+       {
+        "type": "ORF",
+        "value": "QDW62_00020"
+       },
+       {
+        "type": "ORF",
+        "value": "R8G00_15800"
+       },
+       {
+        "type": "ORF",
+        "value": "RZR61_16455"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3472044_00586"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3752557_01205"
+       },
+       {
+        "type": "ORF",
+        "value": "TUM18780_00040"
+       },
+       {
+        "type": "ORF",
+        "value": "WR15_16325"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

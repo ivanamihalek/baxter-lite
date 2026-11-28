@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "3TND_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "tRNA(fMet)-specific endonuclease VapC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 132
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O06662"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O06662"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shigella flexneri",
+   "ncbi_taxonomy_id": 623,
+   "rcsb_gene_name": [
+    {
+     "value": "CP0245"
+    },
+    {
+     "value": "mvpA"
+    },
+    {
+     "value": "stborf2"
+    },
+    {
+     "value": "vapC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA(fMet)-specific endonuclease VapC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vapC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mvpA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stborf2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CP0245"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "8PGT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase VIM-1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 266
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9XAY4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9XAY4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "blaVIM"
+    },
+    {
+     "value": "blaVIM-1"
+    },
+    {
+     "value": "CAZ10_38240"
+    },
+    {
+     "value": "CAZ10_38245"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaVIM"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaVIM-1"
+       },
+       {
+        "type": "ORF",
+        "value": "CAZ10_38240"
+       },
+       {
+        "type": "ORF",
+        "value": "CAZ10_38245"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

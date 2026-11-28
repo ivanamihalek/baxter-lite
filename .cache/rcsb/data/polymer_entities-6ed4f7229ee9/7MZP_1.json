@@ -1,0 +1,71 @@
+{
+ "rcsb_id": "7MZP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "F17-like fimbril adhesin subunit UclD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8GA71"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8GA71"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 340197,
+   "rcsb_gene_name": [
+    {
+     "value": "AWF59_013360"
+    },
+    {
+     "value": "EPS70_23860"
+    },
+    {
+     "value": "EWK56_25230"
+    },
+    {
+     "value": "HJO44_004566"
+    },
+    {
+     "value": "HV098_04385"
+    },
+    {
+     "value": "HVW98_02190"
+    },
+    {
+     "value": "NCTC9075_01316"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative F17-like fimbril adhesin subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "R8O40_003334"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

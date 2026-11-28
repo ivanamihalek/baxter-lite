@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7OUJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "RubL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 555
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KY42"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KY42"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces collinus",
+   "ncbi_taxonomy_id": 42684,
+   "rcsb_gene_name": [
+    {
+     "value": "rubL"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RubL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rubL"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

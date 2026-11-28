@@ -1,0 +1,157 @@
+{
+ "rcsb_id": "7PHF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Carminomycin 4-O-methyltransferase DnrK,Methyltransferase domain-containing protein,Aclacinomycin 10-hydroxylase RdmB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 368
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "I2N5E8",
+   "Q06528",
+   "Q54527"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "I2N5E8"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q06528"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q54527"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces peucetius",
+   "ncbi_taxonomy_id": 1950,
+   "rcsb_gene_name": [
+    {
+     "value": "dnrK"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces tsukubensis (strain DSM 42081 / NBRC 108919 / NRRL 18488 / 9993)",
+   "ncbi_taxonomy_id": 1114943,
+   "rcsb_gene_name": [
+    {
+     "value": "STSU_011780"
+    },
+    {
+     "value": "STSU_11775"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces peucetius",
+   "ncbi_taxonomy_id": 1950,
+   "rcsb_gene_name": [
+    {
+     "value": "dnrK"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces purpurascens",
+   "ncbi_taxonomy_id": 1924,
+   "rcsb_gene_name": [
+    {
+     "value": "rdmB"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces peucetius",
+   "ncbi_taxonomy_id": 1950,
+   "rcsb_gene_name": [
+    {
+     "value": "dnrK"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces tsukubensis (strain DSM 42081 / NBRC 108919 / NRRL 18488 / 9993)",
+   "ncbi_taxonomy_id": 1114943,
+   "rcsb_gene_name": [
+    {
+     "value": "STSU_011780"
+    },
+    {
+     "value": "STSU_11775"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptomyces peucetius",
+   "ncbi_taxonomy_id": 1950,
+   "rcsb_gene_name": [
+    {
+     "value": "dnrK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Methyltransferase domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "STSU_011780"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carminomycin 4-O-methyltransferase DnrK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dnrK"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aclacinomycin 10-hydroxylase RdmB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rdmB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "9I4F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Alpha-1,3-galactosidase PpaGal",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 584
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABU8NX27"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABU8NX27"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pedobacter panaciterrae",
+   "ncbi_taxonomy_id": 363849,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Alpha-1,3-galactosidase B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "WAE58_25405"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "rcsb_id": "5OEC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GtgE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 197
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6EAT3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6EAT3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella choleraesuis",
+   "ncbi_taxonomy_id": 28901,
+   "rcsb_gene_name": [
+    {
+     "value": "gtgE"
+    },
+    {
+     "value": "IN36_21720"
+    },
+    {
+     "value": "IN69_16745"
+    },
+    {
+     "value": "IN77_18825"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GtgE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gtgE"
+       },
+       {
+        "type": "ORF",
+        "value": "A7D45_11990"
+       },
+       {
+        "type": "ORF",
+        "value": "AL463_22290"
+       },
+       {
+        "type": "ORF",
+        "value": "AZF90_21570"
+       },
+       {
+        "type": "ORF",
+        "value": "CQW68_16290"
+       },
+       {
+        "type": "ORF",
+        "value": "D3Q81_09245"
+       },
+       {
+        "type": "ORF",
+        "value": "DT651_08660"
+       },
+       {
+        "type": "ORF",
+        "value": "EKD96_19760"
+       },
+       {
+        "type": "ORF",
+        "value": "F1527_14270"
+       },
+       {
+        "type": "ORF",
+        "value": "F2D26_09345"
+       },
+       {
+        "type": "ORF",
+        "value": "FJR52_13185"
+       },
+       {
+        "type": "ORF",
+        "value": "GCH85_24895"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

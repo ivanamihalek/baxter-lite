@@ -1,0 +1,90 @@
+{
+ "rcsb_id": "3VWP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "6-aminohexanoate-dimer hydrolase",
+  "pdbx_mutation": "S112A, G181D, R187S, H266N, D370Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 392
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P07061",
+   "P07062"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P07061"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P07062"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Flavobacterium",
+   "ncbi_taxonomy_id": 37931,
+   "rcsb_gene_name": [
+    {
+     "value": "nylB"
+    },
+    {
+     "value": "nylB'"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Flavobacterium",
+   "ncbi_taxonomy_id": 408956,
+   "rcsb_gene_name": [
+    {
+     "value": "nylB"
+    },
+    {
+     "value": "nylB'"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "6-aminohexanoate-dimer hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nylB"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "6-aminohexanoate-dimer hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nylB'"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

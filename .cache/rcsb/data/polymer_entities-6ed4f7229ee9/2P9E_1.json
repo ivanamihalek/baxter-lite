@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "2P9E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-3-phosphoglycerate dehydrogenase",
+  "pdbx_mutation": "G336V, C81A, C83A, C250A, C282A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 410
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A9T0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A9T0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "serA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-3-phosphoglycerate dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "serA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2913"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2880"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

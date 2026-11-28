@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6FI2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "VexL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 408
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A160EBC2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A160EBC2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Achromobacter denitrificans",
+   "ncbi_taxonomy_id": 32002,
+   "rcsb_gene_name": [
+    {
+     "value": "vexL"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "pectate lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vexL"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

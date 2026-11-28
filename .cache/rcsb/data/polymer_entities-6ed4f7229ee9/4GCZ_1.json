@@ -1,0 +1,120 @@
+{
+ "rcsb_id": "4GCZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Blue-light photoreceptor, Sensor protein fixL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 385
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O34627",
+   "P23222"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O34627"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P23222"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "pfyP"
+    },
+    {
+     "value": "ytvA"
+    },
+    {
+     "value": "BSU30340"
+    },
+    {
+     "value": "fixL"
+    },
+    {
+     "value": "bll2760"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Bradyrhizobium japonicum",
+   "ncbi_taxonomy_id": 224911,
+   "rcsb_gene_name": [
+    {
+     "value": "pfyP"
+    },
+    {
+     "value": "ytvA"
+    },
+    {
+     "value": "BSU30340"
+    },
+    {
+     "value": "fixL"
+    },
+    {
+     "value": "bll2760"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Blue-light photoreceptor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pfyP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ytvA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU30340"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor protein FixL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fixL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "bll2760"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9BY1_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribonucleoside-diphosphate reductase subunit beta",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 350
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P50621"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P50621"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": [
+    {
+     "value": "nrdF"
+    },
+    {
+     "value": "BSU17390"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonucleoside-diphosphate reductase subunit beta"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nrdF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU17390"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

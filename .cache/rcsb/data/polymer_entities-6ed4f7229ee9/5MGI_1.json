@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5MGI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Carbapenem-hydrolyzing beta-lactamase KPC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q848S6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q848S6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella oxytoca",
+   "ncbi_taxonomy_id": 571,
+   "rcsb_gene_name": [
+    {
+     "value": "bla"
+    },
+    {
+     "value": "kpc"
+    },
+    {
+     "value": "kpc2"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carbapenem-hydrolyzing beta-lactamase KPC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bla"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

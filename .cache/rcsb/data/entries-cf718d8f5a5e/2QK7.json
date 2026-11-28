@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "2QK7",
+ "struct": {
+  "title": "A covalent S-F heterodimer of staphylococcal gamma-hemolysin"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "pore-forming toxin, beta-barrel, protein-protein interaction, molecular plasticity, covalent complex, Cytolysis, Hemolysis, Secreted, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.4
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 307
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Gamma-hemolysin component B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 288
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Gamma-hemolysin component A"
+   }
+  }
+ ]
+}

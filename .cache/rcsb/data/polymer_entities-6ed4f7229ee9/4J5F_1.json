@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4J5F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acyl homoserine lactonase",
+  "pdbx_mutation": "F107W"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 254
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A3FJ64"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A3FJ64"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus thuringiensis",
+   "ncbi_taxonomy_id": 1428,
+   "rcsb_gene_name": [
+    {
+     "value": "aiiA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acyl homoserine lactonase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aiiA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

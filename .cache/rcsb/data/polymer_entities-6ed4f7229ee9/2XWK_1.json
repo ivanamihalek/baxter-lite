@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2XWK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SIALIC ACID-BINDING PERIPLASMIC PROTEIN SIAP",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 312
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P44542"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P44542"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "HAEMOPHILUS INFLUENZAE",
+   "ncbi_taxonomy_id": 727,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sialic acid-binding periplasmic protein SiaP"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "siaP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HI_0146"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

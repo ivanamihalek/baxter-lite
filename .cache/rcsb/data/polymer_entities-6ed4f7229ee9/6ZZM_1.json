@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6ZZM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 241
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0G3H170"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0G3H170"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Corynebacterium mustelae",
+   "ncbi_taxonomy_id": 571915,
+   "rcsb_gene_name": [
+    {
+     "value": "aceF"
+    },
+    {
+     "value": "CMUST_11075"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aceF"
+       },
+       {
+        "type": "ORF",
+        "value": "CMUST_11075"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

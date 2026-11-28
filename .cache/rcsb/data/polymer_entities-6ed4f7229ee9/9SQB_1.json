@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9SQB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-alanyl-D-alanine carboxypeptidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 346
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1W6WPG2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1W6WPG2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus thuringiensis serovar berliner ATCC 10792",
+   "ncbi_taxonomy_id": 527031,
+   "rcsb_gene_name": [
+    {
+     "value": "CAB88_15740"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanyl-D-alanine carboxypeptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CAB88_15740"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

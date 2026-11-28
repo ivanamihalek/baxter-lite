@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4HWV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pectate lyase/Amb allergen",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 503
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A1TSQ3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A1TSQ3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acidovorax citrulli",
+   "ncbi_taxonomy_id": 397945,
+   "rcsb_gene_name": [
+    {
+     "value": "Aave_3434"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectate lyase/Amb allergen"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Aave_3434"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

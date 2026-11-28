@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6HWK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glucosamine kinase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 451
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1H7TQR5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1H7TQR5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptacidiphilus jiangxiensis",
+   "ncbi_taxonomy_id": 235985,
+   "rcsb_gene_name": [
+    {
+     "value": "SAMN05414137_114149"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glucosamine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "SAMN05414137_114149"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

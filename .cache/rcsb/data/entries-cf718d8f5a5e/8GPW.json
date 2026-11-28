@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "8GPW",
+ "struct": {
+  "title": "Structure of Penicillin-binding protein 3 (PBP3) from Klebsiella pneumoniae with ligand 18G"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSFERASE",
+  "text": "penicillin binding, cell wall organization or biogenesis, plasma membrane, TRANSFERASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.06
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "JXJ",
+     "name": "1-[(~{Z})-[1-(2-azanyl-1,3-thiazol-4-yl)-2-[[(2~{S})-3-methyl-1-oxidanylidene-3-(sulfooxyamino)butan-2-yl]amino]-2-oxidanylidene-ethylidene]amino]oxycyclopropane-1-carboxylic acid"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 410
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Peptidoglycan D,D-transpeptidase FtsI"
+   }
+  }
+ ]
+}

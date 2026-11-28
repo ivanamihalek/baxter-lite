@@ -1,0 +1,215 @@
+{
+ "rcsb_id": "7SZO_4",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FimH,F1C putative fimbrial adhesin fusion",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 279
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "4",
+  "uniprot_ids": [
+   "A8KI79",
+   "P08191"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8KI79"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08191"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimH"
+    },
+    {
+     "value": "fimH_1"
+    },
+    {
+     "value": "fimH_2"
+    },
+    {
+     "value": "A5U30_000851"
+    },
+    {
+     "value": "AZZ83_003042"
+    },
+    {
+     "value": "BMR21_18285"
+    },
+    {
+     "value": "BON83_01475"
+    },
+    {
+     "value": "BvCmsSIP024_00413"
+    },
+    {
+     "value": "CY655_27460"
+    },
+    {
+     "value": "DS966_19870"
+    },
+    {
+     "value": "eco0007"
+    },
+    {
+     "value": "ELT29_21175"
+    },
+    {
+     "value": "ELT33_17165"
+    },
+    {
+     "value": "EQO00_22790"
+    },
+    {
+     "value": "EWK56_20550"
+    },
+    {
+     "value": "F9B07_23010"
+    },
+    {
+     "value": "GF147_14570"
+    },
+    {
+     "value": "HL563_18710"
+    },
+    {
+     "value": "NCTC9075_05909"
+    },
+    {
+     "value": "NCTC9434_02335"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "focH"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimH"
+    },
+    {
+     "value": "fimH_1"
+    },
+    {
+     "value": "fimH_2"
+    },
+    {
+     "value": "A5U30_000851"
+    },
+    {
+     "value": "AZZ83_003042"
+    },
+    {
+     "value": "BMR21_18285"
+    },
+    {
+     "value": "BON83_01475"
+    },
+    {
+     "value": "BvCmsSIP024_00413"
+    },
+    {
+     "value": "CY655_27460"
+    },
+    {
+     "value": "DS966_19870"
+    },
+    {
+     "value": "eco0007"
+    },
+    {
+     "value": "ELT29_21175"
+    },
+    {
+     "value": "ELT33_17165"
+    },
+    {
+     "value": "EQO00_22790"
+    },
+    {
+     "value": "EWK56_20550"
+    },
+    {
+     "value": "F9B07_23010"
+    },
+    {
+     "value": "GF147_14570"
+    },
+    {
+     "value": "HL563_18710"
+    },
+    {
+     "value": "NCTC9075_05909"
+    },
+    {
+     "value": "NCTC9434_02335"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "F1C putative fimbrial adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "focH"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 1 fimbrin D-mannose specific adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4320"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4283"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

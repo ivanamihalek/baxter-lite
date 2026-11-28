@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9DFC_9",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L13",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 140
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "9",
+  "uniprot_ids": [
+   "P60488"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P60488"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL13"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplM"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1465"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

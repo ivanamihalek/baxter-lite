@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "6UAS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glycoside Hydrolase",
+  "pdbx_mutation": "E199A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A9R0NX94"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A9R0NX94"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Amycolatopsis mediterranei",
+   "ncbi_taxonomy_id": 33910,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Asl1-like glycosyl hydrolase catalytic domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RAM_19160"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

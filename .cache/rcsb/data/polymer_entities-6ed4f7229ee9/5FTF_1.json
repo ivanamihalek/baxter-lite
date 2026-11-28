@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "5FTF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TPR DOMAIN PROTEIN",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 433
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A7J5NYJ4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A7J5NYJ4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BACTEROIDES",
+   "ncbi_taxonomy_id": 457390,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "AAA family ATPase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "GA574_19630"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

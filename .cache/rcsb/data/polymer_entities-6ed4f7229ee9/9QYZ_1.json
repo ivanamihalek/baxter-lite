@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9QYZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multiple inositol polyphosphate phosphatase 1",
+  "pdbx_mutation": "A31Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 426
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q89YI8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q89YI8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides thetaiotaomicron VPI-5482",
+   "ncbi_taxonomy_id": 226186,
+   "rcsb_gene_name": [
+    {
+     "value": "BT_4744"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multiple inositol polyphosphate phosphatase 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BT_4744"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-11-28T10:00:00Z",
+  "kit_id": "3IOG",
+  "ligand": {
+    "source": "hand-written for tests/test_03_design_mutation.py",
+    "structure_file": "work/3IOG.cif",
+    "assembly": "1",
+    "cutoff_angstrom": 4.5,
+    "target_chain": "A",
+    "target_entity": {
+      "entity_id": "1",
+      "label_asym_id": "A",
+      "description": "Metallo-beta-lactamase CphA",
+      "length": 227,
+      "uniprot": "P26918"
+    },
+    "chosen": {
+      "id": "SDF",
+      "entity_type": "non-polymer",
+      "entity_id": "5",
+      "chain": "A",
+      "label_asym_id": "J",
+      "auth_seq_id": 311,
+      "auth_ins_code": null,
+      "name": "[(R)-(2,4-dichlorophenyl)(sulfanyl)methyl]phosphonic acid",
+      "formula": "C7 H7 Cl2 O3 P S",
+      "copies": 1,
+      "target_chain": "A",
+      "heavy_atoms": 14,
+      "contact_residues": 14,
+      "buried_fraction": 0.83,
+      "buried_area": 519.94,
+      "plausible": true,
+      "score": 6.28,
+      "reasons": ["hand-written fixture"],
+      "forced": false
+    },
+    "rejected": [],
+    "interface": [
+      {"auth_seq_id": 67, "auth_ins_code": null, "label_seq_id": 21, "residue": "VAL", "min_distance": 3.68,
+       "contacts": 4, "buried_area": 25.16, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.59},
+      {"auth_seq_id": 87, "auth_ins_code": null, "label_seq_id": 41, "residue": "TRP", "min_distance": 3.58,
+       "contacts": 5, "buried_area": 16.35, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.43},
+      {"auth_seq_id": 120, "auth_ins_code": null, "label_seq_id": 72, "residue": "ASP", "min_distance": 3.19,
+       "contacts": 4, "buried_area": 10.19, "hydrogen_bond": true, "salt_bridge": false, "rsa": 0.1},
+      {"auth_seq_id": 121, "auth_ins_code": null, "label_seq_id": 73, "residue": "ARG", "min_distance": 3.05,
+       "contacts": 6, "buried_area": 22.0, "hydrogen_bond": true, "salt_bridge": true, "rsa": 0.25},
+      {"auth_seq_id": 156, "auth_ins_code": null, "label_seq_id": 107, "residue": "PHE", "min_distance": 4.02,
+       "contacts": 2, "buried_area": 22.22, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.42},
+      {"auth_seq_id": 157, "auth_ins_code": null, "label_seq_id": 108, "residue": "THR", "min_distance": 3.42,
+       "contacts": 4, "buried_area": 12.01, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.03},
+      {"auth_seq_id": 160, "auth_ins_code": null, "label_seq_id": 111, "residue": "GLY", "min_distance": 4.38,
+       "contacts": 1, "buried_area": 11.32, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.66},
+      {"auth_seq_id": 161, "auth_ins_code": null, "label_seq_id": 112, "residue": "CYS", "min_distance": 3.8,
+       "contacts": 3, "buried_area": 12.0, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.12},
+      {"auth_seq_id": 182, "auth_ins_code": null, "label_seq_id": 133, "residue": "LEU", "min_distance": 3.6,
+       "contacts": 5, "buried_area": 28.0, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.04},
+      {"auth_seq_id": 196, "auth_ins_code": null, "label_seq_id": 147, "residue": "HIS", "min_distance": 2.79,
+       "contacts": 11, "buried_area": 12.65, "hydrogen_bond": true, "salt_bridge": true, "rsa": 0.17},
+      {"auth_seq_id": 221, "auth_ins_code": null, "label_seq_id": 166, "residue": "CYS", "min_distance": 3.66,
+       "contacts": 4, "buried_area": 0.0, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.02},
+      {"auth_seq_id": 223, "auth_ins_code": null, "label_seq_id": 168, "residue": "LEU", "min_distance": 4.4,
+       "contacts": 1, "buried_area": 2.0, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.6},
+      {"auth_seq_id": 224, "auth_ins_code": null, "label_seq_id": 169, "residue": "LYS", "min_distance": 2.71,
+       "contacts": 5, "buried_area": 8.21, "hydrogen_bond": true, "salt_bridge": true, "rsa": 0.22},
+      {"auth_seq_id": 232, "auth_ins_code": null, "label_seq_id": 173, "residue": "GLY", "min_distance": 3.69,
+       "contacts": 2, "buried_area": 15.1, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.52},
+      {"auth_seq_id": 233, "auth_ins_code": null, "label_seq_id": 174, "residue": "ASN", "min_distance": 3.42,
+       "contacts": 8, "buried_area": 30.38, "hydrogen_bond": false, "salt_bridge": false, "rsa": 0.33},
+      {"auth_seq_id": 263, "auth_ins_code": null, "label_seq_id": 204, "residue": "HIS", "min_distance": 3.19,
+       "contacts": 14, "buried_area": 18.39, "hydrogen_bond": true, "salt_bridge": true, "rsa": 0.16}
+    ]
+  },
+  "pdb_id": "3IOG",
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {
+        "kit_id": "3IOG",
+        "root": "kits",
+        "pdb": "3IOG",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/02_pick_ligand.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:05:00Z",
+      "args": {
+        "kit_dir": "tests/fixtures/kit_interface",
+        "ligand": null,
+        "chain": null,
+        "cutoff": 4.5,
+        "assembly": null,
+        "list": false,
+        "force": false,
+        "no_annotations": true,
+        "cache_dir": ".cache",
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1
+}

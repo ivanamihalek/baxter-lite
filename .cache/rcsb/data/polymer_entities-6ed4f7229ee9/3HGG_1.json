@@ -1,0 +1,73 @@
+{
+ "rcsb_id": "3HGG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CmeR",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 220
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7B8P6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7B8P6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Campylobacter jejuni",
+   "ncbi_taxonomy_id": 197,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CmeR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cmeR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "CmeR"
+       },
+       {
+        "type": "ORF",
+        "value": "E8P16_04135"
+       },
+       {
+        "type": "ORF",
+        "value": "E8P16_10565"
+       },
+       {
+        "type": "ORF",
+        "value": "F8Y55_09710"
+       },
+       {
+        "type": "ORF",
+        "value": "GNO00_03935"
+       },
+       {
+        "type": "ORF",
+        "value": "QQI97_001039"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+# Chemical component ids of common enzyme cofactors and coenzymes. scripts/02_pick_ligand.py gives a bound
+# component on this list a bonus when it ranks the candidate ligands of a structure (see doc/02_pick_ligand.md).
+
+cofactors:
+  # nicotinamide and flavin nucleotides
+  - NAD
+  - NAI
+  - NAP
+  - NDP
+  - NAJ
+  - FAD
+  - FDA
+  - FMN
+  # nucleotides
+  - ATP
+  - ADP
+  - AMP
+  - ANP
+  - ACP
+  - GTP
+  - GDP
+  - GNP
+  - GSP
+  # methyl transfer, acyl transfer
+  - SAM
+  - SAH
+  - SFG
+  - COA
+  - ACO
+  # vitamins and their derivatives
+  - PLP
+  - PMP
+  - TPP
+  - TDP
+  - BTN
+  - B12
+  - CNC
+  - FOL
+  - THF
+  - H4B
+  # haem and other prosthetic groups
+  - HEM
+  - HEC
+  - HEA
+  - F43
+  - MGD
+  - PQQ

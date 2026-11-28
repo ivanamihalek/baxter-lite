@@ -1,0 +1,193 @@
+{
+ "rcsb_id": "6CFD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP-dependent Clp protease proteolytic subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3XX76"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3XX76"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecium",
+   "ncbi_taxonomy_id": 1352,
+   "rcsb_gene_name": [
+    {
+     "value": "clpP"
+    },
+    {
+     "value": "A5804_002055"
+    },
+    {
+     "value": "A5809_001747"
+    },
+    {
+     "value": "A5810_000386"
+    },
+    {
+     "value": "A5814_002098"
+    },
+    {
+     "value": "A5836_000160"
+    },
+    {
+     "value": "A5841_002116"
+    },
+    {
+     "value": "A5860_002409"
+    },
+    {
+     "value": "AS238_05290"
+    },
+    {
+     "value": "AWT83_05460"
+    },
+    {
+     "value": "B1P95_10385"
+    },
+    {
+     "value": "B4W81_08585"
+    },
+    {
+     "value": "BK413_10305"
+    },
+    {
+     "value": "BK695_10280"
+    },
+    {
+     "value": "BK696_10275"
+    },
+    {
+     "value": "BTA10_07855"
+    },
+    {
+     "value": "BTA13_11970"
+    },
+    {
+     "value": "BU181_02235"
+    },
+    {
+     "value": "BU182_15300"
+    },
+    {
+     "value": "BU184_14080"
+    },
+    {
+     "value": "BU185_04695"
+    },
+    {
+     "value": "BU186_06175"
+    },
+    {
+     "value": "BU187_13865"
+    },
+    {
+     "value": "BU188_14880"
+    },
+    {
+     "value": "BU189_03420"
+    },
+    {
+     "value": "BU190_07525"
+    },
+    {
+     "value": "BU191_15420"
+    },
+    {
+     "value": "BU192_05390"
+    },
+    {
+     "value": "BU194_04805"
+    },
+    {
+     "value": "CDL00_11615"
+    },
+    {
+     "value": "CKY17_04320"
+    },
+    {
+     "value": "CKY19_04880"
+    },
+    {
+     "value": "CQR37_09710"
+    },
+    {
+     "value": "CQR38_04150"
+    },
+    {
+     "value": "CQR40_12365"
+    },
+    {
+     "value": "CQR41_03640"
+    },
+    {
+     "value": "CQR43_09890"
+    },
+    {
+     "value": "CRM75_14685"
+    },
+    {
+     "value": "CRN03_11890"
+    },
+    {
+     "value": "CS913_12780"
+    },
+    {
+     "value": "CS915_12510"
+    },
+    {
+     "value": "CS916_12510"
+    },
+    {
+     "value": "DTPHA_601708"
+    },
+    {
+     "value": "EFM1CSP_03625"
+    },
+    {
+     "value": "HMPREF3199_00581"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP-dependent Clp protease proteolytic subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "clpP2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "clpP"
+       },
+       {
+        "type": "ORF",
+        "value": "HMPREF0351_12174"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

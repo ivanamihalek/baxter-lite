@@ -1,0 +1,69 @@
+{
+ "rcsb_id": "3FL8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrofolate reductase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q81R22"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q81R22"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 1392,
+   "rcsb_gene_name": [
+    {
+     "value": "BAS2083"
+    },
+    {
+     "value": "BA_2237"
+    },
+    {
+     "value": "dfrA"
+    },
+    {
+     "value": "DHFR"
+    },
+    {
+     "value": "GBAA2237"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrofolate reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dfrA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GBAA_2237"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

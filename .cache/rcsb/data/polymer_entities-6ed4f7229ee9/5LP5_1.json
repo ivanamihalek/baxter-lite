@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5LP5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 2 (Pbp2)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 594
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O26085"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O26085"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori (strain ATCC 700392 / 26695)",
+   "ncbi_taxonomy_id": 85962,
+   "rcsb_gene_name": [
+    {
+     "value": "HP_1565"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 2 (Pbp2)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HP_1565"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

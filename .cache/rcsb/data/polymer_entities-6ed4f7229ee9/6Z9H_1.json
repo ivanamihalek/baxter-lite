@@ -1,0 +1,312 @@
+{
+ "rcsb_id": "6Z9H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Deoxyribose-phosphate aldolase",
+  "pdbx_mutation": "C47V/G204A/S239D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 266
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A6L0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A6L0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "deoC"
+    },
+    {
+     "value": "A6592_04055"
+    },
+    {
+     "value": "A9819_24930"
+    },
+    {
+     "value": "AJ318_04090"
+    },
+    {
+     "value": "AML35_20375"
+    },
+    {
+     "value": "AWE53_009755"
+    },
+    {
+     "value": "AWF59_004780"
+    },
+    {
+     "value": "AWG90_001355"
+    },
+    {
+     "value": "AZZ83_003140"
+    },
+    {
+     "value": "B9M99_13055"
+    },
+    {
+     "value": "BHF46_08905"
+    },
+    {
+     "value": "BIU72_19175"
+    },
+    {
+     "value": "BIZ41_21315"
+    },
+    {
+     "value": "BK292_12675"
+    },
+    {
+     "value": "BK296_03525"
+    },
+    {
+     "value": "BK375_05655"
+    },
+    {
+     "value": "BON91_08010"
+    },
+    {
+     "value": "BvCmsC61A_04176"
+    },
+    {
+     "value": "BvCmsHHP001_01002"
+    },
+    {
+     "value": "BvCmsKKP061_00143"
+    },
+    {
+     "value": "BvCmsKSP045_01273"
+    },
+    {
+     "value": "BvCmsKSP067_04018"
+    },
+    {
+     "value": "BvCmsKSP076_01350"
+    },
+    {
+     "value": "BvCmsNSP047_00091"
+    },
+    {
+     "value": "BvCmsSINP022_00140"
+    },
+    {
+     "value": "BZL69_04490"
+    },
+    {
+     "value": "C4M78_04295"
+    },
+    {
+     "value": "C7B08_10715"
+    },
+    {
+     "value": "C7B18_26170"
+    },
+    {
+     "value": "CDC27_23655"
+    },
+    {
+     "value": "D2188_24830"
+    },
+    {
+     "value": "D3P01_08005"
+    },
+    {
+     "value": "D9D31_02570"
+    },
+    {
+     "value": "D9E34_05115"
+    },
+    {
+     "value": "D9G48_24275"
+    },
+    {
+     "value": "D9I87_14825"
+    },
+    {
+     "value": "D9I88_23755"
+    },
+    {
+     "value": "D9K54_15785"
+    },
+    {
+     "value": "DD762_00045"
+    },
+    {
+     "value": "DND16_14490"
+    },
+    {
+     "value": "DNQ45_13620"
+    },
+    {
+     "value": "DTL90_19480"
+    },
+    {
+     "value": "DTM45_25725"
+    },
+    {
+     "value": "DU321_02660"
+    },
+    {
+     "value": "DXT71_19415"
+    },
+    {
+     "value": "E0L12_12025"
+    },
+    {
+     "value": "E5S46_05005"
+    },
+    {
+     "value": "E5S58_22595"
+    },
+    {
+     "value": "E5S61_04910"
+    },
+    {
+     "value": "EC382_07685"
+    },
+    {
+     "value": "EL79_3891"
+    },
+    {
+     "value": "EL80_3836"
+    },
+    {
+     "value": "ELT23_13160"
+    },
+    {
+     "value": "ELV08_18870"
+    },
+    {
+     "value": "ELV15_04550"
+    },
+    {
+     "value": "ELV28_15080"
+    },
+    {
+     "value": "EQ825_04285"
+    },
+    {
+     "value": "EQ830_02895"
+    },
+    {
+     "value": "ERS085386_00787"
+    },
+    {
+     "value": "EVY14_13465"
+    },
+    {
+     "value": "EXX13_04350"
+    },
+    {
+     "value": "EXX23_12990"
+    },
+    {
+     "value": "EXX53_09895"
+    },
+    {
+     "value": "EYY34_19360"
+    },
+    {
+     "value": "FNJ83_01355"
+    },
+    {
+     "value": "FV438_05665"
+    },
+    {
+     "value": "FWK02_17600"
+    },
+    {
+     "value": "FY127_22350"
+    },
+    {
+     "value": "HMPREF3040_02396"
+    },
+    {
+     "value": "NCTC10090_02419"
+    },
+    {
+     "value": "NCTC7922_05561"
+    },
+    {
+     "value": "NCTC9117_05294"
+    },
+    {
+     "value": "NCTC9777_00681"
+    },
+    {
+     "value": "NCTC9969_04462"
+    },
+    {
+     "value": "PGD_03624"
+    },
+    {
+     "value": "SAMEA3472056_01168"
+    },
+    {
+     "value": "SAMEA3472108_04807"
+    },
+    {
+     "value": "SAMEA3485101_00909"
+    },
+    {
+     "value": "SAMEA3485113_03629"
+    },
+    {
+     "value": "SAMEA3752559_04076"
+    },
+    {
+     "value": "SAMEA3753300_03100"
+    },
+    {
+     "value": "UC41_15640"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Deoxyribose-phosphate aldolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "deoC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dra"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "thyR"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4381"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4344"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

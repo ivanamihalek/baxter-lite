@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9HMU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DUF4465 domain containing protein D5EK",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D5EK51"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D5EK51"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Coraliomargarita akajimensis",
+   "ncbi_taxonomy_id": 395922,
+   "rcsb_gene_name": [
+    {
+     "value": "Caka_1781"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PEP-CTERM protein-sorting domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Caka_1781"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

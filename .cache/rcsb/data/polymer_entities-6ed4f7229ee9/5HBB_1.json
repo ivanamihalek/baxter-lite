@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5HBB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell surface protein SpaA",
+  "pdbx_mutation": "E139A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 283
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A7S7FMI6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A7S7FMI6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactobacillus rhamnosus GG",
+   "ncbi_taxonomy_id": 568703,
+   "rcsb_gene_name": [
+    {
+     "value": "LRHM_0426"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell surface protein SpaA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LRHM_0426"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

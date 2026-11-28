@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4H2U_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoacyl carrier protein 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 110
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q89VT6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q89VT6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bradyrhizobium japonicum",
+   "ncbi_taxonomy_id": 224911,
+   "rcsb_gene_name": [
+    {
+     "value": "bsr0959"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoacyl carrier protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "bsr0959"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

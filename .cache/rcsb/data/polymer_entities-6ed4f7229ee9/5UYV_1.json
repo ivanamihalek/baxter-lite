@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "5UYV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Periplasmic chelated iron-binding protein YfeA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 323
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q56952"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56952"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "yfeA"
+    },
+    {
+     "value": "YPO2439"
+    },
+    {
+     "value": "y1897"
+    },
+    {
+     "value": "YP_2227"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Iron-binding protein YfeA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yfeA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPO2439"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "y1897"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YP_2227"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-28T10:00:00Z",
+  "kit_id": "3IOG",
+  "pdb_id": "3IOG",
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {
+        "kit_id": "3IOG",
+        "root": "kits",
+        "pdb": "3IOG",
+        "force": false,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1
+}

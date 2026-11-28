@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6B9U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase, subunit B:Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 257
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2YJS1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2YJS1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brucella abortus",
+   "ncbi_taxonomy_id": 359391,
+   "rcsb_gene_name": [
+    {
+     "value": "BAB2_0975"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase, subunit B:Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BAB2_0975"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

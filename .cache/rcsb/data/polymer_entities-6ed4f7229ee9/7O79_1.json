@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7O79_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Poly(Beta-D-mannuronate) lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 456
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F0S4Y3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F0S4Y3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudopedobacter saltans (strain ATCC 51119 / DSM 12145 / JCM 21818 / LMG 10337 / NBRC 100064 / NCIMB 13643)",
+   "ncbi_taxonomy_id": 762903,
+   "rcsb_gene_name": [
+    {
+     "value": "Pedsa_3628"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Poly(Beta-D-mannuronate) lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Pedsa_3628"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "rcsb_id": "5LN8",
+ "struct": {
+  "title": "Crystal structure of self-complemented MyfA, the major subunit of Myf fimbriae from Yersinia enterocolitica, in complex with galactose"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CELL ADHESION",
+  "text": "Ig-like fold, beta sandwich, donor-strand complementation, cell adhesion"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.65
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GAL",
+     "name": "beta-D-galactopyranose"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 131
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Fimbrial protein MyfA,Fimbrial protein MyfA"
+   }
+  }
+ ]
+}

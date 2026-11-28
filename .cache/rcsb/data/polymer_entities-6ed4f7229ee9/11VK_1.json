@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "11VK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Novel toxin 15 domain-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 170
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A9X7BBB2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A9X7BBB2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus cereus",
+   "ncbi_taxonomy_id": 1396,
+   "rcsb_gene_name": [
+    {
+     "value": "COK98_17145"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

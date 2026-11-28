@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3DNV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Protein hipA",
+  "pdbx_mutation": "D309Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 440
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P23874"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P23874"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "hipA"
+    },
+    {
+     "value": "b1507"
+    },
+    {
+     "value": "JW1500"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Serine/threonine-protein kinase toxin HipA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hipA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1507"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1500"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

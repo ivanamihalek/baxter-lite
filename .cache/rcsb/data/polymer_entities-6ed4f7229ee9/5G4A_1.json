@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5G4A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside (3'') (9) adenylyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 270
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ZPX9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZPX9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica",
+   "ncbi_taxonomy_id": 28901,
+   "rcsb_gene_name": [
+    {
+     "value": "aadA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside (3'') (9) adenylyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aadA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM1264"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

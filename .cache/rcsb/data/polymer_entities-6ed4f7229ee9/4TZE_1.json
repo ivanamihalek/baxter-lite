@@ -1,0 +1,89 @@
+{
+ "rcsb_id": "4TZE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Class B carbapenemase NDM-5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 231
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "G3K399"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G3K399"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaNDM-5"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaNDM-5"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaNDM"
+       },
+       {
+        "type": "ORF",
+        "value": "CWS33_26475"
+       },
+       {
+        "type": "ORF",
+        "value": "EIZ93_26035"
+       },
+       {
+        "type": "ORF",
+        "value": "ID255_p0115"
+       },
+       {
+        "type": "ORF",
+        "value": "NY836_15970"
+       },
+       {
+        "type": "ORF",
+        "value": "pEC1929_0014"
+       },
+       {
+        "type": "ORF",
+        "value": "PWL68_005154"
+       },
+       {
+        "type": "ORF",
+        "value": "PWL68_005368"
+       },
+       {
+        "type": "ORF",
+        "value": "TUM18780_51250"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

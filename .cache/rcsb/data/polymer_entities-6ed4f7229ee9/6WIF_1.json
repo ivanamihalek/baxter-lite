@@ -1,0 +1,95 @@
+{
+ "rcsb_id": "6WIF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 360
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D6NSN2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D6NSN2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    },
+    {
+     "value": "A7M79_07980"
+    },
+    {
+     "value": "A7M90_05015"
+    },
+    {
+     "value": "BGC29_02775"
+    },
+    {
+     "value": "E5294_06010"
+    },
+    {
+     "value": "FJU36_01670"
+    },
+    {
+     "value": "LV38_01949"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "A7M90_05015"
+       },
+       {
+        "type": "ORF",
+        "value": "AUO97_00745"
+       },
+       {
+        "type": "ORF",
+        "value": "C5U34_00225"
+       },
+       {
+        "type": "ORF",
+        "value": "CBE85_00660"
+       },
+       {
+        "type": "ORF",
+        "value": "F4T83_00690"
+       },
+       {
+        "type": "ORF",
+        "value": "G3N53_12660"
+       },
+       {
+        "type": "ORF",
+        "value": "J6E47_05925"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "rcsb_id": "5IGS",
+ "struct": {
+  "title": "Macrolide 2'-phosphotransferase type I - complex with guanosine and oleandomycin"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSFERASE/ANTIBIOTIC",
+  "text": "macrolide phosphotransferase, kinase, TRANSFERASE-ANTIBIOTIC complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.38
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "IPA",
+     "name": "ISOPROPYL ALCOHOL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GMP",
+     "name": "GUANOSINE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ZIO",
+     "name": "(3S,5R,6S,7R,8R,11R,12S,13R,14S,15S)-6-HYDROXY-5,7,8,11,13,15-HEXAMETHYL-4,10-DIOXO-14-{[3,4,6-TRIDEOXY-3-(DIMETHYLAMINO)-BETA-D-XYLO-HEXOPYRANOSYL]OXY}-1,9-DIOXASPIRO[2.13]HEXADEC-12-YL 2,6-DIDEOXY-3-O-METHYL-ALPHA-L-ARABINO-HEXOPYRANOSIDE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 301
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Macrolide 2'-phosphotransferase"
+   }
+  }
+ ]
+}

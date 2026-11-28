@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "3D3H",
+ "struct": {
+  "title": "Crystal structure of a complex of the peptidoglycan glycosyltransferase domain from Aquifex aeolicus and neryl moenomycin A"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSFERASE/ANTIBIOTIC",
+  "text": "peptidoglycan glycosyltransferase, cell wall biosynthesis, antibiotics, penicillin-binding protein, transglycosylase, moenomycin, Antibiotic resistance, Cell shape, Cell wall biogenesis/degradation, Hydrolase, Inner membrane, Membrane, Multifunctional enzyme, Peptidoglycan synthesis, Signal-anchor, Transmembrane, TRANSFERASE-ANTIBIOTIC COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.31
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "M4O",
+     "name": "(2R)-3-{[(S)-{[(2R,3R,4R,5S,6S)-3-{[(2S,3R,4R,5S,6R)-3-(acetylamino)-5-{[(2S,3R,4R,5S,6R)-3-(acetylamino)-5-{[(2R,3R,4S,5R,6S)-6-carbamoyl-3,4,5-trihydroxytetrahydro-2H-pyran-2-yl]oxy}-4-hydroxy-6-methyltetrahydro-2H-pyran-2-yl]oxy}-4-hydroxy-6-({[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2H-pyran-2-yl]oxy}methyl)tetrahydro-2H-pyran-2-yl]oxy}-6-carbamoyl-4-(carbamoyloxy)-5-hydroxy-5-methyltetrahydro-2H-pyran-2-yl]oxy}(hydroxy)phosphoryl]oxy}-2-{[(2Z)-3,7-dimethylocta-2,6-dien-1-yl]oxy}propanoic acid"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 200
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Penicillin-insensitive transglycosylase"
+   }
+  }
+ ]
+}

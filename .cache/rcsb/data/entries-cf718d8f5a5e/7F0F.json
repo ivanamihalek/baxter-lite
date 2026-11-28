@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "7F0F",
+ "struct": {
+  "title": "Crystal structure of capreomycin phosphotransferase in complex with CMN IIB"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSFERASE",
+  "text": "Cph, phosphotransferase, capreomycin, resistance, TRANSFERASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.1
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 294
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Capreomycin phosphotransferase"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 6
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DPP-ALA-DPP-UAL-MYN-KBE"
+   }
+  }
+ ]
+}

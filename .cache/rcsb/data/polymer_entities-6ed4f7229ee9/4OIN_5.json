@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4OIN_5",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA directed RNA polymerase sigma factor A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 443
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "5",
+  "uniprot_ids": [
+   "Q5SKW1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5SKW1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": [
+    {
+     "value": "rpoD"
+    },
+    {
+     "value": "TTHA0532"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RNA polymerase sigma factor SigA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sigA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA0532"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "4BD0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BETA-LACTAMASE TOHO-1",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q47066"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q47066"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI BL21",
+   "ncbi_taxonomy_id": 511693,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase Toho-1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bla"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

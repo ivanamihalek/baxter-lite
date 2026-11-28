@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1QJV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PECTIN METHYLESTERASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 342
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0C1A8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0C1A8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ERWINIA CHRYSANTHEMI",
+   "ncbi_taxonomy_id": 556,
+   "rcsb_gene_name": [
+    {
+     "value": "PEMA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectinesterase A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pemA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pem"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

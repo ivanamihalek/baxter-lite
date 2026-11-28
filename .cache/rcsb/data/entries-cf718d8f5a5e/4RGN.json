@@ -1,0 +1,130 @@
+{
+ "rcsb_id": "4RGN",
+ "struct": {
+  "title": "Structure of Staphylococcal Enterotoxin B bound to two neutralizing antibodies, 14G8 and 6D3"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN/IMMUNE SYSTEM",
+  "text": "Neutralizing antibody, Staphylococcal enterotoxin B, TOXIN-IMMUNE SYSTEM complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.698
+  ],
+  "deposited_polymer_entity_instance_count": 10
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B2",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "pentameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A3",
+      "B1",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "pentameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 245
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Enterotoxin type B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 222
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "14G8 heavy chain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 214
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "14G8 light chain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 221
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "6D3 heavy chain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "5"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 220
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "6D3 light chain"
+   }
+  }
+ ]
+}

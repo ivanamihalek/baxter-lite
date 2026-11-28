@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "9MUI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ADP-ribosyltransferase binding component",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 127
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A8DS70"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8DS70"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile",
+   "ncbi_taxonomy_id": 1496,
+   "rcsb_gene_name": [
+    {
+     "value": "cdtB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ADP-ribosyltransferase binding component"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdtB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pagA"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1402366_01510"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

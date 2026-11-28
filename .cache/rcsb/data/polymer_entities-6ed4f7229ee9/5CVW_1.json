@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5CVW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional hemolysin/adenylate cyclase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 153
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "J7QLC0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "J7QLC0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bordetella pertussis (strain ATCC 9797 / DSM 5571 / NCTC 10739 / 18323)",
+   "ncbi_taxonomy_id": 568706,
+   "rcsb_gene_name": [
+    {
+     "value": "cya"
+    },
+    {
+     "value": "cyaA"
+    },
+    {
+     "value": "BN118_0468"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional hemolysin/adenylate cyclase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cya"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cyaA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BN118_0468"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

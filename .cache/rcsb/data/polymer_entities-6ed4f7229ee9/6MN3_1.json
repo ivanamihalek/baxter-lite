@@ -1,0 +1,230 @@
+{
+ "rcsb_id": "6MN3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside N(3)-acetyltransferase, AAC(3)-IVa",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 260
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q306W4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q306W4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "aacC4"
+    },
+    {
+     "value": "aac(3)"
+    },
+    {
+     "value": "aac(3)-IV"
+    },
+    {
+     "value": "aac(3)IV"
+    },
+    {
+     "value": "B9T59_28975"
+    },
+    {
+     "value": "BEN53_26235"
+    },
+    {
+     "value": "BJJ90_27515"
+    },
+    {
+     "value": "BK373_27930"
+    },
+    {
+     "value": "BK400_28640"
+    },
+    {
+     "value": "BVL39_27730"
+    },
+    {
+     "value": "BZL31_07055"
+    },
+    {
+     "value": "BZL69_29365"
+    },
+    {
+     "value": "C5P01_27985"
+    },
+    {
+     "value": "C7235_00480"
+    },
+    {
+     "value": "CR538_26885"
+    },
+    {
+     "value": "CWS33_26775"
+    },
+    {
+     "value": "CXB56_01995"
+    },
+    {
+     "value": "DK267_24825"
+    },
+    {
+     "value": "DK268_23980"
+    },
+    {
+     "value": "DK278_24785"
+    },
+    {
+     "value": "DK279_23955"
+    },
+    {
+     "value": "DK288_24810"
+    },
+    {
+     "value": "DK289_23980"
+    },
+    {
+     "value": "pEC012_00026"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(3)-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacC4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(3)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(3)-IV"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(3)-IVa"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(3)IV"
+       },
+       {
+        "type": "ORF",
+        "value": "BK300_27615"
+       },
+       {
+        "type": "ORF",
+        "value": "CF22_004581"
+       },
+       {
+        "type": "ORF",
+        "value": "CF22_005338"
+       },
+       {
+        "type": "ORF",
+        "value": "CR538_26885"
+       },
+       {
+        "type": "ORF",
+        "value": "CWS33_26775"
+       },
+       {
+        "type": "ORF",
+        "value": "D9E49_23800"
+       },
+       {
+        "type": "ORF",
+        "value": "D9E49_28790"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_25065"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_27740"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_28805"
+       },
+       {
+        "type": "ORF",
+        "value": "GAJ12_08105"
+       },
+       {
+        "type": "ORF",
+        "value": "GAJ12_27135"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_26630"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_29505"
+       },
+       {
+        "type": "ORF",
+        "value": "HEP34_004625"
+       },
+       {
+        "type": "ORF",
+        "value": "HEP34_005445"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_005607"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_005921"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_005274"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_005656"
+       },
+       {
+        "type": "ORF",
+        "value": "OFN31_24700"
+       },
+       {
+        "type": "ORF",
+        "value": "pEC012_00026"
+       },
+       {
+        "type": "ORF",
+        "value": "QO046_27140"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

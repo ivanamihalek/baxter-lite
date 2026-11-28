@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2ICI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Exotoxin I",
+  "pdbx_mutation": "L14(MSE), L55(MSE), C80S, L190(MSE)"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 227
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1CQP3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1CQP3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 1314,
+   "rcsb_gene_name": [
+    {
+     "value": "speI"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enterotoxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "speA2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MGAS9429_Spy0850"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

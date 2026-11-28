@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4XOD",
+ "struct": {
+  "title": "Crystal structure of a FimH*DsG complex from E.coli F18"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CELL ADHESION",
+  "text": "type I pilus, catch-bond, cell adhesion, lectin, UPEC, bacterial adhesin, UTI, mannose"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.14
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 279
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "FimH protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 14
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "FimG protein"
+   }
+  }
+ ]
+}

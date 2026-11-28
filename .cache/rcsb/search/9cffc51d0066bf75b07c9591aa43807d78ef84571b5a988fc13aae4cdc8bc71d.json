@@ -1,0 +1,312 @@
+{
+ "request": {
+  "query": {
+   "type": "group",
+   "logical_operator": "and",
+   "nodes": [
+    {
+     "type": "group",
+     "logical_operator": "and",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "2"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_entity_polymer_type",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "Protein"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_sample_sequence_length",
+        "operator": "range",
+        "negation": false,
+        "value": {
+         "from": 100,
+         "to": 600,
+         "include_lower": true,
+         "include_upper": true
+        }
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.resolution_combined",
+        "operator": "less_or_equal",
+        "negation": false,
+        "value": 2.8
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "exptl.method",
+        "operator": "in",
+        "negation": false,
+        "value": [
+         "X-RAY DIFFRACTION",
+         "ELECTRON MICROSCOPY"
+        ]
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "UniProt"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "or",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 1
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 2
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "full_text",
+       "parameters": {
+        "value": "\"aminoglycoside\""
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "and",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.type",
+          "operator": "in",
+          "negation": false,
+          "value": [
+           "GO",
+           "InterPro",
+           "Pfam"
+          ]
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.name",
+          "operator": "contains_phrase",
+          "negation": false,
+          "value": "aminoglycoside"
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "struct.title",
+        "operator": "contains_words",
+        "negation": false,
+        "value": "mutant mutants mutation mutations variant variants substitution"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "struct_keywords.text",
+        "operator": "contains_words",
+        "negation": false,
+        "value": "mutant mutants mutation mutations variant variants substitution"
+       },
+       "node_id": 0
+      }
+     ]
+    }
+   ]
+  },
+  "return_type": "polymer_entity",
+  "rows": 400,
+  "sort": []
+ },
+ "total_count": 114,
+ "result_set": [
+  "3TDW_1",
+  "6CH4_1",
+  "3W0M_1",
+  "5IQI_1",
+  "3W0O_1",
+  "3W0N_1",
+  "3W0P_1",
+  "3W0R_1",
+  "3W0Q_1",
+  "5IQH_1",
+  "5IH0_1",
+  "3N0M_1",
+  "3N0S_1",
+  "3KZL_1",
+  "6MN4_1",
+  "8Q6U_1",
+  "6MN5_1",
+  "1XVU_1",
+  "2VJO_1",
+  "6NLT_1",
+  "6P01_1",
+  "7UUO_1",
+  "6P04_1",
+  "8PN7_1",
+  "8PN8_1",
+  "9CTD_1",
+  "9CTD_2",
+  "6NMK_1",
+  "6MN2_1",
+  "6NML_1",
+  "6P06_1",
+  "6MN1_1",
+  "7KES_1",
+  "6P08_1",
+  "6J1I_1",
+  "4N8I_1",
+  "4N8J_1",
+  "6NMN_1",
+  "6J1G_1",
+  "6MN0_1",
+  "6NMM_1",
+  "7LBZ_1",
+  "7O1I_1",
+  "1VGR_1",
+  "7O1L_1",
+  "7LDC_1",
+  "2WL5_1",
+  "2WL5_2",
+  "7LCL_1",
+  "6YBQ_1",
+  "2WKT_1",
+  "2WKT_2",
+  "6J1J_1",
+  "7LCA_1",
+  "7LD2_1",
+  "7LDT_1",
+  "7KPP_1",
+  "6YUS_1",
+  "2NU7_1",
+  "2NU7_2",
+  "2NU6_1",
+  "2NU8_2",
+  "2NU6_2",
+  "2NU8_1",
+  "3R34_1",
+  "5DBV_1",
+  "7LDW_1",
+  "3VBN_1",
+  "3VBP_1",
+  "2WL4_4",
+  "2WL4_2",
+  "2WL4_1",
+  "2WL4_3",
+  "1JLL_2",
+  "1JLL_1",
+  "2WDS_1",
+  "2WDY_1",
+  "3VBM_1",
+  "2VTZ_1",
+  "2WKV_1",
+  "4EAA_1",
+  "5EGJ_1",
+  "3R3A_1",
+  "4EAB_1",
+  "7S43_1",
+  "3VBK_1",
+  "3VBL_1",
+  "3P3I_1",
+  "5T02_1",
+  "6PCB_1",
+  "7OY1_1",
+  "6PCC_1",
+  "3S6G_1",
+  "5XUH_1",
+  "4EQR_1",
+  "4EQS_1",
+  "6PCD_1",
+  "5KGA_1",
+  "4EQW_1",
+  "3NTD_1",
+  "4OCG_1",
+  "4UBT_1",
+  "3NT6_1",
+  "7PGJ_1",
+  "3VEX_1",
+  "7OWB_1",
+  "3VF4_1",
+  "5BW4_1",
+  "3VEZ_1",
+  "7PHD_1",
+  "7PHE_1",
+  "4WXH_1",
+  "7PHF_1",
+  "7PGA_1"
+ ]
+}

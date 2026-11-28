@@ -1,0 +1,547 @@
+{
+  "created_utc": "2026-11-28T21:29:01Z",
+  "kit_id": "1KZN",
+  "ligand": {
+    "source": "https://files.rcsb.org/download/1KZN.cif.gz",
+    "structure_file": "work/1KZN.cif.gz",
+    "assembly": "1",
+    "cutoff_angstrom": 4.5,
+    "target_chain": "A",
+    "target_entity": {
+      "entity_id": "1",
+      "label_asym_id": "A",
+      "description": "DNA GYRASE SUBUNIT B",
+      "length": 205,
+      "uniprot": "P06982"
+    },
+    "chosen": {
+      "id": "CBN",
+      "entity_type": "non-polymer",
+      "entity_id": "2",
+      "chain": "A",
+      "label_asym_id": "B",
+      "auth_seq_id": 1,
+      "auth_ins_code": null,
+      "name": "CLOROBIOCIN",
+      "formula": "C35 H37 Cl N2 O11",
+      "copies": 1,
+      "target_chain": "A",
+      "heavy_atoms": 49,
+      "contact_residues": 20,
+      "buried_fraction": 0.64,
+      "buried_area": 983.79,
+      "plausible": true,
+      "score": 12.5,
+      "reasons": [
+        "+3.00 49 heavy atoms",
+        "+1.00 half buried, 63.65%",
+        "+2.00 20 contacting residues",
+        "+3.00 buried area 983.79 A^2",
+        "+1.50 DrugBank DB03966",
+        "+2.00 contacts UniProt active site, binding site residues (label_seq_id 29, 33, 81, 106)"
+      ],
+      "forced": false
+    },
+    "rejected": [
+      {
+        "id": "HOH",
+        "entity_type": "water",
+        "entity_id": null,
+        "chain": null,
+        "label_asym_id": null,
+        "auth_seq_id": null,
+        "auth_ins_code": null,
+        "name": "water",
+        "formula": null,
+        "copies": 164,
+        "target_chain": null,
+        "heavy_atoms": null,
+        "contact_residues": null,
+        "buried_fraction": null,
+        "buried_area": null,
+        "plausible": false,
+        "score": null,
+        "reasons": [
+          "solvent (water)"
+        ],
+        "reason": "solvent (water)"
+      }
+    ],
+    "interface": [
+      {
+        "auth_seq_id": 43,
+        "auth_ins_code": null,
+        "label_seq_id": 29,
+        "residue": "VAL",
+        "min_distance": 3.78,
+        "contacts": 4,
+        "buried_area": 9.78,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.06
+      },
+      {
+        "auth_seq_id": 46,
+        "auth_ins_code": null,
+        "label_seq_id": 32,
+        "residue": "ASN",
+        "min_distance": 2.76,
+        "contacts": 31,
+        "buried_area": 52.6,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.36
+      },
+      {
+        "auth_seq_id": 47,
+        "auth_ins_code": null,
+        "label_seq_id": 33,
+        "residue": "ALA",
+        "min_distance": 3.88,
+        "contacts": 9,
+        "buried_area": 8.69,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.07
+      },
+      {
+        "auth_seq_id": 49,
+        "auth_ins_code": null,
+        "label_seq_id": 35,
+        "residue": "ASP",
+        "min_distance": 3.83,
+        "contacts": 2,
+        "buried_area": 13.13,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.49
+      },
+      {
+        "auth_seq_id": 50,
+        "auth_ins_code": null,
+        "label_seq_id": 36,
+        "residue": "GLU",
+        "min_distance": 3.33,
+        "contacts": 19,
+        "buried_area": 32.26,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.16
+      },
+      {
+        "auth_seq_id": 71,
+        "auth_ins_code": null,
+        "label_seq_id": 57,
+        "residue": "VAL",
+        "min_distance": 3.12,
+        "contacts": 5,
+        "buried_area": 5.86,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.04
+      },
+      {
+        "auth_seq_id": 72,
+        "auth_ins_code": null,
+        "label_seq_id": 58,
+        "residue": "GLN",
+        "min_distance": 4.0,
+        "contacts": 3,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.33
+      },
+      {
+        "auth_seq_id": 73,
+        "auth_ins_code": null,
+        "label_seq_id": 59,
+        "residue": "ASP",
+        "min_distance": 2.81,
+        "contacts": 13,
+        "buried_area": 8.93,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.15
+      },
+      {
+        "auth_seq_id": 76,
+        "auth_ins_code": null,
+        "label_seq_id": 62,
+        "residue": "ARG",
+        "min_distance": 3.44,
+        "contacts": 37,
+        "buried_area": 49.03,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.4
+      },
+      {
+        "auth_seq_id": 77,
+        "auth_ins_code": null,
+        "label_seq_id": 63,
+        "residue": "GLY",
+        "min_distance": 3.2,
+        "contacts": 4,
+        "buried_area": 5.75,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.06
+      },
+      {
+        "auth_seq_id": 78,
+        "auth_ins_code": null,
+        "label_seq_id": 64,
+        "residue": "ILE",
+        "min_distance": 3.6,
+        "contacts": 14,
+        "buried_area": 33.96,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.17
+      },
+      {
+        "auth_seq_id": 79,
+        "auth_ins_code": null,
+        "label_seq_id": 65,
+        "residue": "PRO",
+        "min_distance": 3.69,
+        "contacts": 30,
+        "buried_area": 62.9,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.4
+      },
+      {
+        "auth_seq_id": 86,
+        "auth_ins_code": null,
+        "label_seq_id": 76,
+        "residue": "ALA",
+        "min_distance": 4.01,
+        "contacts": 2,
+        "buried_area": 22.5,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.36
+      },
+      {
+        "auth_seq_id": 90,
+        "auth_ins_code": null,
+        "label_seq_id": 80,
+        "residue": "ILE",
+        "min_distance": 3.59,
+        "contacts": 7,
+        "buried_area": 47.8,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.38
+      },
+      {
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 81,
+        "residue": "MET",
+        "min_distance": 4.19,
+        "contacts": 1,
+        "buried_area": 2.52,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.01
+      },
+      {
+        "auth_seq_id": 120,
+        "auth_ins_code": null,
+        "label_seq_id": 106,
+        "residue": "VAL",
+        "min_distance": 4.0,
+        "contacts": 2,
+        "buried_area": 9.94,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.08
+      },
+      {
+        "auth_seq_id": 136,
+        "auth_ins_code": null,
+        "label_seq_id": 122,
+        "residue": "ARG",
+        "min_distance": 2.96,
+        "contacts": 11,
+        "buried_area": 26.2,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.23
+      },
+      {
+        "auth_seq_id": 165,
+        "auth_ins_code": null,
+        "label_seq_id": 151,
+        "residue": "THR",
+        "min_distance": 3.08,
+        "contacts": 15,
+        "buried_area": 22.77,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.15
+      },
+      {
+        "auth_seq_id": 166,
+        "auth_ins_code": null,
+        "label_seq_id": 152,
+        "residue": "MET",
+        "min_distance": 4.37,
+        "contacts": 2,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.15
+      },
+      {
+        "auth_seq_id": 167,
+        "auth_ins_code": null,
+        "label_seq_id": 153,
+        "residue": "VAL",
+        "min_distance": 4.19,
+        "contacts": 1,
+        "buried_area": 7.55,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.05
+      }
+    ]
+  },
+  "mutation": {
+    "source": "computed",
+    "weights_file": "data/mutation_weights.yaml",
+    "weights_sha256": "ec5c2f81631413f4db1f71525c589138197da53f6df5dca8361cd834c4935fb7",
+    "structure_file": "work/1KZN.cif.gz",
+    "target_chain": "A",
+    "known_mutation": null,
+    "forced": null,
+    "top": 3,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 77,
+          "auth_ins_code": null,
+          "label_seq_id": 63,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G77R"
+        },
+        "score": 7.64,
+        "components": {
+          "steric_clash": 3.21,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.1,
+          "charge_change": 2.33,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Gly77 of chain A touches the ligand at 3.20 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.06) and sits in a tightly packed environment (52 heavy atoms within 6.00 A of its side chain, 94.55% of a full shell). Replacing it by arginine adds 113.30 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 77,
+          "auth_ins_code": null,
+          "label_seq_id": 63,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G77K"
+        },
+        "score": 7.51,
+        "components": {
+          "steric_clash": 3.08,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.1,
+          "charge_change": 2.33,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Gly77 of chain A touches the ligand at 3.20 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.06) and sits in a tightly packed environment (52 heavy atoms within 6.00 A of its side chain, 94.55% of a full shell). Replacing it by lysine adds 108.50 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and buries the polar side chain of lysine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 50,
+          "auth_ins_code": null,
+          "label_seq_id": 36,
+          "name": "GLU"
+        },
+        "replacement": {
+          "letter": "P",
+          "name": "PRO",
+          "from_letter": "E",
+          "from_name": "GLU",
+          "label": "E50P"
+        },
+        "score": 7.43,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.26,
+          "polarity_change": 1.32,
+          "charge_change": 1.35,
+          "hydrogen_bond_loss": 1.5,
+          "proline_introduction": 3.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Glu50 of chain A touches the ligand at 3.33 A with 19 atom contacts, is largely buried (relative solvent accessibility 0.16) and sits in a tightly packed environment (45 heavy atoms within 6.00 A of its side chain, 81.82% of a full shell). Replacing it by proline introduces a proline in the middle of a helix, which strains the backbone and distorts the whole contact, loses the hydrogen bond the glutamate makes to the ligand, which proline cannot replace, and removes the charge of the glutamate side chain."
+      }
+    ]
+  },
+  "pdb_id": "1KZN",
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:29:01Z",
+      "args": {
+        "kit_id": "1KZN",
+        "root": "kits",
+        "pdb": "1KZN",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/02_pick_ligand.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:29:01Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "ligand": null,
+        "chain": null,
+        "cutoff": 4.5,
+        "assembly": null,
+        "list": false,
+        "force": false,
+        "no_annotations": false,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:29:08Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": null,
+        "to": null,
+        "top": 10,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": true,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:30:43Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": null,
+        "to": null,
+        "top": 10,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": true,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:32:54Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": "77",
+        "to": "TRP",
+        "top": 4,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": true,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:32:54Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": null,
+        "to": null,
+        "top": 3,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:35:02Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": null,
+        "to": null,
+        "top": 10,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T21:46:33Z",
+      "args": {
+        "kit_dir": "kits/1KZN",
+        "residue": null,
+        "to": null,
+        "top": 3,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": false,
+        "force": true,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1
+}

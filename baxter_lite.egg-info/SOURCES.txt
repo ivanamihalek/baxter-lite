@@ -8,3 +8,5 @@ baxter_lite.egg-info/top_level.txt
 baxterlite/__init__.py
 baxterlite/kitstate.py
 baxterlite/log.py
+tests/test_00_init.py
+tests/test_01_find_candidates.py

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6HPB_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Antitoxin HicB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 138
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P67697"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P67697"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli 2-222-05_S4_C3",
+   "ncbi_taxonomy_id": 1444264,
+   "rcsb_gene_name": [
+    {
+     "value": "hicB"
+    },
+    {
+     "value": "ydcQ"
+    },
+    {
+     "value": "b1438"
+    },
+    {
+     "value": "JW1433"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Antitoxin HicB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hicB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ydcQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1438"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1433"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

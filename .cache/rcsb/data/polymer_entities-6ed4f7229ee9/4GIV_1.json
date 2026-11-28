@@ -1,0 +1,110 @@
+{
+ "rcsb_id": "4GIV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ubiquitin-like protein SMT3, Peptidyl-prolyl cis-trans isomerase",
+  "pdbx_mutation": "D44G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 209
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q12306",
+   "Q3JK38"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q12306"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3JK38"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Saccharomyces cerevisiae",
+   "ncbi_taxonomy_id": 559292,
+   "rcsb_gene_name": [
+    {
+     "value": "BURPS1710b_A0907"
+    },
+    {
+     "value": "SMT3"
+    },
+    {
+     "value": "YDR510W"
+    },
+    {
+     "value": "D9719.15"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Burkholderia pseudomallei",
+   "ncbi_taxonomy_id": 320372,
+   "rcsb_gene_name": [
+    {
+     "value": "BURPS1710b_A0907"
+    },
+    {
+     "value": "SMT3"
+    },
+    {
+     "value": "YDR510W"
+    },
+    {
+     "value": "D9719.15"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ubiquitin-related modifier"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "SMT3"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YDR510W"
+       },
+       {
+        "type": "ORF",
+        "value": "D9719.15"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidyl-prolyl cis-trans isomerase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BURPS1710b_A0907"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

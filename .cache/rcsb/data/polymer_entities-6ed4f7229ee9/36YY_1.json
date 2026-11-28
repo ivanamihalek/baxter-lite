@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "36YY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DUF190",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 122
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1W1WVA9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1W1WVA9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nitratiruptor tergarcus",
+   "ncbi_taxonomy_id": 269259,
+   "rcsb_gene_name": [
+    {
+     "value": "SAMN05660197_1958"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "SAMN05660197_1958"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7XKS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pectate lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 304
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0P0J4R7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0P0J4R7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Alkalihalobacillus clausii",
+   "ncbi_taxonomy_id": 79880,
+   "rcsb_gene_name": [
+    {
+     "value": "pelA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectate lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pelA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

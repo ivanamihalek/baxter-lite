@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1QRS_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN (GLUTAMINYL-TRNA SYNTHETASE (E.C.6.1.1.18))",
+  "pdbx_mutation": "D235N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 553
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P00962"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00962"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "GLNS7"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glutamine--tRNA ligase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "glnS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0680"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0666"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

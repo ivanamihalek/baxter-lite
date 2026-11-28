@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "1XDT",
+ "struct": {
+  "title": "COMPLEX OF DIPHTHERIA TOXIN AND HEPARIN-BINDING EPIDERMAL GROWTH FACTOR"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "COMPLEX (TOXIN/GROWTH FACTOR)",
+  "text": "COMPLEX (TOXIN-GROWTH FACTOR), DIPHTHERIA TOXIN, RECEPTOR, HEPARIN-BINDING EPIDERMAL GROWTH FACTOR, EPIDERMAL GROWTH FACTOR, COMPLEX (TOXIN-GROWTH FACTOR) complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.65
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 79
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEPARIN-BINDING EPIDERMAL GROWTH FACTOR"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 535
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DIPHTHERIA TOXIN"
+   }
+  }
+ ]
+}

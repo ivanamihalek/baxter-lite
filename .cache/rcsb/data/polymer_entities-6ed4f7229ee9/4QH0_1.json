@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "4QH0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA-entry nuclease (Competence-specific nuclease)",
+  "pdbx_mutation": "H148A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 225
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "R5A2Y6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "R5A2Y6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus agalactiae ILRI112",
+   "ncbi_taxonomy_id": 1318615,
+   "rcsb_gene_name": [
+    {
+     "value": "SAIL_8320"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

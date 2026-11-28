@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4Z3T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Factor H binding protein variant A10_001",
+  "pdbx_mutation": "L130R, G133D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 267
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6VS32"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6VS32"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis",
+   "ncbi_taxonomy_id": 487,
+   "rcsb_gene_name": [
+    {
+     "value": "fhbp"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Factor H binding protein variant A10_001"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fhbp"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

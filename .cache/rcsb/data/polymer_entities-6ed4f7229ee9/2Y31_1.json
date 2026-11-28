@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2Y31_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PUTATIVE REPRESSOR SIMREG2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 267
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9AMH9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9AMH9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOMYCES ANTIBIOTICUS",
+   "ncbi_taxonomy_id": 1890,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative repressor SimReg2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "simReg2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sim16"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

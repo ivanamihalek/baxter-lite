@@ -1,0 +1,93 @@
+{
+ "rcsb_id": "3FRH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "16S rRNA methylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q763K9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q763K9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "rmtB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "16S rRNA (guanine(1405)-N(7))-methyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rmtB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "RmtB"
+       },
+       {
+        "type": "ORF",
+        "value": "AKG29_00615"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_05536"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_26945"
+       },
+       {
+        "type": "ORF",
+        "value": "IDONEFKE_05269"
+       },
+       {
+        "type": "ORF",
+        "value": "IPF_158"
+       },
+       {
+        "type": "ORF",
+        "value": "pHN3A11_015"
+       },
+       {
+        "type": "ORF",
+        "value": "pHN7A8_021"
+       },
+       {
+        "type": "ORF",
+        "value": "pHNFP460_047"
+       },
+       {
+        "type": "ORF",
+        "value": "TUM18780_46020"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

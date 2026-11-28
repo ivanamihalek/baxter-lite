@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3MQ2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "16S rRNA methyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 218
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P25920"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P25920"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces sp. DSM 40477",
+   "ncbi_taxonomy_id": 1933,
+   "rcsb_gene_name": [
+    {
+     "value": "kamb"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "16S rRNA (adenine(1408)-N(1))-methyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "kamB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

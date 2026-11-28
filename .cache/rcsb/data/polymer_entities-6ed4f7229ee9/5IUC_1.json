@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5IUC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Platelet binding protein GspB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 127
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q939N5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q939N5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus gordonii",
+   "ncbi_taxonomy_id": 1302,
+   "rcsb_gene_name": [
+    {
+     "value": "gspB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Platelet binding protein GspB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gspB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

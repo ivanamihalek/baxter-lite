@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "5LO7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fimbrial protein MyfA,Fimbrial protein MyfA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 131
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P33406"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P33406"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia enterocolitica",
+   "ncbi_taxonomy_id": 630,
+   "rcsb_gene_name": [
+    {
+     "value": "myfA"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Yersinia enterocolitica",
+   "ncbi_taxonomy_id": 630,
+   "rcsb_gene_name": [
+    {
+     "value": "myfA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fimbrial protein MyfA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "myfA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

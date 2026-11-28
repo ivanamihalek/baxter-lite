@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "8YVW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "(S)-2-haloacid dehalogenase",
+  "pdbx_mutation": "D12N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 240
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B2Z3V8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B2Z3V8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas sp. A2C",
+   "ncbi_taxonomy_id": 533317,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "L-azetidine-2-carboxylate hydrolase"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "9KRF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Alpha-hemolysin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 293
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2G1X0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2G1X0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "hly"
+    },
+    {
+     "value": "hla"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Alpha-hemolysin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hly"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hla"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_01121"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

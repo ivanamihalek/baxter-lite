@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6GHT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable phosphite transport system-binding protein HtxB",
+  "pdbx_mutation": "D206A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 274
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O69061"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O69061"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas stutzeri",
+   "ncbi_taxonomy_id": 316,
+   "rcsb_gene_name": [
+    {
+     "value": "htxB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable phosphite transport system-binding protein HtxB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "htxB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

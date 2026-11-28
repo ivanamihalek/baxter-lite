@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6ASM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Phosphoenolpyruvate carboxykinase (ATP)",
+  "pdbx_mutation": "G209S, K212C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 546
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P22259"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P22259"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "pckA"
+    },
+    {
+     "value": "pck"
+    },
+    {
+     "value": "b3403"
+    },
+    {
+     "value": "JW3366"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Phosphoenolpyruvate carboxykinase (ATP)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pckA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pck"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3403"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3366"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

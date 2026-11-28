@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4OCF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thiol:disulfide interchange protein",
+  "pdbx_mutation": "C30S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 190
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B4EZ68"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B4EZ68"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Proteus mirabilis",
+   "ncbi_taxonomy_id": 529507,
+   "rcsb_gene_name": [
+    {
+     "value": "dsbA"
+    },
+    {
+     "value": "PMI2828"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Thiol:disulfide interchange protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dsbA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PMI2828"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

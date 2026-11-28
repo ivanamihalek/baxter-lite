@@ -1,0 +1,71 @@
+{
+ "rcsb_id": "3GN5_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HTH-type transcriptional regulator MQSA (YGIT/b3021)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 133
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q46864"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q46864"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ygiT"
+    },
+    {
+     "value": "b3021"
+    },
+    {
+     "value": "JW2989"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Antitoxin MqsA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mqsA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ygiT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3021"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2989"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

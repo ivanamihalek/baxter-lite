@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4R39_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Blue-light-activated histidine kinase 2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 232
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2NB77"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2NB77"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Erythrobacter litoralis HTCC2594",
+   "ncbi_taxonomy_id": 314225,
+   "rcsb_gene_name": [
+    {
+     "value": "ELI_04860"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Blue-light-activated histidine kinase 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ELI_04860"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

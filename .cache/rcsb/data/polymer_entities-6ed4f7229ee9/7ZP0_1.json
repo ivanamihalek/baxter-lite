@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "7ZP0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 217
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P77485"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P77485"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli 'BL21-Gold(DE3)pLysS AG'",
+   "ncbi_taxonomy_id": 866768,
+   "rcsb_gene_name": [
+    {
+     "value": "cusS"
+    },
+    {
+     "value": "CWS33_25405"
+    },
+    {
+     "value": "GNZ05_00640"
+    },
+    {
+     "value": "NCTC8985_02504"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor histidine kinase CusS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cusS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ybcZ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0570"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5082"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

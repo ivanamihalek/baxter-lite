@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "3ZPP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CELL WALL SURFACE ANCHOR FAMILY PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 443
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2URN9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2URN9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOCOCCUS PNEUMONIAE",
+   "ncbi_taxonomy_id": 170187,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell wall surface anchor family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_1833"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

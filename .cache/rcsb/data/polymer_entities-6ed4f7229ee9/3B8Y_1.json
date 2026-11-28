@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3B8Y_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Endo-pectate lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 344
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O50325"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O50325"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Erwinia chrysanthemi",
+   "ncbi_taxonomy_id": 556,
+   "rcsb_gene_name": [
+    {
+     "value": "pelI"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pectate lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pelI"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

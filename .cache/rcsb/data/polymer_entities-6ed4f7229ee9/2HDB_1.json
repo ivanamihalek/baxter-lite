@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2HDB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HMG-CoA synthase",
+  "pdbx_mutation": "A110G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 383
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9FD71"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9FD71"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis",
+   "ncbi_taxonomy_id": 1351,
+   "rcsb_gene_name": [
+    {
+     "value": "mvaS"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hydroxymethylglutaryl-CoA synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mvaS"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

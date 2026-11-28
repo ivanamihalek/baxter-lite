@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2YPV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LIPOPROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9JXV4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9JXV4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "NEISSERIA MENINGITIDIS MC58",
+   "ncbi_taxonomy_id": 122586,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Factor H binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fhbP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NMB1870"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

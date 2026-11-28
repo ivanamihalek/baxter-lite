@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "9SJ9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "S8 family peptidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 559
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A031WJ37"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A031WJ37"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile",
+   "ncbi_taxonomy_id": 1496,
+   "rcsb_gene_name": [
+    {
+     "value": "cspC"
+    },
+    {
+     "value": "cspC_2"
+    },
+    {
+     "value": "BN1095_330133"
+    },
+    {
+     "value": "KRM00_001799"
+    },
+    {
+     "value": "SAMEA1402399_00500"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "S8 family peptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cspC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cspC_2"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1095_330133"
+       },
+       {
+        "type": "ORF",
+        "value": "KRM00_001799"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1402399_00500"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

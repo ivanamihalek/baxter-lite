@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3GQB_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "V-type ATP synthase beta chain",
+  "pdbx_mutation": "C264S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 464
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q56404"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56404"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": [
+    {
+     "value": "atpB"
+    },
+    {
+     "value": "TTHA1272"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "V-type ATP synthase beta chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "atpB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1272"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "rcsb_id": "1DM0",
+ "struct": {
+  "title": "SHIGA TOXIN"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "AB5 STRUCTURE, POLYPEPTIDE A, BLOCKING, ACTIVE SITE, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 12
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A10",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dodecameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A5",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A5"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A5",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A5"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 69
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "SHIGA TOXIN B SUBUNIT"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 287
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "SHIGA TOXIN A SUBUNIT"
+   }
+  }
+ ]
+}

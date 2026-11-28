@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7BYE_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 112
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A6TJ73"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A6TJ73"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae subsp. pneumoniae (strain ATCC 700721 / MGH 78578)",
+   "ncbi_taxonomy_id": 272620,
+   "rcsb_gene_name": [
+    {
+     "value": "KPN_pKPN7p10264"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "KPN_pKPN7p10264"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

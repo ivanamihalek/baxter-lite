@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7ZAO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sialidase (Neuraminidase) family protein-like protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 462
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3B6VYW6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3B6VYW6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brachyspira pilosicoli",
+   "ncbi_taxonomy_id": 52584,
+   "rcsb_gene_name": [
+    {
+     "value": "BPP43_05035"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sialidase (Neuraminidase) family protein-like protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BPP43_05035"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

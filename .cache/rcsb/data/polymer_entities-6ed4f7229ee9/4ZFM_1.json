@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4ZFM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative 6-phospho-beta-galactobiosidase",
+  "pdbx_mutation": "E170Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 485
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "W8QF82"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "W8QF82"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Geobacillus stearothermophilus",
+   "ncbi_taxonomy_id": 1422,
+   "rcsb_gene_name": [
+    {
+     "value": "gan1D"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative 6-phospho-beta-galactobiosidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gan1D"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

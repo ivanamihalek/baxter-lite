@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6VDA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ZT_dimer domain-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 101
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9WZX9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WZX9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima (strain ATCC 43589 / MSB8 / DSM 3109 / JCM 10099)",
+   "ncbi_taxonomy_id": 243274,
+   "rcsb_gene_name": [
+    {
+     "value": "TM_0876"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0876"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

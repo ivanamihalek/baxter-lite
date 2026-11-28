@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3R2N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytidine deaminase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 138
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3MRL9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3MRL9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium leprae",
+   "ncbi_taxonomy_id": 561304,
+   "rcsb_gene_name": [
+    {
+     "value": "cdd"
+    },
+    {
+     "value": "MLBr02174"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytidine deaminase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdd"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MLBr02174"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

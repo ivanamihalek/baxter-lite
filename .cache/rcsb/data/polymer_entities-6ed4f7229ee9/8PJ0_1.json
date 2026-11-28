@@ -1,0 +1,88 @@
+{
+ "rcsb_id": "8PJ0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "3-oxoacyl-[acyl-carrier-protein] synthase 2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 412
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O54440"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O54440"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "fabF1"
+    },
+    {
+     "value": "PA2965"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "3-oxoacyl-[acyl-carrier-protein] synthase 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fabF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "fabF_2"
+       },
+       {
+        "type": "ORF",
+        "value": "CAZ10_04465"
+       },
+       {
+        "type": "ORF",
+        "value": "DT376_07200"
+       },
+       {
+        "type": "ORF",
+        "value": "GNQ48_10520"
+       },
+       {
+        "type": "ORF",
+        "value": "GUL26_15700"
+       },
+       {
+        "type": "ORF",
+        "value": "IPC1295_02675"
+       },
+       {
+        "type": "ORF",
+        "value": "L4V69_13675"
+       },
+       {
+        "type": "ORF",
+        "value": "PAERUG_P19_London_7_VIM_2_05_10_03679"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

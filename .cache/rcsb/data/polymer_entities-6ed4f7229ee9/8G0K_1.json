@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "8G0K_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ntox15 domain-containing protein",
+  "pdbx_mutation": "H279A, D282A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 195
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AA82WPG9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AA82WPG9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides",
+   "ncbi_taxonomy_id": 816,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ntox15 domain-containing protein"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9LJ6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Endocarditis and biofilm-associated pilus minor subunit EbpB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 436
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AAP6RJI4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AAP6RJI4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis OG1RF",
+   "ncbi_taxonomy_id": 474186,
+   "rcsb_gene_name": [
+    {
+     "value": "ebpB"
+    },
+    {
+     "value": "GTI81_12235"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endocarditis and biofilm-associated pilus minor subunit EbpB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ebpB"
+       },
+       {
+        "type": "ORF",
+        "value": "GTI81_12235"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

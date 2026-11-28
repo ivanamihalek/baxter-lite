@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6K73_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Colonization factor antigen I chaperone CfaA",
+  "pdbx_mutation": "T112I,L114I,V116I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 221
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P25732"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P25732"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "D4V05_24280"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CFA/I fimbrial subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cfaA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

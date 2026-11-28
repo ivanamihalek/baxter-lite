@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3N3Y_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thymidylate synthase thyX",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 216
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5UVJ4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5UVJ4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 102617,
+   "rcsb_gene_name": [
+    {
+     "value": "ThyX"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Flavin-dependent thymidylate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "thyX"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

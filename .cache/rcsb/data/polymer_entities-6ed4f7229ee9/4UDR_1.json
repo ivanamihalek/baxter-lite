@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "4UDR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GLUCOSE-METHANOL-CHOLINE OXIDOREDUCTASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 531
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E4QP00"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E4QP00"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "METHYLOVORUS SP. MP688",
+   "ncbi_taxonomy_id": 887061,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "5-(hydroxymethyl)furfural oxidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MPQ_0130"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

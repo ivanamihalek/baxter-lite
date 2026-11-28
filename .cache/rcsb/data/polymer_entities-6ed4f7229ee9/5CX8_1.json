@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5CX8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lipoprotein RagB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 481
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F5H948"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F5H948"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Porphyromonas gingivalis (strain ATCC BAA-308 / W83)",
+   "ncbi_taxonomy_id": 242619,
+   "rcsb_gene_name": [
+    {
+     "value": "ragB"
+    },
+    {
+     "value": "PG_0186"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lipoprotein RagB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ragB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PG_0186"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

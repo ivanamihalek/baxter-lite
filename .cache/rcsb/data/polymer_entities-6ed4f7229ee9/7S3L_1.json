@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "7S3L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside phosphotransferase family protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 269
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C0SPC1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C0SPC1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis PY79",
+   "ncbi_taxonomy_id": 1415167,
+   "rcsb_gene_name": [
+    {
+     "value": "ytmP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell cycle regulator CcrZ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ccrZ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ytmP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU29920"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

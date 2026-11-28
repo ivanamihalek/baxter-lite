@@ -1,0 +1,78 @@
+{
+ "rcsb_id": "9MVA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Amikacin resistance N-acetyltransferase Eis2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 412
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1M9A4M7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1M9A4M7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacteroides abscessus",
+   "ncbi_taxonomy_id": 36809,
+   "rcsb_gene_name": [
+    {
+     "value": "eis_2"
+    },
+    {
+     "value": "D2E76_13785"
+    },
+    {
+     "value": "DDJ47_01400"
+    },
+    {
+     "value": "ERS075604_03569"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enhanced intracellular survival protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "eis_1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "eis_2"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2070301_00159"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2152244_00159"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2259682_03880"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

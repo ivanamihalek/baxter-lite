@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "4ZQU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CdiA-CT toxin, Conserved domain protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 124
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3B0B8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3B0B8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pseudotuberculosis serotype O:3 (strain YPIII)",
+   "ncbi_taxonomy_id": 502800,
+   "rcsb_gene_name": [
+    {
+     "value": "YPK_0575"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Deoxyribonuclease CdiA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdiA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPK_0575"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

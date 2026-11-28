@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "5ZXM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit B",
+  "pdbx_mutation": "V40A, E85S, H173K, E174S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 400
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3R0U328"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3R0U328"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica I",
+   "ncbi_taxonomy_id": 59201,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "ORF",
+        "value": "AGQ90_12210"
+       },
+       {
+        "type": "ORF",
+        "value": "F2V25_18670"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

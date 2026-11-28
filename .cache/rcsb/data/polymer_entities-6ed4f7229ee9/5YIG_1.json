@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5YIG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA topoisomerase 4 subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q59961"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q59961"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae GA47502",
+   "ncbi_taxonomy_id": 760839,
+   "rcsb_gene_name": [
+    {
+     "value": "parE"
+    },
+    {
+     "value": "SPAR98_0871"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA topoisomerase 4 subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_0852"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

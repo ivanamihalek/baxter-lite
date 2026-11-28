@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6VUD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribosome-recycling factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 193
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2GHJ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2GHJ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Ehrlichia chaffeensis (strain ATCC CRL-10679 / Arkansas)",
+   "ncbi_taxonomy_id": 205920,
+   "rcsb_gene_name": [
+    {
+     "value": "frr"
+    },
+    {
+     "value": "ECH_0267"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosome-recycling factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "frr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECH_0267"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

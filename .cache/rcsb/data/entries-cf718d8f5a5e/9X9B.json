@@ -1,0 +1,164 @@
+{
+ "rcsb_id": "9X9B",
+ "struct": {
+  "title": "Retron-Eco8 complex with ATP-Mg2+"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "RNA BINDING PROTEIN/RNA/DNA",
+  "text": "complex, RNA BINDING PROTEIN/RNA/DNA, RNA BINDING PROTEIN-RNA-DNA complex"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 16
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ATP",
+     "name": "ADENOSINE-5'-TRIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MG",
+     "name": "MAGNESIUM ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B4"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "16-meric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "DNA",
+    "rcsb_sample_sequence_length": 83
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA (83-MER)"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "RNA",
+    "rcsb_sample_sequence_length": 82
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "RNA (82-MER)"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 750
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Retron Eco8 OLD nuclease"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 374
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Retron Eco8 reverse transcriptase"
+   }
+  }
+ ]
+}

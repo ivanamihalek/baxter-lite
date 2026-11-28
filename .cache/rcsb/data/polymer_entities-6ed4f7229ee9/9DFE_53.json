@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9DFE_53",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribosome-associated inhibitor A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 113
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "53",
+  "uniprot_ids": [
+   "P0AD49"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AD49"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "raiA"
+    },
+    {
+     "value": "yfiA"
+    },
+    {
+     "value": "b2597"
+    },
+    {
+     "value": "JW2578"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosome-associated inhibitor A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "raiA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yfiA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2597"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2578"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

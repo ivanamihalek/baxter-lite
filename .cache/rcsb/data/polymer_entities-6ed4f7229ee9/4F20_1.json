@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4F20_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Clumping factor B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 363
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6GDH2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6GDH2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 282458,
+   "rcsb_gene_name": [
+    {
+     "value": "clfB"
+    },
+    {
+     "value": "SAR2709"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Clumping factor B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "clfB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAR2709"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

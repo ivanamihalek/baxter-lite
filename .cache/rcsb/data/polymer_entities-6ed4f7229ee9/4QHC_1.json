@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "4QHC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "none"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 266
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WKD3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WKD3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "blaA"
+    },
+    {
+     "value": "blaC"
+    },
+    {
+     "value": "Rv2068c"
+    },
+    {
+     "value": "MTCY49.07c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2068c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY49.07c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "8YVJ_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 121
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P16154"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P16154"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile 342",
+   "ncbi_taxonomy_id": 1151306,
+   "rcsb_gene_name": [
+    {
+     "value": "tcdA"
+    },
+    {
+     "value": "toxA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tcdA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "toxA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

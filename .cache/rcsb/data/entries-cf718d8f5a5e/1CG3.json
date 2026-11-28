@@ -1,0 +1,119 @@
+{
+ "rcsb_id": "1CG3",
+ "struct": {
+  "title": "STRUCTURE OF THE MUTANT (R143L) OF ADENYLOSUCCINATE SYNTHETASE FROM E. COLI COMPLEXED WITH HADACIDIN, GDP, 6-PHOSPHORYL-IMP, AND MG2+"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "LIGASE",
+  "text": "LIGASE, GTP-HYDROLYSING ENZYMES, PURINE 2 NUCLEOTIDE BIOSYNTHESIS, 6-PHOSPORYL- IMP"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MG",
+     "name": "MAGNESIUM ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "HDA",
+     "name": "HADACIDIN"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "IMO",
+     "name": "6-O-PHOSPHORYL INOSINE MONOPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GDP",
+     "name": "GUANOSINE-5'-DIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 431
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PROTEIN (ADENYLOSUCCINATE SYNTHETASE)"
+   }
+  }
+ ]
+}

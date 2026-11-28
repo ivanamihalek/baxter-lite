@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7TO3_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cyclic AMP-AMP-GMP synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 399
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0DSP4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DSP4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacter cloacae",
+   "ncbi_taxonomy_id": 550,
+   "rcsb_gene_name": [
+    {
+     "value": "cdnD02"
+    },
+    {
+     "value": "P853_02262"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cyclic AMP-AMP-GMP synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdnD02"
+       },
+       {
+        "type": "ORF",
+        "value": "P853_02262"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

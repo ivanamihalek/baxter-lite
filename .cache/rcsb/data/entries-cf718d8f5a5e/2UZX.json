@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "2UZX",
+ "struct": {
+  "title": "Structure of the human receptor tyrosine kinase Met in complex with the Listeria monocytogenes invasion protein InlB: Crystal form I"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "SIGNALING PROTEIN/RECEPTOR",
+  "text": "SIGNALING PROTEIN/RECEPTOR, LEUCINE RICH REPEAT, RECEPTOR ECTODOMAIN, HEPATOCYTE GROWTH FACTOR RECEPTOR, SIGNALING PROTEIN, ATP-BINDING, TRANSFERASE, POLYMORPHISM, GLYCOPROTEIN, VIRULENCE FACTOR, DISEASE MUTATION, NUCLEOTIDE-BINDING, TRANSMEMBRANE, PROTO-ONCOGENE, PHOSPHORYLATION, LEUCINE-RICH REPEAT, ALTERNATIVE SPLICING, TYROSINE-PROTEIN KINASE, CHROMOSOMAL REARRANGEMENT, LRR, HGFR, KINASE, MEMBRANE, RECEPTOR, INTERNALIN, SIGNALING PROTEIN-RECEPTOR COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 289
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "INTERNALIN B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 727
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEPATOCYTE GROWTH FACTOR RECEPTOR"
+   }
+  }
+ ]
+}

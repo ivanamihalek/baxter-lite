@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "3F5B_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside N(6')acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 182
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5ZWV6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5ZWV6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila subsp. pneumophila",
+   "ncbi_taxonomy_id": 272624,
+   "rcsb_gene_name": [
+    {
+     "value": "aacA4"
+    },
+    {
+     "value": "Legionella pneumophila subsp. pneumophila"
+    },
+    {
+     "value": "lpg0979"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(6')acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacA4"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "lpg0979"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

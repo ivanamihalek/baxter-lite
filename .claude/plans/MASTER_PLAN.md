@@ -19,8 +19,8 @@ under `tests/`.
 |----|---------------------------------------------|-------------------------------|--------|
 | 0  | Project scaffolding, `kit.json` schema      | `scripts/00_init.py`          | done   |
 | 1  | Find candidate PDB entries                  | `scripts/01_find_candidates.py` | done |
-| 2  | Pick the relevant ligand, map the interface | `scripts/02_pick_ligand.py`   | todo   |
-| 3  | Choose residue + maximally damaging replacement | `scripts/03_design_mutation.py` | todo |
+| 2  | Pick the relevant ligand, map the interface | `scripts/02_pick_ligand.py`   | done   |
+| 3  | Choose residue + maximally damaging replacement | `scripts/03_design_mutation.py` | done |
 | 4  | Protein sequence and residue numbering map  | `scripts/04_protein_sequence.py` | todo |
 | 5  | Fetch and validate the reference CDS        | `scripts/05_fetch_cds.py`     | todo   |
 | 6  | Design the single-nucleotide substitution   | `scripts/06_make_snv.py`      | todo   |

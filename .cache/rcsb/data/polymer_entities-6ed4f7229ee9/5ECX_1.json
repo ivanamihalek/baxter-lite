@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5ECX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dehydrofolate reductase type I",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A4GRC7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A4GRC7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "dfrA1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "dihydrofolate reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dfrA1"
+       },
+       {
+        "type": "ORF",
+        "value": "EXT45_00270"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

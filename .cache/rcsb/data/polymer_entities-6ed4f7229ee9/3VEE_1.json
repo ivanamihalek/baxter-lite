@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3VEE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DypB",
+  "pdbx_mutation": "N246A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 353
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0SE24"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0SE24"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodococcus jostii",
+   "ncbi_taxonomy_id": 101510,
+   "rcsb_gene_name": [
+    {
+     "value": "dypB"
+    },
+    {
+     "value": "RHA1_ro02407"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Iron-dependent peroxidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RHA1_ro02407"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

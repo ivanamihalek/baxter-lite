@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9QP5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "APH(2'')-Id",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 321
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O68183"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O68183"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus casseliflavus",
+   "ncbi_taxonomy_id": 37734,
+   "rcsb_gene_name": [
+    {
+     "value": "aph(2'')-Id"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "APH(2'')-Id"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aph(2'')-Id"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

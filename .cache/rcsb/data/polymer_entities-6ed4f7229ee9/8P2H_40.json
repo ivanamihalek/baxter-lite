@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8P2H_40",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S7",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 156
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "40",
+  "uniprot_ids": [
+   "P48940"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P48940"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS7"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_00528"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

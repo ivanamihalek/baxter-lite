@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "4MI7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bacteriophage encoded virulence factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 140
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "H9L447"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "H9L447"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhimurium str. SL1344",
+   "ncbi_taxonomy_id": 216597,
+   "rcsb_gene_name": [
+    {
+     "value": "gtgE"
+    },
+    {
+     "value": "SL1344_0995"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Gifsy-2 prophage protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM1055"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

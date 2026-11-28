@@ -1,0 +1,66 @@
+{
+ "rcsb_id": "7MEE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "K238A, K244A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A068ZXW8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A068ZXW8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile",
+   "ncbi_taxonomy_id": 1496,
+   "rcsb_gene_name": [
+    {
+     "value": "blaR1_1"
+    },
+    {
+     "value": "E5F32_07085"
+    },
+    {
+     "value": "E5F39_11445"
+    },
+    {
+     "value": "SAMEA3374989_01677"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BN1096_180078"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1097_160081"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

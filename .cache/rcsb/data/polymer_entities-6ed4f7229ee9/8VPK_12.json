@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8VPK_12",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L10",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 175
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "12",
+  "uniprot_ids": [
+   "A0QS62"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QS62"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis MC2 155",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL10"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplJ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_1364"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEI_1325"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

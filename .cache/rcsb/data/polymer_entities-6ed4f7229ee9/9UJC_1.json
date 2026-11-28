@@ -1,0 +1,102 @@
+{
+ "rcsb_id": "9UJC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase SME-1",
+  "pdbx_mutation": "E166A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 275
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P52682"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P52682"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Serratia marcescens",
+   "ncbi_taxonomy_id": 615,
+   "rcsb_gene_name": [
+    {
+     "value": "SME-1"
+    },
+    {
+     "value": "blaSME-1"
+    },
+    {
+     "value": "blaSME-4"
+    },
+    {
+     "value": "blaSME1"
+    },
+    {
+     "value": "bpl-1"
+    },
+    {
+     "value": "bplA"
+    },
+    {
+     "value": "sme-2"
+    },
+    {
+     "value": "smeA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase SME-1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "SME-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaSME-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaSME-4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaSME1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bpl-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bplA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sme-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "smeA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

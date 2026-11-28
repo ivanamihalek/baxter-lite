@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "5MKC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell wall surface anchor family protein (Jo),Cell wall surface anchor family protein (In)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 232
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2UNT6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2UNT6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae",
+   "ncbi_taxonomy_id": 1313,
+   "rcsb_gene_name": [
+    {
+     "value": "ERS409372_01591"
+    },
+    {
+     "value": "ERS515225_01161"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Streptococcus pneumoniae",
+   "ncbi_taxonomy_id": 1313,
+   "rcsb_gene_name": [
+    {
+     "value": "ERS020491_02171"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell wall surface anchor family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_0462"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

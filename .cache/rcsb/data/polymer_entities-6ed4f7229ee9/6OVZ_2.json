@@ -1,0 +1,134 @@
+{
+ "rcsb_id": "6OVZ_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 235
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "E5KIY2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E5KIY2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaNDM-1"
+    },
+    {
+     "value": "bla NDM-1"
+    },
+    {
+     "value": "A9X72_27270"
+    },
+    {
+     "value": "AZ95_0035"
+    },
+    {
+     "value": "BANRA_05542"
+    },
+    {
+     "value": "E4K51_24975"
+    },
+    {
+     "value": "ECS01_0033"
+    },
+    {
+     "value": "G5603_25730"
+    },
+    {
+     "value": "G9448_24155"
+    },
+    {
+     "value": "NDM1Dok01_N0175"
+    },
+    {
+     "value": "pNDM102337_147"
+    },
+    {
+     "value": "pNDM10505_149"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaNDM-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla NDM-1"
+       },
+       {
+        "type": "ORF",
+        "value": "AZ95_0035"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_05542"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_24975"
+       },
+       {
+        "type": "ORF",
+        "value": "ECS01_0033"
+       },
+       {
+        "type": "ORF",
+        "value": "G5603_25730"
+       },
+       {
+        "type": "ORF",
+        "value": "NDM1Dok01_N0175"
+       },
+       {
+        "type": "ORF",
+        "value": "P6223_005359"
+       },
+       {
+        "type": "ORF",
+        "value": "P6223_006060"
+       },
+       {
+        "type": "ORF",
+        "value": "pNDM102337_147"
+       },
+       {
+        "type": "ORF",
+        "value": "pNDM10505_149"
+       },
+       {
+        "type": "ORF",
+        "value": "RZR61_25285"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

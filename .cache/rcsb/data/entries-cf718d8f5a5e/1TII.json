@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "1TII",
+ "struct": {
+  "title": "ESCHERICHIA COLI HEAT LABILE ENTEROTOXIN TYPE IIB"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ENTEROTOXIN",
+  "text": "ADP-RIBOSYL TRANSFERASE, ADP-RIBOSYLATION, ENTEROTOXIN, GANGLIOSIDE RECEPTOR"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.25
+  ],
+  "deposited_polymer_entity_instance_count": 7
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A5",
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A5"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "heptameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 53
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEAT LABILE ENTEROTOXIN TYPE IIB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 190
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEAT LABILE ENTEROTOXIN TYPE IIB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 99
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "HEAT LABILE ENTEROTOXIN TYPE IIB"
+   }
+  }
+ ]
+}

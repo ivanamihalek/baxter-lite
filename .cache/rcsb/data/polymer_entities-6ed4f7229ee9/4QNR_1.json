@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "4QNR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Psp operon transcriptional activator",
+  "pdbx_mutation": "E108Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 265
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P37344"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P37344"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b1303"
+    },
+    {
+     "value": "JW1296"
+    },
+    {
+     "value": "pspF"
+    },
+    {
+     "value": "ycjB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Psp operon transcriptional activator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pspF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ycjB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1303"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1296"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

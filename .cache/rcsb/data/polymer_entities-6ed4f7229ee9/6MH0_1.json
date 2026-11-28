@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6MH0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallo-beta-lactamase NDM-3",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 243
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "I3VKD5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "I3VKD5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "NDM-3"
+    },
+    {
+     "value": "blaNDM-3"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "NDM-3"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaNDM-3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

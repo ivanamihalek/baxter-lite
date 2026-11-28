@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "9S7K",
+ "struct": {
+  "title": "INCYPRO crosslinked dimer of the D-stereospecific hydrolase dHy1"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE",
+  "text": "stabilization, cyclization, multimer, crosslink, HYDROLASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.771
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ZIZ",
+     "name": "N-[2-[3,5-bis[2-(2-iodanylethanoylamino)ethanoyl]-1,3,5-triazinan-1-yl]-2-oxidanylidene-ethyl]-2-iodanyl-ethanamide"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 339
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "D-alanyl-D-alanine carboxypeptidase"
+   }
+  }
+ ]
+}

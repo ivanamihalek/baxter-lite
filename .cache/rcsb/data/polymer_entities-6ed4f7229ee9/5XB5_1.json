@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5XB5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thymidylate kinase",
+  "pdbx_mutation": "R90A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 195
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O67099"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O67099"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus (strain VF5)",
+   "ncbi_taxonomy_id": 224324,
+   "rcsb_gene_name": [
+    {
+     "value": "tmk"
+    },
+    {
+     "value": "aq_969"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Thymidylate kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tmk"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_969"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

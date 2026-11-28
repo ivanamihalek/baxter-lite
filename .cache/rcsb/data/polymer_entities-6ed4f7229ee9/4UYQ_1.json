@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4UYQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cellulosomal scaffoldin anchoring protein C",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 151
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7WYN2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7WYN2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acetivibrio cellulolyticus",
+   "ncbi_taxonomy_id": 35830,
+   "rcsb_gene_name": [
+    {
+     "value": "scaC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cellulosomal scaffoldin anchoring protein C"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "scaC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

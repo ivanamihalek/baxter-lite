@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5V2M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Mevalonate diphosphate decarboxylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 334
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q837E0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q837E0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis V583",
+   "ncbi_taxonomy_id": 226185,
+   "rcsb_gene_name": [
+    {
+     "value": "mvaD"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "diphosphomevalonate decarboxylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mvaD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EF_0903"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

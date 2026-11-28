@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "6EPH_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Zeta_1 toxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 401
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "D5K9G7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D5K9G7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin zeta_1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ESCNG_190027"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

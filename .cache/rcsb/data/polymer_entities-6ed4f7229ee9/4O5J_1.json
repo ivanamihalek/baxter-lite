@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4O5J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 461
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B5Z786"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B5Z786"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 85962,
+   "rcsb_gene_name": [
+    {
+     "value": "C694_03730"
+    },
+    {
+     "value": "SabA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Outer membrane protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sabA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HPG27_680"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4RJX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Porin O",
+  "pdbx_mutation": "F62Y, D114Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 429
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P32977"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P32977"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "oprO"
+    },
+    {
+     "value": "PA3280"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Porin O"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "oprO"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA3280"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

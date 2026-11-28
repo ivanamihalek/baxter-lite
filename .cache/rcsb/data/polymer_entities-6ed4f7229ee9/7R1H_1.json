@@ -1,0 +1,95 @@
+{
+ "rcsb_id": "7R1H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Anaerobic nitric oxide reductase flavorubredoxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 479
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q46877"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q46877"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "norV"
+    },
+    {
+     "value": "flrD"
+    },
+    {
+     "value": "ygaI"
+    },
+    {
+     "value": "ygaJ"
+    },
+    {
+     "value": "ygaK"
+    },
+    {
+     "value": "b2710"
+    },
+    {
+     "value": "JW2680"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Anaerobic nitric oxide reductase flavorubredoxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "norV"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "flrD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ygaI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ygaJ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ygaK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2710"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2680"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

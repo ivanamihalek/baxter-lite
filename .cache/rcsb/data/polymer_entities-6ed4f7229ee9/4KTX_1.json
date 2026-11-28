@@ -1,0 +1,71 @@
+{
+ "rcsb_id": "4KTX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Botulinum neurotoxin A light chain",
+  "pdbx_mutation": "C134S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 445
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DPI1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DPI1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium botulinum A",
+   "ncbi_taxonomy_id": 441771,
+   "rcsb_gene_name": [
+    {
+     "value": "botA"
+    },
+    {
+     "value": "CBO0806"
+    },
+    {
+     "value": "CLC_0862"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Botulinum neurotoxin type A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "botA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bna"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CBO0806"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CLC_0862"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

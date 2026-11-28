@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "5XUH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Holo-[acyl-carrier-protein] synthase",
+  "pdbx_mutation": "D9A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 126
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P24224"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P24224"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "acpS"
+    },
+    {
+     "value": "dpj"
+    },
+    {
+     "value": "b2563"
+    },
+    {
+     "value": "JW2547"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Holo-[acyl-carrier-protein] synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "acpS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dpj"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2563"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2547"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

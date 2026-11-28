@@ -1,0 +1,78 @@
+{
+ "rcsb_id": "3G1Z_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative lysyl-tRNA synthetase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 326
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9ZJ12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9ZJ12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "genX"
+    },
+    {
+     "value": "poxA"
+    },
+    {
+     "value": "STM4344"
+    },
+    {
+     "value": "yjeA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Elongation factor P--(R)-beta-lysine ligase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "epmA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "genX"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "poxA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yjeA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM4344"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7YXM_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Benzoylsuccinyl-CoA thiolase subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 392
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q39VG1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q39VG1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Geobacter metallireducens GS-15",
+   "ncbi_taxonomy_id": 269799,
+   "rcsb_gene_name": [
+    {
+     "value": "bbsB"
+    },
+    {
+     "value": "Gmet_1529"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Benzoylsuccinyl-CoA thiolase subunit BbsB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bbsB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Gmet_1529"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

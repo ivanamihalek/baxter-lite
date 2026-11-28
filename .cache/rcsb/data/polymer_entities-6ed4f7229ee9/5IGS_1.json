@@ -1,0 +1,160 @@
+{
+ "rcsb_id": "5IGS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Macrolide 2'-phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 301
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q47396"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q47396"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "mphA"
+    },
+    {
+     "value": "mph(A)"
+    },
+    {
+     "value": "mph2"
+    },
+    {
+     "value": "AL500_00070"
+    },
+    {
+     "value": "AL500_01375"
+    },
+    {
+     "value": "AL500_26825"
+    },
+    {
+     "value": "AL500_27285"
+    },
+    {
+     "value": "AM267_25240"
+    },
+    {
+     "value": "AM268_24740"
+    },
+    {
+     "value": "AN205_25580"
+    },
+    {
+     "value": "AN669_16770"
+    },
+    {
+     "value": "APT94_14590"
+    },
+    {
+     "value": "APU01_18860"
+    },
+    {
+     "value": "APU07_01730"
+    },
+    {
+     "value": "APU10_01345"
+    },
+    {
+     "value": "APU12_00980"
+    },
+    {
+     "value": "APZ14_31330"
+    },
+    {
+     "value": "ASU34_20250"
+    },
+    {
+     "value": "AUO99_00035"
+    },
+    {
+     "value": "AZ95_0038"
+    },
+    {
+     "value": "BN3204_920003"
+    },
+    {
+     "value": "ECONIH1_26770"
+    },
+    {
+     "value": "ERS085366_04054"
+    },
+    {
+     "value": "ERS085367_04848"
+    },
+    {
+     "value": "ERS139269_04809"
+    },
+    {
+     "value": "ERS150873_04753"
+    },
+    {
+     "value": "ETN48_p0083"
+    },
+    {
+     "value": "FH07_00510"
+    },
+    {
+     "value": "orf00017"
+    },
+    {
+     "value": "pCTXM123_C0996_11"
+    },
+    {
+     "value": "pKC394-009"
+    },
+    {
+     "value": "SK74_04859"
+    },
+    {
+     "value": "SK86_03516"
+    },
+    {
+     "value": "UN86_19875"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Macrolide 2'-phosphotransferase I protein MphA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mphA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mph(A)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mph2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

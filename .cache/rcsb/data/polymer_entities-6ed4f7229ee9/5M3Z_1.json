@@ -1,0 +1,118 @@
+{
+ "rcsb_id": "5M3Z_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Methionine gamma-lyase",
+  "pdbx_mutation": "C115H"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 398
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0A5P8W7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0A5P8W7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Citrobacter freundii",
+   "ncbi_taxonomy_id": 546,
+   "rcsb_gene_name": [
+    {
+     "value": "AN672_11005"
+    },
+    {
+     "value": "HMPREF3212_02785"
+    },
+    {
+     "value": "TN42_08855"
+    },
+    {
+     "value": "TO64_18625"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "L-methionine gamma-lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "megL"
+       },
+       {
+        "type": "ORF",
+        "value": "AI2602V1_0214"
+       },
+       {
+        "type": "ORF",
+        "value": "AI2935V1_0207"
+       },
+       {
+        "type": "ORF",
+        "value": "AM363_27345"
+       },
+       {
+        "type": "ORF",
+        "value": "AN672_11005"
+       },
+       {
+        "type": "ORF",
+        "value": "HV178_01035"
+       },
+       {
+        "type": "ORF",
+        "value": "I9Y29_001146"
+       },
+       {
+        "type": "ORF",
+        "value": "IF853_09195"
+       },
+       {
+        "type": "ORF",
+        "value": "KV121_003196"
+       },
+       {
+        "type": "ORF",
+        "value": "KY227_003757"
+       },
+       {
+        "type": "ORF",
+        "value": "P7U51_002948"
+       },
+       {
+        "type": "ORF",
+        "value": "PQQ21_000546"
+       },
+       {
+        "type": "ORF",
+        "value": "RYZ67_15700"
+       },
+       {
+        "type": "ORF",
+        "value": "SGX49_001086"
+       },
+       {
+        "type": "ORF",
+        "value": "TO64_18625"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

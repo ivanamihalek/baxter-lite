@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "1RUO_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN (CATABOLITE GENE ACTIVATOR PROTEIN (CAP))",
+  "pdbx_mutation": "CHAIN A, B, E181F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 209
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P0ACJ8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0ACJ8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA-binding transcriptional dual regulator CRP"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "crp"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cap"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "csm"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3357"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5702"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "2YGT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DELTA TOXIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 298
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B8QGZ7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B8QGZ7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "CLOSTRIDIUM PERFRINGENS",
+   "ncbi_taxonomy_id": 1502,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Delta toxin"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

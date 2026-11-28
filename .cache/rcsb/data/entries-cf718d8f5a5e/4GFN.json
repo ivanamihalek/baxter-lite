@@ -1,0 +1,85 @@
+{
+ "rcsb_id": "4GFN",
+ "struct": {
+  "title": "Pyrrolopyrimidine inhibitors of dna gyrase b and topoisomerase iv, part i: structure guided discovery and optimization of dual targeting agents with potent, broad-spectrum enzymatic"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "Isomerase/Isomerase inhibitor",
+  "text": "ATP-binding, Nucleotide-binding, Topoisomerase, ATP-binding domain, DNA gyrase negatively supercoils closed circular double-stranded DNA in an ATP-dependent manner and also catalyzes the interconversion of other topological isomers of double-stranded DNA rings, Isomerase-Isomerase inhibitor complex, cytosol"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.9
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "SUY",
+     "name": "(1R,5S,6s)-3-[5-chloro-6-ethyl-2-(pyrimidin-5-ylsulfanyl)-7H-pyrrolo[2,3-d]pyrimidin-4-yl]-3-azabicyclo[3.1.0]hexan-6-amine"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GOL",
+     "name": "GLYCEROL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 215
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA gyrase subunit B"
+   }
+  }
+ ]
+}

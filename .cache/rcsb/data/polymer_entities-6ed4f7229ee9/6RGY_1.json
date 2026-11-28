@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6RGY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Osmosensitive K+ channel histidine kinase KdpD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 258
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9WZV7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WZV7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima (strain ATCC 43589 / MSB8 / DSM 3109 / JCM 10099)",
+   "ncbi_taxonomy_id": 243274,
+   "rcsb_gene_name": [
+    {
+     "value": "Tmari_0855"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "histidine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0853"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3D3X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type E botulinum toxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 427
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9K395"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9K395"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium butyricum",
+   "ncbi_taxonomy_id": 1492,
+   "rcsb_gene_name": [
+    {
+     "value": "bont/E"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type E botulinum toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "E"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bont"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

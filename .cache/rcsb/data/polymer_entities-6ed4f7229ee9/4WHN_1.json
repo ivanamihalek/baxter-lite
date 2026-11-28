@@ -1,0 +1,71 @@
+{
+ "rcsb_id": "4WHN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ApxC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 183
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P55132"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P55132"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Actinobacillus pleuropneumoniae",
+   "ncbi_taxonomy_id": 715,
+   "rcsb_gene_name": [
+    {
+     "value": "apxIC"
+    },
+    {
+     "value": "clyIC"
+    },
+    {
+     "value": "hlyIC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RTX-I toxin-activating lysine-acyltransferase ApxIC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "apxIC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "apxC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "clyIC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hlyIC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

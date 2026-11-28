@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4YGU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "putative adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 184
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A415RVE5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A415RVE5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides eggerthii DSM 20697",
+   "ncbi_taxonomy_id": 483216,
+   "rcsb_gene_name": [
+    {
+     "value": "BACEGG_01763"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DUF2807 domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "F2Z23_13730"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

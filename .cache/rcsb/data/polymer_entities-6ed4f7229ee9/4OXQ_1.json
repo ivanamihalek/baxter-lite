@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OXQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Manganese ABC transporter, periplasmic-binding protein SitA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 285
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A8H9EPK5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A8H9EPK5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus pseudintermedius",
+   "ncbi_taxonomy_id": 283734,
+   "rcsb_gene_name": [
+    {
+     "value": "SPSE_2131"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metal ABC transporter substrate-binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "EGV54_05820"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4WXH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Carminomycin 4-O-methyltransferase DnrK",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 367
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q06528"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q06528"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces peucetius",
+   "ncbi_taxonomy_id": 1950,
+   "rcsb_gene_name": [
+    {
+     "value": "dnrK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carminomycin 4-O-methyltransferase DnrK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dnrK"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

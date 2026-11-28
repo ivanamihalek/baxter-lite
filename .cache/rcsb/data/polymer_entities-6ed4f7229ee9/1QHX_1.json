@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1QHX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN (CHLORAMPHENICOL PHOSPHOTRANSFERASE)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 178
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q56148"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56148"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces venezuelae",
+   "ncbi_taxonomy_id": 54571,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chloramphenicol 3-O phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SVEN_4064"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

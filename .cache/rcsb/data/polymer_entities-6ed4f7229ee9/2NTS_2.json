@@ -1,0 +1,97 @@
+{
+ "rcsb_id": "2NTS_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Staphylococcal enterotoxin K",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 217
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "O54476"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O54476"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus",
+   "ncbi_taxonomy_id": 93062,
+   "rcsb_gene_name": [
+    {
+     "value": "sek"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "EntK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "entK"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "entk"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sek"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13131_00757"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029512_00732"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029528_00541"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078260_00586"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078588_00034"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2080344_00276"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2081063_00276"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4008575_00276"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70146418_00656"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

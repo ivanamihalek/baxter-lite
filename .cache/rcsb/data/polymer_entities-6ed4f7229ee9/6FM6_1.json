@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6FM6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 382
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A175VLQ4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A175VLQ4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aeromonas enteropelogenes",
+   "ncbi_taxonomy_id": 29489,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "ORF",
+        "value": "LCR_12530"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

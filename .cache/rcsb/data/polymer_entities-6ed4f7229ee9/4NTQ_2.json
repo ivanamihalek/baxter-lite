@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "4NTQ_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ECL CdiI",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 155
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A0X1KGI7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0X1KGI7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacter cloacae subsp. cloacae",
+   "ncbi_taxonomy_id": 716541,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ECL CdiI"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

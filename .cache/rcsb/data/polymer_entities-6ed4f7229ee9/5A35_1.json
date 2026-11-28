@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "5A35_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GLYCINE CLEAVAGE SYSTEM H PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 120
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DN69"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DN69"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOCOCCUS PYOGENES",
+   "ncbi_taxonomy_id": 160491,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glycine cleavage system H-like protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SpyM50867"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

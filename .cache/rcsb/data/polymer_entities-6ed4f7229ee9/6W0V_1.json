@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6W0V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pyocin S8",
+  "pdbx_mutation": "E96A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 125
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1P8L021"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1P8L021"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "pys8"
+    },
+    {
+     "value": "TN6350_00005"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pys8"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pys8"
+       },
+       {
+        "type": "ORF",
+        "value": "TN6350_00005"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "rcsb_id": "7MDE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "S95A, L454M, I478M"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 480
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2V8D3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2V8D3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli CFT073",
+   "ncbi_taxonomy_id": 199310,
+   "rcsb_gene_name": [
+    {
+     "value": "clbP"
+    },
+    {
+     "value": "D3C88_24740"
+    },
+    {
+     "value": "E3O05_09835"
+    },
+    {
+     "value": "E4T84_20050"
+    },
+    {
+     "value": "ELT23_23600"
+    },
+    {
+     "value": "ELT33_24260"
+    },
+    {
+     "value": "ELT38_03835"
+    },
+    {
+     "value": "ELY31_20780"
+    },
+    {
+     "value": "EPS76_05775"
+    },
+    {
+     "value": "EQO00_10370"
+    },
+    {
+     "value": "EWK56_23765"
+    },
+    {
+     "value": "FPI65_12330"
+    },
+    {
+     "value": "HMV41_21265"
+    },
+    {
+     "value": "HMW38_10385"
+    },
+    {
+     "value": "IFB95_001925"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c2452"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

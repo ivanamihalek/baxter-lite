@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1H80_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "IOTA-CARRAGEENASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 464
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9F5I8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9F5I8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ALTEROMONAS SP. ATCC43554",
+   "ncbi_taxonomy_id": 28108,
+   "rcsb_gene_name": [
+    {
+     "value": "CGIA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Iota-carrageenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cgiA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

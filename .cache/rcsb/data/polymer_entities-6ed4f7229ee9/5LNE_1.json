@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5LNE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative Fml fimbrial adhesin FmlD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 164
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2V7F6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2V7F6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fmlD"
+    },
+    {
+     "value": "UTI89_C1716"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hypothetical fimbrial-like protein ydeQ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ydeQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c1931"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8VXB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Streptomycin aminoglycoside adenylyltransferase ant(6)-Ib",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 306
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A825BAZ6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A825BAZ6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Campylobacter fetus subsp. fetus",
+   "ncbi_taxonomy_id": 32019,
+   "rcsb_gene_name": [
+    {
+     "value": "ant(6)-Ib"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside nucleotidyltransferase ANT(6)-Ib"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CX802_05495"
+       },
+       {
+        "type": "ORF",
+        "value": "CX802_09800"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

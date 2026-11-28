@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "2J9O_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TLL2115 PROTEIN",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 298
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8DH45"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8DH45"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SYNECHOCOCCUS ELONGATUS",
+   "ncbi_taxonomy_id": 32046,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Tll2115 protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "tll2115"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

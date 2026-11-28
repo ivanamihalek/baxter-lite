@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6H96_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Albicidin resistance protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 226
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KRS7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KRS7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella oxytoca",
+   "ncbi_taxonomy_id": 571,
+   "rcsb_gene_name": [
+    {
+     "value": "albA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Albicidin resistance protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "albA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

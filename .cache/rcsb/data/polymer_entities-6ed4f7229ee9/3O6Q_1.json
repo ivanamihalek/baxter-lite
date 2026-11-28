@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3O6Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Stage II sporulation protein SA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O34853"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O34853"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": [
+    {
+     "value": "BSU12830"
+    },
+    {
+     "value": "spoIISA"
+    },
+    {
+     "value": "ykaC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Stage II sporulation protein SA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "spoIISA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ykaC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU12830"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

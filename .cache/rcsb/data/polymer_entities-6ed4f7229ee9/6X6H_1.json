@@ -1,0 +1,131 @@
+{
+ "rcsb_id": "6X6H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "rRNA N-glycosylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 242
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A9ZMR8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A9ZMR8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "stx2A"
+    },
+    {
+     "value": "stx2a"
+    },
+    {
+     "value": "stxA2"
+    },
+    {
+     "value": "ARC77_05630"
+    },
+    {
+     "value": "BTQ04_04340"
+    },
+    {
+     "value": "BvCmsNSP072_02052"
+    },
+    {
+     "value": "D4011_27180"
+    },
+    {
+     "value": "D4660_26220"
+    },
+    {
+     "value": "D5I97_26890"
+    },
+    {
+     "value": "D6X63_27810"
+    },
+    {
+     "value": "DAH26_28715"
+    },
+    {
+     "value": "DL455_26690"
+    },
+    {
+     "value": "DMI53_27500"
+    },
+    {
+     "value": "DMO02_27200"
+    },
+    {
+     "value": "DN703_28545"
+    },
+    {
+     "value": "DOE35_29255"
+    },
+    {
+     "value": "DOT81_27455"
+    },
+    {
+     "value": "DOY22_27375"
+    },
+    {
+     "value": "DQG35_26865"
+    },
+    {
+     "value": "ED607_26125"
+    },
+    {
+     "value": "ED648_25265"
+    },
+    {
+     "value": "EHV81_26780"
+    },
+    {
+     "value": "EHV90_26725"
+    },
+    {
+     "value": "EHW09_26775"
+    },
+    {
+     "value": "F7G01_26395"
+    },
+    {
+     "value": "GJD97_09695"
+    },
+    {
+     "value": "GN312_26720"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "rRNA N-glycosylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stx2A"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

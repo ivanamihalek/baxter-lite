@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6BLK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Signal transduction histidine-protein kinase/phosphatase mprB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 158
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "K5BDW2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "K5BDW2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium hassiacum (strain DSM 44199 / CIP 105218 / JCM 12690 / 3849)",
+   "ncbi_taxonomy_id": 1122247,
+   "rcsb_gene_name": [
+    {
+     "value": "mprB"
+    },
+    {
+     "value": "C731_3480"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Signal transduction histidine-protein kinase/phosphatase MprB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mprB"
+       },
+       {
+        "type": "ORF",
+        "value": "C731_3480"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

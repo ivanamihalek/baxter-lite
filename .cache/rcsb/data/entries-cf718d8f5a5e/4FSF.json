@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "4FSF",
+ "struct": {
+  "title": "Crystal structure of Pseudomonas aeruginosa PBP3 complexed with compound 14"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "PENICILLIN-BINDING PROTEIN/ANTIBIOTIC",
+  "text": "penicillin binding protein, PENICILLIN-BINDING PROTEIN-ANTIBIOTIC complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.2
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "0W0",
+     "name": "(4R,5S,8Z)-8-(2-amino-1,3-thiazol-4-yl)-1-[3-(1,5-dihydroxy-4-oxo-1,4-dihydropyridin-2-yl)-1,2-oxazol-5-yl]-5-formyl-11,11-dimethyl-1,7-dioxo-4-(sulfoamino)-10-oxa-2,6,9-triazadodec-8-en-12-oic acid"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 536
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Penicillin-binding protein 3"
+   }
+  }
+ ]
+}

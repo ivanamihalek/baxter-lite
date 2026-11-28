@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "7W15_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Macrolide 2'-phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 302
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A5Y459"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A5Y459"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "mph(E)"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Macrolide 2'-phosphotransferase V protein MphE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mphE"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mph(E)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mph2"
+       },
+       {
+        "type": "ORF",
+        "value": "J6E47_19550"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

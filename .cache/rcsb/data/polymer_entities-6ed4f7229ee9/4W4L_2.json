@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4W4L_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PPE family protein PPE41",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 174
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0ABF7PGM7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABF7PGM7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 652616,
+   "rcsb_gene_name": [
+    {
+     "value": "PPE41"
+    },
+    {
+     "value": "ERDMAN_2674"
+    },
+    {
+     "value": "Q643_02516"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PPE family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "PPE41"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ERDMAN_2674"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

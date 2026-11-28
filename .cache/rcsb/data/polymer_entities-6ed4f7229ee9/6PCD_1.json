@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6PCD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-ketoadipyl-CoA thiolase",
+  "pdbx_mutation": "C90S, H356A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 423
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q88N39"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q88N39"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas putida (strain ATCC 47054 / DSM 6125 / NCIMB 11950 / KT2440)",
+   "ncbi_taxonomy_id": 160488,
+   "rcsb_gene_name": [
+    {
+     "value": "pcaF-I"
+    },
+    {
+     "value": "PP_1377"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-ketoadipyl-CoA thiolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pcaF-I"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PP_1377"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "6GQ4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 111
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ACH0F5J6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ACH0F5J6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": [
+    {
+     "value": "BZG33_11025"
+    },
+    {
+     "value": "BZG34_11065"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ND436_011115"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

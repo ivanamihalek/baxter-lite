@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "3D6Y_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multidrug-efflux transporter 1 regulator",
+  "pdbx_mutation": "R275E, A277L, E278D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 284
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P39075"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P39075"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": [
+    {
+     "value": "bmrR"
+    },
+    {
+     "value": "bmr1R"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multidrug-efflux transporter 1 regulator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bmrR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bmr1R"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU24020"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

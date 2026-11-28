@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6HOX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Binding domain (Hc) of Paraclostridial Mosquitocidal Protein 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 446
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A5P3XKQ1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A5P3XKQ1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paraclostridium bifermentans",
+   "ncbi_taxonomy_id": 1490,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Paraclostridial mosquitocidal protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pmp1"
+       },
+       {
+        "type": "ORF",
+        "value": "D4A35_18120"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

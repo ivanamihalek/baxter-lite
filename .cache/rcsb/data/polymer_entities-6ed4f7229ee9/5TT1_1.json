@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5TT1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative short-chain alcohol dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 245
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2WVW5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2WVW5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia multivorans (strain ATCC 17616 / 249)",
+   "ncbi_taxonomy_id": 395019,
+   "rcsb_gene_name": [
+    {
+     "value": "BMULJ_04988"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pbp1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL1194"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4UHT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TRANSCRIPTIONAL REGULATORY PROTEIN CPXR",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 102
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AE88"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AE88"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transcriptional regulatory protein CpxR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cpxR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yiiA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3912"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3883"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

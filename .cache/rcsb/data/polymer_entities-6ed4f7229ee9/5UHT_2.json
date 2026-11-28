@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5UHT_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Response regulator",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 122
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q9WYT9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WYT9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima",
+   "ncbi_taxonomy_id": 243274,
+   "rcsb_gene_name": [
+    {
+     "value": "TM_0468"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Response regulator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0468"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

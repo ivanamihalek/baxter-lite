@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8JON_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Circadian clock oscillator protein KaiC",
+  "pdbx_mutation": "mutant"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 524
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q79PF4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q79PF4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Synechococcus elongatus (strain ATCC 33912 / PCC 7942 / FACHB-805)",
+   "ncbi_taxonomy_id": 1140,
+   "rcsb_gene_name": [
+    {
+     "value": "kaiC"
+    },
+    {
+     "value": "Synpcc7942_1216"
+    },
+    {
+     "value": "see0011"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Circadian clock oscillator protein KaiC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "kaiC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Synpcc7942_1216"
+       },
+       {
+        "type": "ORF",
+        "value": "see0011"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "rcsb_id": "4TW1",
+ "struct": {
+  "title": "Crystal structure of the octameric pore complex of the Staphylococcus aureus Bi-component Toxin LukGH"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "octamer leukocidin pore-forming toxin, toxin"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 16
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B4"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A8"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "Hexameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A4",
+      "B4"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A8"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "Hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 324
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Possible leukocidin subunit"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 311
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Possible leukocidin subunit"
+   }
+  }
+ ]
+}

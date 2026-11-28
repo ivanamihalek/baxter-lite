@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5VE4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BpPRF",
+  "pdbx_mutation": "C314S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 377
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B2TEQ2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B2TEQ2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paraburkholderia phytofirmans (strain DSM 17436 / LMG 22146 / PsJN)",
+   "ncbi_taxonomy_id": 398527,
+   "rcsb_gene_name": [
+    {
+     "value": "Bphyt_4191"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase domain protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Bphyt_4191"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

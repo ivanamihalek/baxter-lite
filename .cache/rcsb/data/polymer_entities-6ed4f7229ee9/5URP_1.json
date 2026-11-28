@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5URP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin 2A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 223
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "M9V3B7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "M9V3B7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paenibacillus larvae",
+   "ncbi_taxonomy_id": 1464,
+   "rcsb_gene_name": [
+    {
+     "value": "plx2A"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin 2A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "plx2A"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

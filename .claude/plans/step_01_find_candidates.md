@@ -166,6 +166,9 @@ Implemented 2026-11-28. Details are in `doc/01_find_candidates.md`.
 
 * CLI option `--cache-dir` (default `.cache/` in the repository), used by the
   tests. Exit code `3` when an RCSB request fails.
+* At the user's request, the ranked table goes to a spreadsheet,
+  `candidates.xlsx` (`--table PATH`), instead of stdout, with the score
+  reasons in their own column. This adds `openpyxl` as a dependency.
 * Scoring adds theme *confirmation*. A theme found only through full text or
   annotations gets +1.50 instead of +3.00, and a mutation counts as a
   "described VPR mutation" (+3.00 rather than +1.00) only with a confirmed

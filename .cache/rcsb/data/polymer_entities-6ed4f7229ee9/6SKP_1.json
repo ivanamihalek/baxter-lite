@@ -1,0 +1,87 @@
+{
+ "rcsb_id": "6SKP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 266
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7BNC2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7BNC2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaoxa-10"
+    },
+    {
+     "value": "blaOXA-10"
+    },
+    {
+     "value": "oxa-10"
+    },
+    {
+     "value": "BK373_28375"
+    },
+    {
+     "value": "CQP61_30695"
+    },
+    {
+     "value": "E4Z89_25540"
+    },
+    {
+     "value": "FORC82_p097"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaoxa-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa-10"
+       },
+       {
+        "type": "ORF",
+        "value": "G5603_26575"
+       },
+       {
+        "type": "ORF",
+        "value": "OFN31_25670"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

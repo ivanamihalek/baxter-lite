@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1YS3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor-type histidine kinase prrB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 150
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WGK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "MTB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor-type histidine kinase PrrB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "prrB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0902c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY31.30c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

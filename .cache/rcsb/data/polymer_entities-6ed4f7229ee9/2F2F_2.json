@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2F2F_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytolethal distending toxin B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 283
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q7DK12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7DK12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aggregatibacter actinomycetemcomitans",
+   "ncbi_taxonomy_id": 714,
+   "rcsb_gene_name": [
+    {
+     "value": "cdtB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytolethal distending toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdtB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

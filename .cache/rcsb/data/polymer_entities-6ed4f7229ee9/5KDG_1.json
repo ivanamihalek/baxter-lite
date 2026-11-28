@@ -1,0 +1,125 @@
+{
+ "rcsb_id": "5KDG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Gifsy-2 prophage protein",
+  "pdbx_mutation": "C45S, D123N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 199
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9XC73"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9XC73"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "SBOV09681"
+    },
+    {
+     "value": "DD95_21385"
+    },
+    {
+     "value": "ERS450001_01848"
+    },
+    {
+     "value": "SEETMRM9437_5135"
+    },
+    {
+     "value": "TJ44_09000"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Gifsy-2 prophage protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "AAB27_07680"
+       },
+       {
+        "type": "ORF",
+        "value": "AU613_11210"
+       },
+       {
+        "type": "ORF",
+        "value": "AVC05_14085"
+       },
+       {
+        "type": "ORF",
+        "value": "B1P38_15060"
+       },
+       {
+        "type": "ORF",
+        "value": "CFF59_09060"
+       },
+       {
+        "type": "ORF",
+        "value": "DD95_21385"
+       },
+       {
+        "type": "ORF",
+        "value": "DMO92_18500"
+       },
+       {
+        "type": "ORF",
+        "value": "DPF41_16410"
+       },
+       {
+        "type": "ORF",
+        "value": "DPS76_17930"
+       },
+       {
+        "type": "ORF",
+        "value": "DRM14_05255"
+       },
+       {
+        "type": "ORF",
+        "value": "DU071_12840"
+       },
+       {
+        "type": "ORF",
+        "value": "E0935_18875"
+       },
+       {
+        "type": "ORF",
+        "value": "EER35_16230"
+       },
+       {
+        "type": "ORF",
+        "value": "F3R12_11645"
+       },
+       {
+        "type": "ORF",
+        "value": "GB466_08740"
+       },
+       {
+        "type": "ORF",
+        "value": "SE14_01113"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

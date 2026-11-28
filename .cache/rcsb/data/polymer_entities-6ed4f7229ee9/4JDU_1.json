@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4JDU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aerotolerance-related membrane protein",
+  "pdbx_mutation": "E208A, E212S, A213S, A214S, K215S, K216S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 215
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5LCG5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5LCG5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides fragilis",
+   "ncbi_taxonomy_id": 272559,
+   "rcsb_gene_name": [
+    {
+     "value": "batB"
+    },
+    {
+     "value": "BF2500"
+    },
+    {
+     "value": "BF9343_2419"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aerotolerance-related membrane protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "batB"
+       },
+       {
+        "type": "ORF",
+        "value": "BF9343_2419"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

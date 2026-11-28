@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5DCQ_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fibronectin-binding protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 271
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q93ED6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q93ED6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus equi subsp. equi",
+   "ncbi_taxonomy_id": 148942,
+   "rcsb_gene_name": [
+    {
+     "value": "fne"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fibronectin-binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fne"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

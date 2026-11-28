@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5GMA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cephalosporin-C deacetylase",
+  "pdbx_mutation": "P228A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 337
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9WXT2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WXT2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima (strain ATCC 43589 / MSB8 / DSM 3109 / JCM 10099)",
+   "ncbi_taxonomy_id": 243274,
+   "rcsb_gene_name": [
+    {
+     "value": "axeA"
+    },
+    {
+     "value": "TM_0077"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cephalosporin-C deacetylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "axeA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0077"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

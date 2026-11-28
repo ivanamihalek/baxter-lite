@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "4WWB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Nickel and cobalt resistance protein CnrR",
+  "pdbx_mutation": "Y135F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 118
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P37975"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P37975"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Ralstonia metallidurans",
+   "ncbi_taxonomy_id": 266264,
+   "rcsb_gene_name": [
+    {
+     "value": "cnrR"
+    },
+    {
+     "value": "cnrX"
+    },
+    {
+     "value": "Rmet_6206"
+    },
+    {
+     "value": "RMe0087"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Nickel and cobalt resistance protein CnrR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cnrR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cnrX"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rmet_6206"
+       },
+       {
+        "type": "ORF",
+        "value": "RMe0087"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

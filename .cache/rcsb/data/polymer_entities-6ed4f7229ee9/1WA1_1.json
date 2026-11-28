@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1WA1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DISSIMILATORY COPPER-CONTAINING NITRITE REDUCTASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 336
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O68601"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O68601"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ALCALIGENES XYLOSOXIDANS",
+   "ncbi_taxonomy_id": 85698,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Copper-containing nitrite reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nir"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nirK"
+       },
+       {
+        "type": "ORF",
+        "value": "O9570_16215"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

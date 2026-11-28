@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9E26_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CpaF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 501
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9L714"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9L714"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Caulobacter vibrioides",
+   "ncbi_taxonomy_id": 565050,
+   "rcsb_gene_name": [
+    {
+     "value": "cpaF"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CpaF"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cpaF"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

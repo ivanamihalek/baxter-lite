@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9B01_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "2-nitroimidazole nitrohydrolase",
+  "pdbx_mutation": "T2I, G14D, K73R, C357A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 386
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F4ZCI3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F4ZCI3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium sp. JS330",
+   "ncbi_taxonomy_id": 1004011,
+   "rcsb_gene_name": [
+    {
+     "value": "nnhA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "2-nitroimidazole nitrohydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nnhA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

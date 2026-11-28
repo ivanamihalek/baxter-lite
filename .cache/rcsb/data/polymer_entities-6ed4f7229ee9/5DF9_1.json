@@ -1,0 +1,101 @@
+{
+ "rcsb_id": "5DF9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell division protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 564
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q51504"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q51504"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "pbpB"
+    },
+    {
+     "value": "ftsI_2"
+    },
+    {
+     "value": "ERS445055_04698"
+    },
+    {
+     "value": "PAE221_03076"
+    },
+    {
+     "value": "YQ19_27590"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidoglycan D,D-transpeptidase FtsI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pbpB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ftsI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ftsI_1"
+       },
+       {
+        "type": "ORF",
+        "value": "ALP65_00912"
+       },
+       {
+        "type": "ORF",
+        "value": "CAZ10_21230"
+       },
+       {
+        "type": "ORF",
+        "value": "GNQ48_11285"
+       },
+       {
+        "type": "ORF",
+        "value": "GUL26_13375"
+       },
+       {
+        "type": "ORF",
+        "value": "IPC1295_15535"
+       },
+       {
+        "type": "ORF",
+        "value": "L4V69_30060"
+       },
+       {
+        "type": "ORF",
+        "value": "PAERUG_P19_London_7_VIM_2_05_10_00246"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

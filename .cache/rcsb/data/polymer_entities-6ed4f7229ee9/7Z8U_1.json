@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7Z8U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP phosphoribosyltransferase",
+  "pdbx_mutation": "R56A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 232
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q4FQF7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q4FQF7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Psychrobacter arcticus",
+   "ncbi_taxonomy_id": 334543,
+   "rcsb_gene_name": [
+    {
+     "value": "hisG"
+    },
+    {
+     "value": "Psyc_1903"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP phosphoribosyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hisG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Psyc_1903"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

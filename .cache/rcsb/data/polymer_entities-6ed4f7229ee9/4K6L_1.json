@@ -1,0 +1,216 @@
+{
+ "rcsb_id": "4K6L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative pertussis-like toxin subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 114
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8Z6A3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8Z6A3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhi",
+   "ncbi_taxonomy_id": 90370,
+   "rcsb_gene_name": [
+    {
+     "value": "STY1891"
+    },
+    {
+     "value": "t1107"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis-like toxin subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pltB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STY1891"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ76_21360"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ80_20450"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ85_21845"
+       },
+       {
+        "type": "ORF",
+        "value": "CAL67_19310"
+       },
+       {
+        "type": "ORF",
+        "value": "CB224_21995"
+       },
+       {
+        "type": "ORF",
+        "value": "CC884_21770"
+       },
+       {
+        "type": "ORF",
+        "value": "CC907_20725"
+       },
+       {
+        "type": "ORF",
+        "value": "CC972_22120"
+       },
+       {
+        "type": "ORF",
+        "value": "D4Z37_22870"
+       },
+       {
+        "type": "ORF",
+        "value": "D6Q30_20400"
+       },
+       {
+        "type": "ORF",
+        "value": "DKA88_22915"
+       },
+       {
+        "type": "ORF",
+        "value": "DNM71_22615"
+       },
+       {
+        "type": "ORF",
+        "value": "DNV09_22455"
+       },
+       {
+        "type": "ORF",
+        "value": "DS261_23220"
+       },
+       {
+        "type": "ORF",
+        "value": "DUQ91_23125"
+       },
+       {
+        "type": "ORF",
+        "value": "DUV11_22855"
+       },
+       {
+        "type": "ORF",
+        "value": "DVG36_22585"
+       },
+       {
+        "type": "ORF",
+        "value": "EBC38_22935"
+       },
+       {
+        "type": "ORF",
+        "value": "EID90_22310"
+       },
+       {
+        "type": "ORF",
+        "value": "ELQ62_22905"
+       },
+       {
+        "type": "ORF",
+        "value": "EU445_23060"
+       },
+       {
+        "type": "ORF",
+        "value": "EVI00_22265"
+       },
+       {
+        "type": "ORF",
+        "value": "F9R11_22575"
+       },
+       {
+        "type": "ORF",
+        "value": "F9Y21_22590"
+       },
+       {
+        "type": "ORF",
+        "value": "FI137_21150"
+       },
+       {
+        "type": "ORF",
+        "value": "G2227_22525"
+       },
+       {
+        "type": "ORF",
+        "value": "G2244_22955"
+       },
+       {
+        "type": "ORF",
+        "value": "G3982_004274"
+       },
+       {
+        "type": "ORF",
+        "value": "G4I71_004183"
+       },
+       {
+        "type": "ORF",
+        "value": "G4L28_004281"
+       },
+       {
+        "type": "ORF",
+        "value": "G4P30_004279"
+       },
+       {
+        "type": "ORF",
+        "value": "G4Y41_004487"
+       },
+       {
+        "type": "ORF",
+        "value": "G4Y55_004474"
+       },
+       {
+        "type": "ORF",
+        "value": "G9264_003909"
+       },
+       {
+        "type": "ORF",
+        "value": "G9C68_004513"
+       },
+       {
+        "type": "ORF",
+        "value": "GDI29_22175"
+       },
+       {
+        "type": "ORF",
+        "value": "GND71_004363"
+       },
+       {
+        "type": "ORF",
+        "value": "K3U68_05550"
+       },
+       {
+        "type": "ORF",
+        "value": "ZZ17_21790"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4A2A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CELL DIVISION PROTEIN FTSA, PUTATIVE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 419
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9WZU0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9WZU0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "THERMOTOGA MARITIMA",
+   "ncbi_taxonomy_id": 2336,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell division protein FtsA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0835"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

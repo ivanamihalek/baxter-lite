@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4KI0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ABC transporter related protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 381
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P68187"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P68187"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 536056,
+   "rcsb_gene_name": [
+    {
+     "value": "ECDH1ME8569_3891"
+    },
+    {
+     "value": "EcDH1_3960"
+    },
+    {
+     "value": "malK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Maltose/maltodextrin import ATP-binding protein MalK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "malK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4035"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3995"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

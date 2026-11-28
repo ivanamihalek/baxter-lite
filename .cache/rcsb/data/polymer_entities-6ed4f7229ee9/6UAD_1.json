@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "6UAD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ketosteroid isomerase with truncated and designed loop",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 124
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00947"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00947"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Comamonas testosteroni",
+   "ncbi_taxonomy_id": 285,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Steroid Delta-isomerase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ksi"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

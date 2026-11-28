@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2UYB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "OXALATE DECARBOXYLASE OXDC",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 385
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O34714"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O34714"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BACILLUS SUBTILIS",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Oxalate decarboxylase OxdC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "oxdC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yvrK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU33240"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

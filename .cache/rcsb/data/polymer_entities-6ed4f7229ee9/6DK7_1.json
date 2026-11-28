@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6DK7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "RetS (Regulator of Exopolysaccharide and Type III Secretion)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 227
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9HUV7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9HUV7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "retS"
+    },
+    {
+     "value": "PA4856"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "histidine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "retS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA4856"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

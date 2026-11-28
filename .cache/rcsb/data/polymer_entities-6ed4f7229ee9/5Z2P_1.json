@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5Z2P_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase",
+  "pdbx_mutation": "R413K"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 556
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P17109"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P17109"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "menD"
+    },
+    {
+     "value": "b2264"
+    },
+    {
+     "value": "JW5374"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "menD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2264"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5374"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4XGQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribonuclease VapC30",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 132
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WF77"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WF77"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "vapC30"
+    },
+    {
+     "value": "Rv0624"
+    },
+    {
+     "value": "MTCY20H10.05"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonuclease VapC30"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vapC30"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0624"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY20H10.05"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

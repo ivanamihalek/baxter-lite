@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4P5B_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thymidylate synthase ThyX",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 239
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C1IC19"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C1IC19"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces cacaoi subsp. asoensis",
+   "ncbi_taxonomy_id": 249586,
+   "rcsb_gene_name": [
+    {
+     "value": "polB"
+    },
+    {
+     "value": "thyX"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Flavin-dependent thymidylate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "polB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "thyX"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

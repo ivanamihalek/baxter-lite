@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1JYO_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "protein tyrosine phosphatase SptP",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 105
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P74873"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P74873"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Secreted effector protein SptP"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sptP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM2878"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "rcsb_id": "5TG6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 245
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8RLA6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8RLA6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "blaOXA-33"
+    },
+    {
+     "value": "bla-OXA-40"
+    },
+    {
+     "value": "blaOXA-24"
+    },
+    {
+     "value": "blaOXA-40"
+    },
+    {
+     "value": "oxa-24"
+    },
+    {
+     "value": "oxa40"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaOXA-33"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-OXA-40"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-24"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-40"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa-24"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa40"
+       },
+       {
+        "type": "ORF",
+        "value": "APD33_00525"
+       },
+       {
+        "type": "ORF",
+        "value": "MKP18_004229"
+       },
+       {
+        "type": "ORF",
+        "value": "MKP18_004230"
+       },
+       {
+        "type": "ORF",
+        "value": "MKP18_004396"
+       },
+       {
+        "type": "ORF",
+        "value": "MKP18_004397"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "rcsb_id": "6B9U",
+ "struct": {
+  "title": "Crystal structure of 3-ketoacyl-(acyl-carrier-protein) reductase from Brucella melitensis complexed with NADH"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "OXIDOREDUCTASE",
+  "text": "3-ketoacyl-(acyl-carrier-protein) reductase, Brucella melitensis, Seattle Structural Genomics Center for Infectious Disease, SSGCID, Structural Genomics, OXIDOREDUCTASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.8
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "NAI",
+     "name": "1,4-DIHYDRONICOTINAMIDE ADENINE DINUCLEOTIDE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 257
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA gyrase, subunit B:Short-chain dehydrogenase/reductase SDR:Glucose/ribitol dehydrogenase"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5HSQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bacteriophytochrome protein",
+  "pdbx_mutation": "E86A, E87A, E336A, K337A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 503
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7CY45"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7CY45"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Agrobacterium fabrum",
+   "ncbi_taxonomy_id": 176299,
+   "rcsb_gene_name": [
+    {
+     "value": "Atu1990"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "histidine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Atu1990"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

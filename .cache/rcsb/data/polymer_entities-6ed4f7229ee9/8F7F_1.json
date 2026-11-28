@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8F7F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Surfactin synthetase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 461
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q08787"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q08787"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 1423,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Surfactin synthase subunit 3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "srfAC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "srfA3"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU03510"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

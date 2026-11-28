@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9X9B_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Retron Eco8 reverse transcriptase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 374
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DV59"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DV59"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "ret"
+    },
+    {
+     "value": "ERS139198_01421"
+    },
+    {
+     "value": "Ga0119705_103345"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Retron Eco8 reverse transcriptase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ret"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS139198_01421"
+       },
+       {
+        "type": "ORF",
+        "value": "Ga0119705_103345"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

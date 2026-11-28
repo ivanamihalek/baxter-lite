@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6ZZW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lectin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 134
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B4EH86"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B4EH86"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia cenocepacia (strain ATCC BAA-245 / DSM 16553 / LMG 16656 / NCTC 13227 / J2315 / CF5610)",
+   "ncbi_taxonomy_id": 216591,
+   "rcsb_gene_name": [
+    {
+     "value": "BCAM0185"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lectin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BCAM0185"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

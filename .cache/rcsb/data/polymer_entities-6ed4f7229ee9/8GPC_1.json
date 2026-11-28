@@ -1,0 +1,138 @@
+{
+ "rcsb_id": "8GPC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallo beta lactamase NDM-1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 270
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E9NWK5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E9NWK5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "blaNDM-1"
+    },
+    {
+     "value": "bla NDM-1"
+    },
+    {
+     "value": "blaNDM1"
+    },
+    {
+     "value": "NDM-1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaNDM-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla NDM-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaNDM1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "NDM-1"
+       },
+       {
+        "type": "ORF",
+        "value": "D647_p47098"
+       },
+       {
+        "type": "ORF",
+        "value": "EA160_27265"
+       },
+       {
+        "type": "ORF",
+        "value": "EC13450_007"
+       },
+       {
+        "type": "ORF",
+        "value": "G4V31_29050"
+       },
+       {
+        "type": "ORF",
+        "value": "MYA94_26190"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13443_00040"
+       },
+       {
+        "type": "ORF",
+        "value": "NUITMVK2_3600"
+       },
+       {
+        "type": "ORF",
+        "value": "p2146_00143"
+       },
+       {
+        "type": "ORF",
+        "value": "pCRE380_21"
+       },
+       {
+        "type": "ORF",
+        "value": "pN11x00042NDM_090"
+       },
+       {
+        "type": "ORF",
+        "value": "pNDM-SX04_5"
+       },
+       {
+        "type": "ORF",
+        "value": "pNDM10469_138"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3499901_05193"
+       },
+       {
+        "type": "ORF",
+        "value": "TR3_031"
+       },
+       {
+        "type": "ORF",
+        "value": "TR4_031"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

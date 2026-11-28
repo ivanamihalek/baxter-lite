@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "9DFC_35",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S4",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 209
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "35",
+  "uniprot_ids": [
+   "P80373"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P80373"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS4"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rps4"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1665"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

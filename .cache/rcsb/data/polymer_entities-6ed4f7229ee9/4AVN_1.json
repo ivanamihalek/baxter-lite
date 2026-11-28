@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "4AVN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CELLOBIOHYDROLASE. GLYCOSYL HYDROLASE FAMILY 6",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 420
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q47SA9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q47SA9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "THERMOBIFIDA FUSCA",
+   "ncbi_taxonomy_id": 269800,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glucanase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Tfu_0620"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

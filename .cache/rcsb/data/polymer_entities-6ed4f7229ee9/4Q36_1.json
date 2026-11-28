@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4Q36_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative uncharacterized protein tcp24",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 338
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q70AY4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q70AY4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Actinoplanes teichomyceticus",
+   "ncbi_taxonomy_id": 1867,
+   "rcsb_gene_name": [
+    {
+     "value": "tcp24"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Acyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tcp24"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

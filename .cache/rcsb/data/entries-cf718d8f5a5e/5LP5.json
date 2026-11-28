@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "5LP5",
+ "struct": {
+  "title": "Complex between Penicillin-Binding Protein (PBP2) and MreC from Helicobacter pylori"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE/ANTIBIOTIC",
+  "text": "TRANSFERASE, CELL WALL, HYDROLASE-ANTIBIOTIC complex, HYDROLASE-ANTIBIOTIC"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.74
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 248
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Rod shape-determining protein (MreC)"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 594
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Penicillin-binding protein 2 (Pbp2)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "4ACK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TSSL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 185
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0Q7H7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0Q7H7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "FRANCISELLA NOVICIDA",
+   "ncbi_taxonomy_id": 401614,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type IV / VI secretion system DotU domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "FTN_1316"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

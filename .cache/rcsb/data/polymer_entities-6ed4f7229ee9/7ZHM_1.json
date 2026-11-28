@@ -1,0 +1,227 @@
+{
+ "rcsb_id": "7ZHM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Rhs1 protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 114
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ZRL0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZRL0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "rhs1"
+    },
+    {
+     "value": "AAC35_21760"
+    },
+    {
+     "value": "D4387_21375"
+    },
+    {
+     "value": "D5X47_21305"
+    },
+    {
+     "value": "D6J79_20575"
+    },
+    {
+     "value": "DLB93_21645"
+    },
+    {
+     "value": "DNZ37_21750"
+    },
+    {
+     "value": "DP680_20875"
+    },
+    {
+     "value": "EBD14_21675"
+    },
+    {
+     "value": "EBK21_05215"
+    },
+    {
+     "value": "EPB30_20940"
+    },
+    {
+     "value": "G0A51_20515"
+    },
+    {
+     "value": "G0A70_20295"
+    },
+    {
+     "value": "G0A76_24585"
+    },
+    {
+     "value": "G0A92_21400"
+    },
+    {
+     "value": "G0B96_23075"
+    },
+    {
+     "value": "G0L34_19925"
+    },
+    {
+     "value": "G0L35_16920"
+    },
+    {
+     "value": "G0L38_12410"
+    },
+    {
+     "value": "G0O00_10210"
+    },
+    {
+     "value": "G0O74_11815"
+    },
+    {
+     "value": "G0P08_23200"
+    },
+    {
+     "value": "G3270_004033"
+    },
+    {
+     "value": "G3A35_20815"
+    },
+    {
+     "value": "G3V17_004532"
+    },
+    {
+     "value": "G3V56_003855"
+    },
+    {
+     "value": "G3V57_003909"
+    },
+    {
+     "value": "G4202_004361"
+    },
+    {
+     "value": "G4A85_004523"
+    },
+    {
+     "value": "G4C74_004221"
+    },
+    {
+     "value": "G4G97_002756"
+    },
+    {
+     "value": "G4H00_004443"
+    },
+    {
+     "value": "G4H24_004340"
+    },
+    {
+     "value": "G4J08_004554"
+    },
+    {
+     "value": "G4O67_004413"
+    },
+    {
+     "value": "G4P85_004250"
+    },
+    {
+     "value": "G4P93_004471"
+    },
+    {
+     "value": "G4Q28_004357"
+    },
+    {
+     "value": "G4Q31_004333"
+    },
+    {
+     "value": "G4Q59_002008"
+    },
+    {
+     "value": "G4Q60_003793"
+    },
+    {
+     "value": "G4R01_003771"
+    },
+    {
+     "value": "G4R15_004097"
+    },
+    {
+     "value": "G4R16_004318"
+    },
+    {
+     "value": "G4W86_004197"
+    },
+    {
+     "value": "G4W87_004001"
+    },
+    {
+     "value": "G9302_002704"
+    },
+    {
+     "value": "G9304_004450"
+    },
+    {
+     "value": "G9313_003832"
+    },
+    {
+     "value": "G9367_004345"
+    },
+    {
+     "value": "G9W65_003986"
+    },
+    {
+     "value": "G9W79_004269"
+    },
+    {
+     "value": "G9W95_004377"
+    },
+    {
+     "value": "GBY13_08045"
+    },
+    {
+     "value": "GBY73_05000"
+    },
+    {
+     "value": "GEZ01_12865"
+    },
+    {
+     "value": "GNB36_003912"
+    },
+    {
+     "value": "GYI77_06060"
+    },
+    {
+     "value": "Z700_16315"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RHS-family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM0291"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

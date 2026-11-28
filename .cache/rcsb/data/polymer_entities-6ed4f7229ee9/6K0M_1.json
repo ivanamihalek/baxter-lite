@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6K0M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Alpha-1,3-glucanase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 573
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A068PS59"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A068PS59"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paenibacillus glycanilyticus",
+   "ncbi_taxonomy_id": 126569,
+   "rcsb_gene_name": [
+    {
+     "value": "agl"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Alpha-1,3-glucanase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "agl"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

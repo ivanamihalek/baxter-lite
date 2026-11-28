@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4W2I_35",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S Ribosomal Protein L15",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 150
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "35",
+  "uniprot_ids": [
+   "Q5SHQ7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5SHQ7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL15"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplO"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1673"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

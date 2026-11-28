@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6NJK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 367
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ACD6BAV2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ACD6BAV2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Sulfitobacter sp. EE-36",
+   "ncbi_taxonomy_id": 52598,
+   "rcsb_gene_name": [
+    {
+     "value": "EE36_13938"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "EE36_13938"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

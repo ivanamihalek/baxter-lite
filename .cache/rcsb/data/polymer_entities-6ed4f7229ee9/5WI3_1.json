@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5WI3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "OXA-239",
+  "pdbx_mutation": "K82D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "I6YCI1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "I6YCI1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter sp. enrichment culture clone 8407",
+   "ncbi_taxonomy_id": 1182652,
+   "rcsb_gene_name": [
+    {
+     "value": "OXA-239"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "OXA-239"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

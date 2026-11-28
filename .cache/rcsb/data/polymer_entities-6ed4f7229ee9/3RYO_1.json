@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "3RYO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enhanced intracellular survival protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 428
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "eis"
+    },
+    {
+     "value": "Rv2416c"
+    },
+    {
+     "value": "MT2489"
+    },
+    {
+     "value": "MTCY253.04"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acetyltransferase Eis"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "eis"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2416c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY253.04"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

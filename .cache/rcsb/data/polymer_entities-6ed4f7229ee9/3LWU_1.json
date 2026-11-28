@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3LWU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Succinylglutamate desuccinylase/aspartoacylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 391
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q088B8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q088B8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shewanella frigidimarina",
+   "ncbi_taxonomy_id": 318167,
+   "rcsb_gene_name": [
+    {
+     "value": "Sfri_0536"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Succinylglutamate desuccinylase/aspartoacylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Sfri_0536"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

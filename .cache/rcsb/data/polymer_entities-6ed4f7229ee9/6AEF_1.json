@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6AEF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Trehalose-2-sulfate acyltransferase PapA2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 468
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WIK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WIK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "papA2"
+    },
+    {
+     "value": "Rv3820c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Trehalose-2-sulfate acyltransferase PapA2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "papA2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3820c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "4HCN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative ATP/GTP binding protein",
+  "pdbx_mutation": "A156C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 255
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q63KH5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q63KH5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei",
+   "ncbi_taxonomy_id": 272560,
+   "rcsb_gene_name": [
+    {
+     "value": "BPSS1385"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein-glutamine deamidase Cif"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cif"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BPSS1385"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "7UTB",
+ "struct": {
+  "title": "KPC-2 CARBAPENEMASE IN COMPLEX WITH THE BORONIC ACID INHIBITOR MB_076"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE/INHIBITOR",
+  "text": "beta-lactamase, carbapenemase, inhibitor complex, HYDROLASE, HYDROLASE-INHIBITOR complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.38
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "OC0",
+     "name": "[(1~{R})-1-[2-[(5-azanyl-1,3,4-thiadiazol-2-yl)sulfanyl]ethanoylamino]-2-(4-carboxy-1,2,3-triazol-1-yl)ethyl]-$l^{3}-oxidanyl-bis(oxidanyl)boron"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 266
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Carbapenem-hydrolyzing beta-lactamase KPC"
+   }
+  }
+ ]
+}

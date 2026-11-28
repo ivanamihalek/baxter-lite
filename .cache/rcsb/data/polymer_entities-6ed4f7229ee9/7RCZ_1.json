@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7RCZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Stage V sporulation protein D (Sporulation specific penicillin-binding protein)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 548
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q182Z0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q182Z0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile (strain R20291)",
+   "ncbi_taxonomy_id": 645463,
+   "rcsb_gene_name": [
+    {
+     "value": "spoVD"
+    },
+    {
+     "value": "CDR20291_2544"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Stage V sporulation protein D (Sporulation-specific penicillin-binding protein)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "spoVD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CD630_26560"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "4ICY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Polyketide oxygenase PgaE",
+  "pdbx_mutation": "P78Q, I79F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 500
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q93LY7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q93LY7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces sp. PGA64",
+   "ncbi_taxonomy_id": 161235,
+   "rcsb_gene_name": [
+    {
+     "value": "pgaE"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PgaE"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

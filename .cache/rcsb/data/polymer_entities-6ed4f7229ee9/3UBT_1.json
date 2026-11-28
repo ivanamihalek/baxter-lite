@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3UBT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Modification methylase HaeIII",
+  "pdbx_mutation": "C71S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 331
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P20589"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P20589"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Haemophilus aegyptius",
+   "ncbi_taxonomy_id": 197575,
+   "rcsb_gene_name": [
+    {
+     "value": "haeIIIM"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type II methyltransferase M.HaeIII"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "haeIIIM"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

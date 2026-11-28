@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3S6G_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetylglutamate kinase / N-acetylglutamate synthase",
+  "pdbx_mutation": "I106M, I294M, L376M"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 460
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0ASS9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0ASS9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Maricaulis maris",
+   "ncbi_taxonomy_id": 394221,
+   "rcsb_gene_name": [
+    {
+     "value": "argA/B"
+    },
+    {
+     "value": "Mmar10_0365"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Acetylglutamate kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Mmar10_0365"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

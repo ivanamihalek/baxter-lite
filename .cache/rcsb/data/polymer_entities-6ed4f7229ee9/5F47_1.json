@@ -1,0 +1,31 @@
+{
+ "rcsb_id": "5F47_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "aminoglycoside acetyltransferase meta-AAC0020",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A059WZ16"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A059WZ16"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "uncultured bacterium",
+   "ncbi_taxonomy_id": 77133,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": null
+}

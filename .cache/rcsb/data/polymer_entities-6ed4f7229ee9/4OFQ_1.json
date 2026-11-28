@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OFQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative cell surface protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 347
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABF7PFF6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABF7PFF6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 319701,
+   "rcsb_gene_name": [
+    {
+     "value": "M28_Spy1325"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell surface protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "M28_Spy1325"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

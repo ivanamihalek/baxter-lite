@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9JFJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor histidine kinase ZraS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 244
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P14377"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P14377"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "zraS"
+    },
+    {
+     "value": "hydH"
+    },
+    {
+     "value": "b4003"
+    },
+    {
+     "value": "JW3967"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor histidine kinase ZraS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "zraS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hydH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4003"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3967"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

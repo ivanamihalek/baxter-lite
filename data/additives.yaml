@@ -1,5 +1,7 @@
-# Chemical component ids treated as crystallisation additives, buffer, salt or cryoprotectant by
-# scripts/01_find_candidates.py. An entry whose only non-polymer components match this list is penalised.
+# Chemical component ids treated as crystallisation additives, buffer, salt or cryoprotectant.
+# scripts/01_find_candidates.py penalises an entry whose only non-polymer components match this list;
+# scripts/02_pick_ligand.py penalises every matching component, except a metal ion that the structure shows to be
+# coordinated by the protein (see doc/02_pick_ligand.md).
 #
 # Entries are matched case-insensitively against the PDB chemical component id; shell-style wildcards
 # are allowed (`PG*` matches PGE, PG4, PG5, ...).
@@ -16,7 +18,19 @@ additives:
   - 12P
   - 15P
   - MPD
+  - MRD
   - DMS
+  - PE4
+  - PE8
+  - P33
+  - 7PE
+  - XPE
+  - PGO
+  - PDO
+  - EOH
+  - IPA
+  - BU3
+  - HEZ
   # ions
   - SO4
   - PO4
@@ -33,6 +47,8 @@ additives:
   - CD
   - NH4
   - SCN
+  - AZI
+  - UNX
   # buffers and small organic acids
   - ACT
   - ACY
@@ -43,3 +59,12 @@ additives:
   - MES
   - EPE
   - IMD
+  - MLI
+  - FLC
+  - BME
+  - DTT
+  - CXS
+  - NHE
+  - BOG
+  - LDA
+  - UNL

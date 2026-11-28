@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5J5V_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Immunity protein CdiI",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 138
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q0T964"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0T964"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O6:K15:H31 (strain 536 / UPEC)",
+   "ncbi_taxonomy_id": 362663,
+   "rcsb_gene_name": [
+    {
+     "value": "cdiI"
+    },
+    {
+     "value": "ECP_4579"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Immunity protein CdiI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdiI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECP_4579"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

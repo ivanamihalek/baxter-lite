@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "1E3R",
+ "struct": {
+  "title": "Crystal structure of ketosteroid isomerase mutant D40N (D38N TI numbering) from Pseudomonas putida complexed with androsten-3beta-ol-17-one"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ISOMERASE",
+  "text": "ISOMERASE, KSI KETOSTEROIED ISOMERASE, LBHB, ANDROSTEN-3BETA-OL-17-ONE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "AND",
+     "name": "3-BETA-HYDROXY-5-ANDROSTEN-17-ONE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 131
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "ISOMERASE"
+   }
+  }
+ ]
+}

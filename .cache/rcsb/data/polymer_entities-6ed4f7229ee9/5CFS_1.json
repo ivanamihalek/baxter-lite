@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5CFS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AAD(2''),Gentamicin 2''-nucleotidyltransferase,Gentamicin resistance protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 185
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6X3H6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6X3H6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "aadB"
+    },
+    {
+     "value": "TNCP6"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "AadB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aadB"
+       },
+       {
+        "type": "ORF",
+        "value": "TNCP6"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

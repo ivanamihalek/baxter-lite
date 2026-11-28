@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6E36_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable cell-surface antigen I/II",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 417
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KW51"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KW51"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus intermedius",
+   "ncbi_taxonomy_id": 1338,
+   "rcsb_gene_name": [
+    {
+     "value": "pas"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable cell-surface antigen I/II"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pas"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

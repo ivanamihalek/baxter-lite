@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1I78_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEASE VII",
+  "pdbx_mutation": "S99A,G216K,K217G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P09169"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09169"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "OMPT"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protease 7"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ompT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0565"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0554"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

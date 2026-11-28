@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6YUS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SacC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 255
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O68216"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O68216"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis serogroup A",
+   "ncbi_taxonomy_id": 65699,
+   "rcsb_gene_name": [
+    {
+     "value": "sacC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SacC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sacC"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

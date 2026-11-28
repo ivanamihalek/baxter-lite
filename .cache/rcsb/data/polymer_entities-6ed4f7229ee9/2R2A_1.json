@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "2R2A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 199
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9JRY6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9JRY6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis MC58",
+   "ncbi_taxonomy_id": 122586,
+   "rcsb_gene_name": [
+    {
+     "value": "NMB1551"
+    },
+    {
+     "value": "NMB1626"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Zona occludens toxin N-terminal domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NMB1551"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NMB1626"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

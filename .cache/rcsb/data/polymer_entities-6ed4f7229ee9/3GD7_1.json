@@ -1,0 +1,102 @@
+{
+ "rcsb_id": "3GD7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fusion complex of Cystic fibrosis transmembrane conductance regulator, residues 1193-1427 and Maltose/maltodextrin import ATP-binding protein malK, residues 219-371",
+  "pdbx_mutation": "Q1280E, Y1307N, E1308A, Q1309A, W1310H, H1402A, Q1411D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 390
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P13569",
+   "P68187"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P13569"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P68187"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Homo sapiens",
+   "ncbi_taxonomy_id": 9606,
+   "rcsb_gene_name": [
+    {
+     "value": "CFTR"
+    },
+    {
+     "value": "malK"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "CFTR"
+    },
+    {
+     "value": "malK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cystic fibrosis transmembrane conductance regulator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "CFTR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ABCC7"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Maltose/maltodextrin import ATP-binding protein MalK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "malK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4035"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3995"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "rcsb_id": "6OOM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multidrug transporter MdfA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 392
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AEY8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AEY8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "A9R57_05385"
+    },
+    {
+     "value": "BJJ90_17655"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multidrug transporter MdfA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mdfA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cmlA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cmr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0842"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0826"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

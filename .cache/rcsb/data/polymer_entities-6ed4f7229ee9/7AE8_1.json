@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "7AE8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HEPN toxin",
+  "pdbx_mutation": "R102A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0B0QJR1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0B0QJR1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aphanizomenon flos-aquae 2012/KM1/D3",
+   "ncbi_taxonomy_id": 1532906,
+   "rcsb_gene_name": [
+    {
+     "value": "OA07_26455"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA nuclease HepT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hepT"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hepn"
+       },
+       {
+        "type": "ORF",
+        "value": "OA07_26455"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

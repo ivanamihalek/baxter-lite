@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "10QI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "exo-alpha-sialidase",
+  "pdbx_mutation": "D165A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 531
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q73QH2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q73QH2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Treponema denticola",
+   "ncbi_taxonomy_id": 158,
+   "rcsb_gene_name": [
+    {
+     "value": "TDE_0471"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "exo-alpha-sialidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TDE_0471"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

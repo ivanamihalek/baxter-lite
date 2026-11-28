@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1TOA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN (PERIPLASMIC BINDING PROTEIN TROA)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 313
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P96116"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P96116"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Treponema pallidum",
+   "ncbi_taxonomy_id": 160,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Zinc-binding protein TroA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "troA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "troMP1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TP_0163"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

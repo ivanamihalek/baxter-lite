@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "2WZG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GLUCOSYLTRANSFERASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 525
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5WWY0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5WWY0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila",
+   "ncbi_taxonomy_id": 446,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glucosyltransferase Lgt1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "lpl1319"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3H1Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ethanolamine utilization protein EutJ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 272
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3AE93"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3AE93"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Carboxydothermus hydrogenoformans Z-2901",
+   "ncbi_taxonomy_id": 246194,
+   "rcsb_gene_name": [
+    {
+     "value": "eutJ"
+    },
+    {
+     "value": "CHY_0686"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ethanolamine utilization protein EutJ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "eutJ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CHY_0686"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

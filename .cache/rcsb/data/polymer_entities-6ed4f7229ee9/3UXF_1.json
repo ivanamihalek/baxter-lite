@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "3UXF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fimbrial subunit type 1",
+  "pdbx_mutation": "V360I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 488
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P18477"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P18477"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Actinomyces oris",
+   "ncbi_taxonomy_id": 544580,
+   "rcsb_gene_name": [
+    {
+     "value": "FimP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fimbrial subunit type 1"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

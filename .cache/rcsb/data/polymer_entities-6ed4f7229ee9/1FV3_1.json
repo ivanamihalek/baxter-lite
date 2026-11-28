@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1FV3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TETANUS TOXIN HEAVY CHAIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 472
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P04958"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P04958"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium tetani",
+   "ncbi_taxonomy_id": 1513,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Tetanus toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tetX"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CTC_p60"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "8UKZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytochrome P450-SU1",
+  "pdbx_mutation": "E238A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 420
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3E2YLT4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3E2YLT4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Micromonospora sp. MW-13",
+   "ncbi_taxonomy_id": 2094022,
+   "rcsb_gene_name": [
+    {
+     "value": "C5N14_21030"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

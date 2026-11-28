@@ -1,0 +1,229 @@
+{
+ "rcsb_id": "6YHW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FimH",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 300
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P08191"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08191"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimH"
+    },
+    {
+     "value": "fimH_1"
+    },
+    {
+     "value": "fimH_2"
+    },
+    {
+     "value": "fimH_3"
+    },
+    {
+     "value": "sfaH_2"
+    },
+    {
+     "value": "A6581_19835"
+    },
+    {
+     "value": "ACN81_00940"
+    },
+    {
+     "value": "AKG99_10920"
+    },
+    {
+     "value": "AM446_24165"
+    },
+    {
+     "value": "AM464_16260"
+    },
+    {
+     "value": "AUQ13_11280"
+    },
+    {
+     "value": "AWG78_008695"
+    },
+    {
+     "value": "B6V57_25500"
+    },
+    {
+     "value": "B9M99_24715"
+    },
+    {
+     "value": "B9T59_08965"
+    },
+    {
+     "value": "BON65_08035"
+    },
+    {
+     "value": "BON69_13145"
+    },
+    {
+     "value": "BON76_10045"
+    },
+    {
+     "value": "BON87_19590"
+    },
+    {
+     "value": "BvCms12BK_05011"
+    },
+    {
+     "value": "BvCms2454_04206"
+    },
+    {
+     "value": "C2U48_10910"
+    },
+    {
+     "value": "C5P44_07835"
+    },
+    {
+     "value": "C6B13_05760"
+    },
+    {
+     "value": "CR538_22045"
+    },
+    {
+     "value": "CRX46_08755"
+    },
+    {
+     "value": "D2188_19245"
+    },
+    {
+     "value": "D9G11_20470"
+    },
+    {
+     "value": "D9H70_11375"
+    },
+    {
+     "value": "D9I97_23340"
+    },
+    {
+     "value": "D9J60_03345"
+    },
+    {
+     "value": "DJ503_16470"
+    },
+    {
+     "value": "DNQ45_27015"
+    },
+    {
+     "value": "DS732_03965"
+    },
+    {
+     "value": "DU321_25405"
+    },
+    {
+     "value": "DXT73_23425"
+    },
+    {
+     "value": "E0L12_19135"
+    },
+    {
+     "value": "EC3234A_192c00060"
+    },
+    {
+     "value": "ECONIH1_25860"
+    },
+    {
+     "value": "ECTO6_04155"
+    },
+    {
+     "value": "EIA21_01475"
+    },
+    {
+     "value": "ELV08_23920"
+    },
+    {
+     "value": "EQ830_16720"
+    },
+    {
+     "value": "ERS085383_04267"
+    },
+    {
+     "value": "F0312_06085"
+    },
+    {
+     "value": "F1E19_12715"
+    },
+    {
+     "value": "FNJ69_21090"
+    },
+    {
+     "value": "FNJ83_00985"
+    },
+    {
+     "value": "FV293_11400"
+    },
+    {
+     "value": "FY127_19655"
+    },
+    {
+     "value": "MS6198_50840"
+    },
+    {
+     "value": "MS8345_04977"
+    },
+    {
+     "value": "NCTC10090_02366"
+    },
+    {
+     "value": "NCTC8450_00821"
+    },
+    {
+     "value": "NCTC9045_05036"
+    },
+    {
+     "value": "SAMEA3472056_01232"
+    },
+    {
+     "value": "YDC107_3079"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 1 fimbrin D-mannose specific adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4320"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4283"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

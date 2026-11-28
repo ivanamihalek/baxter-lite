@@ -1,0 +1,88 @@
+{
+ "rcsb_id": "3QDR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Protein tolA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 127
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P19934"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P19934"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "tolA"
+    },
+    {
+     "value": "cim"
+    },
+    {
+     "value": "excC"
+    },
+    {
+     "value": "lky"
+    },
+    {
+     "value": "b0739"
+    },
+    {
+     "value": "JW0729"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Tol-Pal system protein TolA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tolA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cim"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "excC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "lky"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0739"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0729"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

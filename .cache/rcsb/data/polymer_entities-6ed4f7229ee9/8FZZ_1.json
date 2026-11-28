@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "8FZZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ntox15 domain-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 201
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "R9H4Y9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "R9H4Y9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Phocaeicola vulgatus",
+   "ncbi_taxonomy_id": 821,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Novel toxin 15 domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "C800_03411"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

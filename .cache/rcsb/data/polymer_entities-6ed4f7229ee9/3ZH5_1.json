@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3ZH5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN E",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 134
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A4NBN9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A4NBN9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "HAEMOPHILUS INFLUENZAE",
+   "ncbi_taxonomy_id": 727,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Surface-adhesin protein E"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pe"
+       },
+       {
+        "type": "ORF",
+        "value": "CGSHi3655_04936"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

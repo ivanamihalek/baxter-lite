@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5N40_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative invasin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 352
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0U1R0I0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0U1R0I0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pseudotuberculosis IP 31758",
+   "ncbi_taxonomy_id": 349747,
+   "rcsb_gene_name": [
+    {
+     "value": "YpsIP31758_0608"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Invasin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YpsIP31758_0608"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

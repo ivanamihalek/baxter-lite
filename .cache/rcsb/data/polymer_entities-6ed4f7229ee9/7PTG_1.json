@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7PTG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 221
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9I7C2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I7C2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrB"
+    },
+    {
+     "value": "PA0004"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA0004"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

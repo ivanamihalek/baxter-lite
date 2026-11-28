@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6NZ8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase OXA-231",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 258
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "H9U2W6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "H9U2W6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "blaOXA-231"
+    },
+    {
+     "value": "bla-OXA-231"
+    },
+    {
+     "value": "C3415_08220"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaOXA-231"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-OXA-231"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

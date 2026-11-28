@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "2OPX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aldehyde dehydrogenase A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 479
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P25553"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P25553"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli BL21(DE3)",
+   "ncbi_taxonomy_id": 469008,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lactaldehyde dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aldA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ald"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1415"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1412"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

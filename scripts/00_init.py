@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 """Create a kit directory `<root>/<KIT_ID>/` with its subdirectories and a minimal `kit.json`.
 
 Usage: python scripts/00_init.py <KIT_ID> [--root kits] [--pdb PDB_ID] [--force] [--verbose]

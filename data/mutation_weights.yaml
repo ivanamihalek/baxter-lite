@@ -1,0 +1,72 @@
+# Weights and thresholds of the damage heuristics of scripts/03_design_mutation.py.
+#
+# Every entry under `components` is the weight of one score component; the script multiplies it by a factor
+# computed from the structure and the amino-acid tables in baxterlite/aminoacids.py, and reports the product
+# separately, so a teacher can always see what a score is made of. Negative weights are penalties.
+# `geometry` holds the thresholds those factors are computed with. Tune freely; no code change is needed.
+# The amino-acid tables themselves (volume, polarity, charge, hydrogen-bonding, exchange groups) are data, not
+# weights, and live in baxterlite/aminoacids.py. See doc/03_design_mutation.md.
+
+components:
+  # A bigger side chain where there is no room for it. The strongest structural argument available, and the
+  # factor can exceed 1 (Gly -> Trp is 1.68 volume units), so this reaches about 5 points in a tight pocket.
+  steric_clash: 3.0
+  # A smaller side chain leaving a hole. Real but weaker: the protein can relax, water can fill the space.
+  cavity_creation: 1.2
+  # Hydrophobic <-> polar swap, worst for a polar side chain buried against an apolar part of the ligand.
+  polarity_change: 1.8
+  # Charge reversal against a charged ligand group or a salt-bridge partner is the worst single case (1.6 units).
+  charge_change: 3.0
+  # The residue donates or accepts a hydrogen bond to the ligand and the replacement cannot.
+  hydrogen_bond_loss: 1.5
+  # Proline cannot keep a helix or strand going and takes the backbone with it.
+  proline_introduction: 1.5
+  proline_in_secondary_structure: 1.5
+  # Glycine: no side chain left, and a flexible backbone where the fold wants a fixed one.
+  glycine_introduction: 0.8
+  # Cysteine: a reactive thiol with no partner.
+  cysteine_introduction: 0.5
+  # Any replacement of a cysteine that is part of a disulfide bridge.
+  disulfide_broken: 2.0
+  # Penalties.
+  similar_replacement: -2.0     # within an exchange group: Leu -> Ile, Asp -> Glu, Ser -> Thr
+  weak_contact: -2.0            # the residue barely touches the ligand
+  poorly_ordered: -1.5          # high B-factor, partial occupancy or a side chain not modelled in full
+  # Bonus: the same substitution is a published resistance or virulence mutation (data/known_vpr.yaml, or the
+  # mutation the entry itself describes).
+  known_vpr: 2.5
+
+geometry:
+  # Free space around a side chain: heavy atoms (waters excluded) within `shell_radius` of the side-chain
+  # centroid, the residue's own atoms excluded. `crowding_saturation` atoms count as a fully packed shell.
+  shell_radius: 6.0
+  crowding_saturation: 55
+  # Volume change is expressed in units of `volume_unit` A^3 before being weighted.
+  volume_unit: 100.0
+  # A polar replacement facing an apolar part of the ligand is this much worse.
+  polar_into_apolar: 1.5
+  # The contact is taken as apolar if fewer than this fraction of the nearby ligand atoms are N, O, P or S.
+  apolar_ligand_fraction: 0.3
+  # Severity of a charge change, as a factor on `charge_change`.
+  charge_reversal_at_partner: 1.6
+  charge_reversal: 1.1
+  charge_introduced: 0.4        # plus the same again, scaled by how buried the residue is
+  charge_removed_at_partner: 0.45
+  charge_removed: 0.2
+  # A salt bridge is also a hydrogen bond; its ionic part is already counted under `charge_change`, so the
+  # hydrogen-bond loss of a salt-bridging residue counts only this much.
+  hbond_loss_at_salt_bridge: 0.5
+  # Barely in contact: the penalty grows from `weak_contact_distance` over `weak_contact_span` Angstrom, and
+  # from `weak_contact_pairs` contacting atom pairs down to none. A residue 3.5 A from the ligand with a handful
+  # of contacts is a normal interface residue and is not penalised.
+  weak_contact_distance: 3.8
+  weak_contact_span: 1.2
+  weak_contact_pairs: 2
+  # Poorly ordered: B-factor above this multiple of the mean of the chain, or occupancy below `full_occupancy`.
+  high_b_ratio: 1.5
+  full_occupancy: 0.99
+  poorly_ordered_high_b: 0.6
+  poorly_ordered_occupancy: 0.5
+  poorly_ordered_partial: 1.0   # side chain not modelled in full
+  # Relative solvent accessibility assumed when the ligand block has none (a non-standard residue).
+  default_rsa: 0.5

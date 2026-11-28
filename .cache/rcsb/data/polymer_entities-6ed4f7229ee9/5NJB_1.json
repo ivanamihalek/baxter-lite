@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "5NJB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metalloprotease TldD",
+  "pdbx_mutation": "G401D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 495
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AGG8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AGG8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "tldD"
+    },
+    {
+     "value": "yhdO"
+    },
+    {
+     "value": "b3244"
+    },
+    {
+     "value": "JW3213"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metalloprotease TldD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tldD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yhdO"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3244"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3213"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

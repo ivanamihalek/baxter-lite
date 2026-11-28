@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "1EAB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DIHYDROLIPOYL-TRANSACETYLASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 243
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P10802"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P10802"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Azotobacter vinelandii",
+   "ncbi_taxonomy_id": 354,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

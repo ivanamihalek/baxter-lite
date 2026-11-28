@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "6NTB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SbtB7001, PII-like protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 104
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B5II98"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B5II98"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Cyanobium sp. PCC 7001",
+   "ncbi_taxonomy_id": 180281,
+   "rcsb_gene_name": [
+    {
+     "value": "CPCC7001_1671"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

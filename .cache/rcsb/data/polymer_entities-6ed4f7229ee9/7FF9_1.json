@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7FF9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "cAMP-activated global transcriptional regulator Vfr",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P55222"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P55222"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa PAO1",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "vfr"
+    },
+    {
+     "value": "PA0652"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "cAMP-activated global transcriptional regulator Vfr"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vfr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA0652"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

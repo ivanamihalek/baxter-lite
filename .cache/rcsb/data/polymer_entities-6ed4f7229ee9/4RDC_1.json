@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4RDC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Amino acid/amide ABC transporter substrate-binding protein, HAAT family",
+  "pdbx_mutation": "N280D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 395
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3MFZ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3MFZ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Anabaena variabilis",
+   "ncbi_taxonomy_id": 240292,
+   "rcsb_gene_name": [
+    {
+     "value": "Ava_0465"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Amino acid/amide ABC transporter substrate-binding protein, HAAT family"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Ava_0465"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

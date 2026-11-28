@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "4IHF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 348
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P21645"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P21645"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "lpxD"
+    },
+    {
+     "value": "firA"
+    },
+    {
+     "value": "omsA"
+    },
+    {
+     "value": "b0179"
+    },
+    {
+     "value": "JW0174"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lpxD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "firA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "omsA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0179"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0174"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

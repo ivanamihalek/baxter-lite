@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3RTG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 502
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9X024"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9X024"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima",
+   "ncbi_taxonomy_id": 243274,
+   "rcsb_gene_name": [
+    {
+     "value": "tm0922"
+    },
+    {
+     "value": "TM_0922"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional NAD(P)H-hydrate repair enzyme Nnr"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nnr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_0922"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

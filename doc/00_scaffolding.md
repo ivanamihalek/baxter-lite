@@ -22,6 +22,7 @@ Versions resolved by `uv sync` on 2026-11-28 (Python 3.13.14):
 | `python-pptx`    | 1.0.2   |
 | `jinja2`         | 3.1.6   |
 | `pyyaml`         | 6.0.4   |
+| `openpyxl`       | 3.1.5   |
 | `pytest` (dev)   | 9.2.0   |
 
 The exact set, including transitive dependencies, is pinned in `uv.lock`.
@@ -63,6 +64,8 @@ blocks and provenance of earlier runs are discarded. Files in `work/`,
 |------------------------|--------------------------------------------------------------------------|
 | `baxterlite/kitstate.py` | the only code that knows the `kit.json` layout: `load`, `save`, `validate`, `require`, `record`, `append_provenance`, `new_state`, kit-id rules (`normalise_kit_id`, `normalise_pdb_id`, `pdb_id_from_kit_id`, `kit_dir_for`), and the exceptions `KitStateError`, `MissingBlockError`, `KitIdError` |
 | `baxterlite/log.py`    | `get_logger(name, verbose)`: a logger writing to stderr, DEBUG when verbose, INFO otherwise |
+| `baxterlite/additives.py` | `load_additives`, `is_additive`: the additive blacklist `data/additives.yaml` (moved here from step 1 when step 2 needed it) |
+| `baxterlite/cache.py`  | `ResponseCache(root, namespace)`: JSON response files under `.cache/<namespace>/`; `digest(payload)` for cache keys; `DEFAULT_CACHE` (moved here from step 1) |
 
 The version recorded in provenance records is the package version,
 `baxterlite.__version__`.

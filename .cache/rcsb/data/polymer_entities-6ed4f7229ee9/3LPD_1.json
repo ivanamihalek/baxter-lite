@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3LPD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Acidic extracellular subtilisin-like protease AprV2",
+  "pdbx_mutation": "C141S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 339
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A5EXI3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A5EXI3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Dichelobacter nodosus",
+   "ncbi_taxonomy_id": 246195,
+   "rcsb_gene_name": [
+    {
+     "value": "aprV2"
+    },
+    {
+     "value": "DNO_1167"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Acidic extracellular subtilisin-like protease AprV2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aprV2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "DNO_1167"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

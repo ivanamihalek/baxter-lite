@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "4XM7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lethal factor",
+  "pdbx_mutation": "A266S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 519
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P15917"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P15917"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 1392,
+   "rcsb_gene_name": [
+    {
+     "value": "lef"
+    },
+    {
+     "value": "pXO1-107"
+    },
+    {
+     "value": "BXA0172"
+    },
+    {
+     "value": "GBAA_pXO1_0172"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lethal factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lef"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "pXO1-107"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BXA0172"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GBAA_pXO1_0172"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

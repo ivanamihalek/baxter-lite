@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4WEK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 3",
+  "pdbx_mutation": "A9S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 538
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0M3KKZ4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0M3KKZ4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa ATCC 14886",
+   "ncbi_taxonomy_id": 1163392,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "PABE171_4609"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsI"
+       },
+       {
+        "type": "ORF",
+        "value": "PABE171_4609"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

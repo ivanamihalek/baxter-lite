@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7M4X_44",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S14",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 101
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "44",
+  "uniprot_ids": [
+   "B7IA26"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B7IA26"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii (strain AB0057)",
+   "ncbi_taxonomy_id": 480119,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS14"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsN"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "AB57_3517"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

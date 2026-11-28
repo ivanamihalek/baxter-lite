@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "5F5J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Rhomboid protease GlpG",
+  "pdbx_mutation": "Y205F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 211
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P09391"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09391"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "glpG"
+    },
+    {
+     "value": "SK83_00858"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Rhomboid protease GlpG"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "glpG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3424"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5687"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

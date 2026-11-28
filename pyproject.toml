@@ -2,7 +2,8 @@
 name = "baxter-lite"
 version = "0.1.0"
 requires-python = ">=3.13"
-dependencies = ["rcsb-api", "gemmi", "biopython", "requests", "requests-cache", "python-pptx", "jinja2", "pyyaml"]
+dependencies = ["rcsb-api", "gemmi", "biopython", "requests", "requests-cache", "python-pptx", "jinja2", "pyyaml",
+                "openpyxl>=3.1.5"]
 
 [project.optional-dependencies]
 dev = ["pytest"]

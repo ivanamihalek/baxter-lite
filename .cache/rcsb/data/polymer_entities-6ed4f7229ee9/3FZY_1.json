@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "3FZY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "RTX toxin RtxA",
+  "pdbx_mutation": "C3568S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 234
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KS12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KS12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "rtxA"
+    },
+    {
+     "value": "VC_1451"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multifunctional-autoprocessing repeats-in-toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rtxA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rtx"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_1451"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

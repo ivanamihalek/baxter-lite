@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8S1P_6",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 277
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "6",
+  "uniprot_ids": [
+   "P42919"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P42919"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis str. 168",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU01190"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "3IR6_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Respiratory nitrate reductase 1 gamma chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 225
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P11350"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P11350"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "narI"
+    },
+    {
+     "value": "chlI"
+    },
+    {
+     "value": "b1227"
+    },
+    {
+     "value": "JW1218"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Respiratory nitrate reductase 1 gamma chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "narI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "chlI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1227"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1218"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "4EVY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside N(6')-acetyltransferase type 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q44057"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q44057"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter haemolyticus",
+   "ncbi_taxonomy_id": 29430,
+   "rcsb_gene_name": [
+    {
+     "value": "aac(6')-Ig"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(6')-acetyltransferase type 1"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

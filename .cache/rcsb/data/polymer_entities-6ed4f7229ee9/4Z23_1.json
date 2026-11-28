@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4Z23_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell wall surface anchor protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 328
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8E589"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8E589"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus agalactiae",
+   "ncbi_taxonomy_id": 1311,
+   "rcsb_gene_name": [
+    {
+     "value": "FSLSAGS3026_06090"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "gbs1143"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

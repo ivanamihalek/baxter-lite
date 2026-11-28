@@ -1,0 +1,80 @@
+{
+ "rcsb_id": "8XT8_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MarR family transcriptional regulator",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 161
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A069A654"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A069A654"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile",
+   "ncbi_taxonomy_id": 1496,
+   "rcsb_gene_name": [
+    {
+     "value": "mexR_2"
+    },
+    {
+     "value": "SAMEA897059_03225"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "MarR family transcriptional regulator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mexR_2"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1095_550028"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1096_190004"
+       },
+       {
+        "type": "ORF",
+        "value": "BN1097_170004"
+       },
+       {
+        "type": "ORF",
+        "value": "KRM00_002272"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1402399_03188"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3375112_03246"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

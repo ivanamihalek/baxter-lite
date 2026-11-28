@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "5VQ5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin",
+  "pdbx_mutation": "UNP residues 21-217"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 203
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8GA71"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8GA71"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "OK10_24545"
+    },
+    {
+     "value": "WM48_23800"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative F17-like fimbril adhesin subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "R8O40_003334"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

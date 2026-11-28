@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1SR4_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "cytolethal distending toxin protein C",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "O06524"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O06524"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Haemophilus ducreyi",
+   "ncbi_taxonomy_id": 730,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytochrome C oxidase subunit I"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdtC"
+       },
+       {
+        "type": "ORF",
+        "value": "RZ57_03565"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

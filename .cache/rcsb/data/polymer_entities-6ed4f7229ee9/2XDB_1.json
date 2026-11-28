@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "2XDB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TOXN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 171
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B8X8Z0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B8X8Z0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PECTOBACTERIUM ATROSEPTICUM",
+   "ncbi_taxonomy_id": 29471,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endoribonuclease ToxN"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "toxN"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

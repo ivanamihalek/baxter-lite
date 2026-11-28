@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "6BAP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Photoreceptor-histidine kinase BphP",
+  "pdbx_mutation": "T289H"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 515
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q097N3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q097N3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Stigmatella aurantiaca DW4/3-1",
+   "ncbi_taxonomy_id": 378806,
+   "rcsb_gene_name": [
+    {
+     "value": "STAUR_8015"
+    },
+    {
+     "value": "STIAU_3396"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "histidine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "STIAU_3396"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

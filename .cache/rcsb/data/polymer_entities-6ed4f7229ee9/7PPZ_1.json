@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7PPZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Burkholderia Lethal Factor 1 (BLF1)",
+  "pdbx_mutation": "C94S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 211
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q63UP7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q63UP7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei (strain K96243)",
+   "ncbi_taxonomy_id": 272560,
+   "rcsb_gene_name": [
+    {
+     "value": "BPSL1549"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BPSL1549"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

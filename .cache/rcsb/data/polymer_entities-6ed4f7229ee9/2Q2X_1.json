@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2Q2X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CurF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 243
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6DNE7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6DNE7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lyngbya majuscula",
+   "ncbi_taxonomy_id": 276768,
+   "rcsb_gene_name": [
+    {
+     "value": "curF"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CurF"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "curF"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

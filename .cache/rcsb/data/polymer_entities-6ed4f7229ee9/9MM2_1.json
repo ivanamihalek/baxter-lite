@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9MM2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative cell wall binding repeat-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 450
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1M6G673"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1M6G673"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Butyrivibrio fibrisolvens DSM 3071",
+   "ncbi_taxonomy_id": 1121131,
+   "rcsb_gene_name": [
+    {
+     "value": "SAMN02745229_04032"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative cell wall binding repeat-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "SAMN02745229_04032"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

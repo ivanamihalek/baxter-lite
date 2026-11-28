@@ -1,0 +1,72 @@
+{
+ "rcsb_id": "5D2A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fucose-binding lectin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 114
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9HYN5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9HYN5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "lecB"
+    },
+    {
+     "value": "ERS445055_01627"
+    },
+    {
+     "value": "PA8380_17510"
+    },
+    {
+     "value": "PAE221_03716"
+    },
+    {
+     "value": "PAMH19_1713"
+    },
+    {
+     "value": "YQ19_10010"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fucose-binding lectin PA-IIL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lecB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA3361"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

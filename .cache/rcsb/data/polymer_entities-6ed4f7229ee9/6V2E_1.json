@@ -1,0 +1,136 @@
+{
+ "rcsb_id": "6V2E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Maltose/maltodextrin-binding periplasmic protein,Receptor activity-modifying protein 2,Calcitonin gene-related peptide type 1 receptor",
+  "pdbx_mutation": "L106R,RAMP2 L106R"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 591
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O60895",
+   "P0AEX9",
+   "Q16602"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O60895"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AEX9"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q16602"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "malE"
+    },
+    {
+     "value": "b4034"
+    },
+    {
+     "value": "JW3994"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Homo sapiens",
+   "ncbi_taxonomy_id": 9606,
+   "rcsb_gene_name": [
+    {
+     "value": "RAMP2"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Homo sapiens",
+   "ncbi_taxonomy_id": 9606,
+   "rcsb_gene_name": [
+    {
+     "value": "CALCRL"
+    },
+    {
+     "value": "CGRPR"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Receptor activity-modifying protein 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "RAMP2"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Maltose/maltodextrin-binding periplasmic protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "malE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4034"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3994"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Calcitonin gene-related peptide type 1 receptor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "CALCRL"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "CGRPR"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

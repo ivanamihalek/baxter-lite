@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8BMS_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Energy-coupling factor transporter transmembrane protein EcfT",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 265
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q1GBI8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1GBI8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactobacillus delbrueckii subsp. bulgaricus ATCC 11842 = JCM 1002",
+   "ncbi_taxonomy_id": 390333,
+   "rcsb_gene_name": [
+    {
+     "value": "cbiQ"
+    },
+    {
+     "value": "ecfT"
+    },
+    {
+     "value": "Ldb0426"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Energy-coupling factor transporter transmembrane protein EcfT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cbiQ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ecfT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Ldb0426"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

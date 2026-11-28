@@ -1,0 +1,84 @@
+{
+ "rcsb_id": "9G2G",
+ "struct": {
+  "title": "Staphylococcus aureus MazF in complex with nanobody 5"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Toxin-antitoxin system, Ribonuclease, Nanobody, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.80048236056
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "TRS",
+     "name": "2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      },
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 131
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Nanobody 5"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 133
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Endoribonuclease MazF"
+   }
+  }
+ ]
+}

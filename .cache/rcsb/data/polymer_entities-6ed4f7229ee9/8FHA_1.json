@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8FHA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 152
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A6N7UZI9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A6N7UZI9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Suipraeoptans intestinalis",
+   "ncbi_taxonomy_id": 2606628,
+   "rcsb_gene_name": [
+    {
+     "value": "FYJ34_05395"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "VaFE repeat-containing surface-anchored protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "FYJ34_05395"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

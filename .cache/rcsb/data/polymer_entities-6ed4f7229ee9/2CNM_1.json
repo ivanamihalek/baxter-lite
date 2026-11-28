@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2CNM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MODIFICATION OF 30S RIBOSOMAL SUBUNIT PROTEIN S18",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 160
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ZJW4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZJW4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA TYPHIMURIUM LT2",
+   "ncbi_taxonomy_id": 99287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "[Ribosomal protein bS18]-alanine N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rimI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM4558"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3SXN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enhanced intracellular survival protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 422
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0QY29"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QY29"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium smegmatis",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": [
+    {
+     "value": "Eis"
+    },
+    {
+     "value": "MSMEG_3513"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enhanced intracellular survival protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_3513"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

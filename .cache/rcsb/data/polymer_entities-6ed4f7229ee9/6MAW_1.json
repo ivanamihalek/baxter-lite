@@ -1,0 +1,100 @@
+{
+ "rcsb_id": "6MAW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fimbrial adhesin FmlD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P77588"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P77588"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli UTI89",
+   "ncbi_taxonomy_id": 364106,
+   "rcsb_gene_name": [
+    {
+     "value": "b1502"
+    },
+    {
+     "value": "fmlD"
+    },
+    {
+     "value": "ydeQ"
+    },
+    {
+     "value": "AC789_1c16310"
+    },
+    {
+     "value": "ACN002_1542"
+    },
+    {
+     "value": "B1K96_25685"
+    },
+    {
+     "value": "BK292_08390"
+    },
+    {
+     "value": "BN17_21261"
+    },
+    {
+     "value": "C7B02_22960"
+    },
+    {
+     "value": "CR538_13120"
+    },
+    {
+     "value": "CWS33_06125"
+    },
+    {
+     "value": "CXB56_15680"
+    },
+    {
+     "value": "HW43_11455"
+    },
+    {
+     "value": "RX35_00290"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized fimbrial-like protein YdeQ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ydeQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1502"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1496"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

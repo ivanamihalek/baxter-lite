@@ -1,0 +1,117 @@
+{
+ "rcsb_id": "2WNW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ACTIVATED BY TRANSCRIPTION FACTOR SSRB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 447
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KIJ7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KIJ7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA ENTERICA SUBSP. ENTERICA SEROVAR TYPHIMURIUM STR. LT2",
+   "ncbi_taxonomy_id": 99287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glucan endo-1,6-beta-glucosidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "srfJ"
+       },
+       {
+        "type": "ORF",
+        "value": "AAB27_14180"
+       },
+       {
+        "type": "ORF",
+        "value": "AU613_13750"
+       },
+       {
+        "type": "ORF",
+        "value": "AVC05_01135"
+       },
+       {
+        "type": "ORF",
+        "value": "B1P38_04540"
+       },
+       {
+        "type": "ORF",
+        "value": "CE70_13145"
+       },
+       {
+        "type": "ORF",
+        "value": "CFF59_06740"
+       },
+       {
+        "type": "ORF",
+        "value": "DD95_23765"
+       },
+       {
+        "type": "ORF",
+        "value": "DMO92_10500"
+       },
+       {
+        "type": "ORF",
+        "value": "DPF41_01200"
+       },
+       {
+        "type": "ORF",
+        "value": "DPS76_02990"
+       },
+       {
+        "type": "ORF",
+        "value": "DRM14_08390"
+       },
+       {
+        "type": "ORF",
+        "value": "DU071_05255"
+       },
+       {
+        "type": "ORF",
+        "value": "E0935_03165"
+       },
+       {
+        "type": "ORF",
+        "value": "EER35_05185"
+       },
+       {
+        "type": "ORF",
+        "value": "F3R12_05795"
+       },
+       {
+        "type": "ORF",
+        "value": "GB466_06650"
+       },
+       {
+        "type": "ORF",
+        "value": "SE14_04671"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

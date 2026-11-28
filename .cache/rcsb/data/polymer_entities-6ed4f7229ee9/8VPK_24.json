@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8VPK_24",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S Ribosomal Protein L23",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 100
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "24",
+  "uniprot_ids": [
+   "A0QSD3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QSD3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis MC2 155",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL23"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplW"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_1438"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEI_1402"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

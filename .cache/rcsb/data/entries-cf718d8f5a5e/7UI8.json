@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "7UI8",
+ "struct": {
+  "title": "Intramolecular ester bond-containing repeat domain from E. columbae adhesin (split and religated)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CELL ADHESION",
+  "text": "Repeat domain, adhesin, intramolecular ester bond, Ig-like fold, CELL ADHESION"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.373
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 128
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Split ester bond-containing adhesin repeat domain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 23
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "GLY-ASP-THR-LYS-HIS-GLU-VAL-ARG-HIS-GLU-ASN-PRO-GLN-ASP-GLU-ALA-GLN-THR-ILE-VAL-VAL-ASN-LYS"
+   }
+  }
+ ]
+}

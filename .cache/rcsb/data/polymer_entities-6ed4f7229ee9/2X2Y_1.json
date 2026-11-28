@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "2X2Y_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MAN26A",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 475
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9XCV5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9XCV5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "CELLULOMONAS FIMI",
+   "ncbi_taxonomy_id": 1708,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Man26A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "man26A"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

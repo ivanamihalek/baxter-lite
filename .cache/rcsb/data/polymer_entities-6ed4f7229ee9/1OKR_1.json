@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1OKR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "METHICILLIN RESISTANCE REGULATORY PROTEIN MECI",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 123
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P68261"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P68261"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STAPHYLOCOCCUS AUREUS",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Methicillin resistance regulatory protein MecI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mecI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SA0040"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

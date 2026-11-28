@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2Y2L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PENICILLIN-BINDING PROTEIN 1B",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 494
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7CRA4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7CRA4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOCOCCUS PNEUMONIAE",
+   "ncbi_taxonomy_id": 171101,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1b"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pbp1b"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "spr1909"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

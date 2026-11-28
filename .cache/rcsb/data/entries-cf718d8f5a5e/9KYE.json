@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "9KYE",
+ "struct": {
+  "title": "PltBd2 homopentameric holotoxin from E. coli"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "toxin, heteropentamer"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.61
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A5",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A5"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 116
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Subtilase cytotoxin subunit B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 243
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Pertussis toxin-like subunit ArtA"
+   }
+  }
+ ]
+}

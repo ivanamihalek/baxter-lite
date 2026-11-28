@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1EU3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SUPERANTIGEN SMEZ-2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9RQQ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9RQQ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 1314,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mitogenic exotoxin Z 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "smez-2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

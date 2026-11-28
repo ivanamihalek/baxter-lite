@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "9R0R_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "E166A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 291
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7BGE9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7BGE9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "blaCTX-M-14"
+    },
+    {
+     "value": "bla_2"
+    },
+    {
+     "value": "SAMEA3512100_05103"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaCTX-M-14"
+       },
+       {
+        "type": "ORF",
+        "value": "EXT45_01135"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2YLA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BETA-N-ACETYLHEXOSAMINIDASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 442
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P49610"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P49610"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOCOCCUS PNEUMONIAE",
+   "ncbi_taxonomy_id": 170187,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-N-acetylhexosaminidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "strH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_0057"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3SMA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FrbF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 286
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0ZQ43"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0ZQ43"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces rubellomurinus",
+   "ncbi_taxonomy_id": 359131,
+   "rcsb_gene_name": [
+    {
+     "value": "frbF"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CMP-5'-(N-hydroxy-3-aminopropyl)phosphonate acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "frbF"
+       },
+       {
+        "type": "ORF",
+        "value": "VM95_23220"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

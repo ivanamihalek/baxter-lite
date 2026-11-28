@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "6Y2P",
+ "struct": {
+  "title": "Escherichia coli RnlA-RnlB Toxin-Antitoxin System."
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Prokaryotic Toxin-Antitoxin System, Endoribonuclease, HEPN protein, T4 phage denfense, Antitoxin, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.64
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 134
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Antitoxin RnlB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 357
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "mRNA endoribonuclease toxin LS"
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "rcsb_id": "4P8O",
+ "struct": {
+  "title": "S. aureus gyrase bound to an aminobenzimidazole urea inhibitor"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ISOMERASE",
+  "text": "antibacterial, gram-positive, gyrase, topoisomerase, Staphylococcus aureus, ISOMERASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.4
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "883",
+     "name": "1-ethyl-3-[5-(5-fluoropyridin-3-yl)-7-(pyrimidin-2-yl)-1H-benzimidazol-2-yl]urea"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 187
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA gyrase subunit B"
+   }
+  }
+ ]
+}

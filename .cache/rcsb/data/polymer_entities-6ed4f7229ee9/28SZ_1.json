@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "28SZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative transporter, sodium/bile acid transporter family protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 300
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B0SJT7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B0SJT7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Leptospira biflexa",
+   "ncbi_taxonomy_id": 172,
+   "rcsb_gene_name": [
+    {
+     "value": "LEPBI_I0103"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative transporter, sodium/bile acid transporter family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LEPBI_I0103"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

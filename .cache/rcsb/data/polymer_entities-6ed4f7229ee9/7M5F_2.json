@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7M5F_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin CdiA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 143
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0ABX5N764"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABX5N764"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Serratia marcescens",
+   "ncbi_taxonomy_id": 615,
+   "rcsb_gene_name": [
+    {
+     "value": "SK68_03206"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin CdiA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "DMW51_28455"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

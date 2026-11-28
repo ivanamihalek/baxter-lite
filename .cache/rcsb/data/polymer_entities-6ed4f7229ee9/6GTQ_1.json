@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6GTQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 178
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0K4I8K2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0K4I8K2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "BWP17_00640"
+    },
+    {
+     "value": "CVH05_12355"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GNAT family N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "FPS11_03015"
+       },
+       {
+        "type": "ORF",
+        "value": "HLZ50_06215"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

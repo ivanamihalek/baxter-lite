@@ -1,0 +1,89 @@
+{
+ "rcsb_id": "5T02_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Acyl-CoA hydrolase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 160
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0Y5D4F5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0Y5D4F5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis",
+   "ncbi_taxonomy_id": 487,
+   "rcsb_gene_name": [
+    {
+     "value": "ERS514298_01532"
+    },
+    {
+     "value": "ERS514410_00397"
+    },
+    {
+     "value": "ERS514534_01643"
+    },
+    {
+     "value": "ERS514708_01580"
+    },
+    {
+     "value": "ERS514851_00814"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Acyl-CoA hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CIJ84_05990"
+       },
+       {
+        "type": "ORF",
+        "value": "CNQ34_12420"
+       },
+       {
+        "type": "ORF",
+        "value": "COH52_09955"
+       },
+       {
+        "type": "ORF",
+        "value": "COI09_05590"
+       },
+       {
+        "type": "ORF",
+        "value": "DE8555_1434"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS514851_00814"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8554_00047"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

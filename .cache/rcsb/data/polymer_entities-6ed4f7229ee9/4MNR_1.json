@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4MNR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidoglycan glycosyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 457
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C8WPP1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C8WPP1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Eggerthella lenta",
+   "ncbi_taxonomy_id": 479437,
+   "rcsb_gene_name": [
+    {
+     "value": "Elen_3042"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "serine-type D-Ala-D-Ala carboxypeptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Elen_3042"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

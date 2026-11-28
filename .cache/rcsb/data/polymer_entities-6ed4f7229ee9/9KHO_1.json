@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9KHO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acylhomoserine lactonase",
+  "pdbx_mutation": "E77I/D157G/T243Y/H255L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A455K4F1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A455K4F1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salinicola salarius",
+   "ncbi_taxonomy_id": 430457,
+   "rcsb_gene_name": [
+    {
+     "value": "ahlX"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acylhomoserine lactonase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ahlX"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

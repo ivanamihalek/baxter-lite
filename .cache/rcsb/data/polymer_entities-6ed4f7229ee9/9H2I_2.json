@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9H2I_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrolipoyl dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 473
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0A9P0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A9P0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "lpdA"
+    },
+    {
+     "value": "lpd"
+    },
+    {
+     "value": "b0116"
+    },
+    {
+     "value": "JW0112"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoyl dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lpdA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "lpd"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0116"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0112"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

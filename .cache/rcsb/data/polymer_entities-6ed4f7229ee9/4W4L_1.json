@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4W4L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PE family protein PE25",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 109
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABF7PGM6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABF7PGM6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 652616,
+   "rcsb_gene_name": [
+    {
+     "value": "PE25"
+    },
+    {
+     "value": "ERDMAN_2675"
+    },
+    {
+     "value": "Q643_02517"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PE family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "PE25"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ERDMAN_2675"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

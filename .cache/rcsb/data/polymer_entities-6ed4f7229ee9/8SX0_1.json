@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "8SX0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Filamentous hemagglutinin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 111
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P12255"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P12255"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bordetella pertussis",
+   "ncbi_taxonomy_id": 520,
+   "rcsb_gene_name": [
+    {
+     "value": "fhaB_1"
+    },
+    {
+     "value": "NCTC10911_02131"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Filamentous hemagglutinin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fhaB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BP1879"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

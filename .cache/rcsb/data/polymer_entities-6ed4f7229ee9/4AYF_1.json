@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4AYF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CHAPERONE PROTEIN CAF1M",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 235
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P26926"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P26926"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "YERSINIA PESTIS",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chaperone protein caf1M"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "caf1M"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPMT1.82"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Y1098"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YP_pMT084"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

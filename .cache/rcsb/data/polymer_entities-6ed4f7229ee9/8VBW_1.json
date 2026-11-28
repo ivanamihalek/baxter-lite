@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8VBW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 595
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FZ94"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FZ94"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcaceae bacterium",
+   "ncbi_taxonomy_id": 2043664,
+   "rcsb_gene_name": [
+    {
+     "value": "SAOUHSC_01145"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_01145"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

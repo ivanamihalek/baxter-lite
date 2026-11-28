@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5KAX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CTR107 protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KFZ1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KFZ1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Chlorobium tepidum (strain ATCC 49652 / DSM 12025 / NBRC 103806 / TLS)",
+   "ncbi_taxonomy_id": 194439,
+   "rcsb_gene_name": [
+    {
+     "value": "CT0179"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "AraC effector-binding domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CT0179"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

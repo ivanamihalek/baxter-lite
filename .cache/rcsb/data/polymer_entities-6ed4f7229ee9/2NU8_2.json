@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "2NU8_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Succinyl-CoA synthetase beta chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 388
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0A836"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A836"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "sucC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Succinate--CoA ligase [ADP-forming] subunit beta"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sucC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0728"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0717"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

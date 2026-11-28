@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4XJ7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "5'/3'-nucleotidase SurE",
+  "pdbx_mutation": "E112A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 267
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P66881"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P66881"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720)",
+   "ncbi_taxonomy_id": 99287,
+   "rcsb_gene_name": [
+    {
+     "value": "surE"
+    },
+    {
+     "value": "STM2927"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "5'/3'-nucleotidase SurE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "surE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM2927"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

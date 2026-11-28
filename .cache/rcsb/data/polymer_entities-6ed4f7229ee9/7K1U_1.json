@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7K1U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Collagen-binding Adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 365
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q18DC3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q18DC3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridioides difficile",
+   "ncbi_taxonomy_id": 272563,
+   "rcsb_gene_name": [
+    {
+     "value": "CD630_03860"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell surface protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CD630_03860"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

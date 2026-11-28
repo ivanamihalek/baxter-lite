@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2CO7_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PUTATIVE FIMBRIAE ASSEMBLY CHAPERONE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 221
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q8ZRK3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZRK3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA TYPHIMURIUM",
+   "ncbi_taxonomy_id": 99287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fimbriae assembly chaparone"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "safB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM0300"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6X3Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Streptococcal hemagglutinin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 234
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A8AWU7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8AWU7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus gordonii",
+   "ncbi_taxonomy_id": 29390,
+   "rcsb_gene_name": [
+    {
+     "value": "hsa"
+    },
+    {
+     "value": "SGO_0966"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Streptococcal hemagglutinin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hsa"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SGO_0966"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

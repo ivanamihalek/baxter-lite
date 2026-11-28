@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "6X5W_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Antifreeze protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 506
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A1YIY3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A1YIY3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Marinomonas primoryensis",
+   "ncbi_taxonomy_id": 178399,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Antifreeze protein"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

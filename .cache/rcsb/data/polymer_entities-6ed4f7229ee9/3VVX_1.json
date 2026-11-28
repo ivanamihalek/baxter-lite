@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3VVX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative regulatory protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0F6AY66"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0F6AY66"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 588858,
+   "rcsb_gene_name": [
+    {
+     "value": "STM0580"
+    },
+    {
+     "value": "STM14_0676"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Regulatory protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM14_0676"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

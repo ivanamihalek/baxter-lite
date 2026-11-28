@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2WXU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PHOSPHOLIPASE C",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 370
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0TV31"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0TV31"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "CLOSTRIDIUM PERFRINGENS",
+   "ncbi_taxonomy_id": 1502,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Phospholipase C"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "plc"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cpa"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CPF_0042"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

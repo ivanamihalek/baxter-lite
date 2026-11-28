@@ -1,0 +1,85 @@
+{
+ "rcsb_id": "4KSG",
+ "struct": {
+  "title": "Dna gyrase atp binding domain of enterococcus faecalis in complex with a small molecule inhibitor (4-[(1S,5R,6R)-6-AMINO-1-METHYL-3-AZABICYCLO[3.2.0]HEPT-3-YL]-6-FLUORO-N-METHYL-2-[(2-METHYLPYRIMIDIN-5-YL)OXY]-9H-PYRIMIDO[4,5-B]INDOL-8-AMINE)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "Isomerase/isomerase inhibitor",
+  "text": "ATP-binding, Nucleotide-binding, Topoisomerase, ATP-binding domain, DNA gyrase negatively supercoils closed circular double-stranded DNA, Isomerase-Isomerase inhibitor complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.75
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "920",
+     "name": "4-[(1S,5R,6R)-6-amino-1-methyl-3-azabicyclo[3.2.0]hept-3-yl]-6-fluoro-N-methyl-2-[(2-methylpyrimidin-5-yl)oxy]-9H-pyrimido[4,5-b]indol-8-amine"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "TBU",
+     "name": "TERTIARY-BUTYL ALCOHOL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 215
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA gyrase subunit B"
+   }
+  }
+ ]
+}

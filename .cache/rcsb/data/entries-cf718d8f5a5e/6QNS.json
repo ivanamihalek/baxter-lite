@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6QNS",
+ "struct": {
+  "title": "Crystal structure of the binding domain of Botulinum Neurotoxin type B mutant I1248W/V1249W in complex with human synaptotagmin 1 and GD1a receptors"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "botulinum toxin, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.4
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 21
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Synaptotagmin-1"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 442
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Botulinum neurotoxin type B"
+   }
+  }
+ ]
+}

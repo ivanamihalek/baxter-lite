@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3GI1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Laminin-binding protein of group A streptococci",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 286
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q99XV3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q99XV3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 1314,
+   "rcsb_gene_name": [
+    {
+     "value": "lmb"
+    },
+    {
+     "value": "lmb/spy_2007"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Laminin adhesion"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lmb"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SPy_2007"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

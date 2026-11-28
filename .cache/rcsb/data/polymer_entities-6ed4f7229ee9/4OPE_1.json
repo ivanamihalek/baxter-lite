@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OPE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "NRPS/PKS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 587
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B2WW42"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B2WW42"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces albus",
+   "ncbi_taxonomy_id": 1888,
+   "rcsb_gene_name": [
+    {
+     "value": "ozmH"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "NRPS/PKS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ozmH"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

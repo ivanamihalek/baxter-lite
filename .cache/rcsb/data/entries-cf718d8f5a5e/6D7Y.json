@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6D7Y",
+ "struct": {
+  "title": "1.75 Angstrom Resolution Crystal Structure of the Toxic C-Terminal Tip of CdiA from Pseudomonas aeruginosa in Complex with Immune Protein"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Structural Genomics, Center for Structural Genomics of Infectious Diseases, CSGID, Toxin"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.75
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 155
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "immune protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 96
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Hemagglutinin"
+   }
+  }
+ ]
+}

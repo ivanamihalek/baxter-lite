@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "4FBJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hypothetical protein",
+  "pdbx_mutation": "C123S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7N439"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7N439"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Photorhabdus luminescens subsp. laumondii",
+   "ncbi_taxonomy_id": 243265,
+   "rcsb_gene_name": [
+    {
+     "value": "plu2515"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein-glutamine deamidase Cif"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cif"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "plu2515"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

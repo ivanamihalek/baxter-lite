@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "7U9B_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Carbapenem-hydrolyzing beta-lactamase KPC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 268
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9F663"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9F663"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "bla"
+    },
+    {
+     "value": "kpc"
+    },
+    {
+     "value": "kpc1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carbapenem-hydrolyzing beta-lactamase KPC-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "KPC-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "KPC-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

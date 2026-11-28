@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7ADN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Queuine tRNA-ribosyltransferase",
+  "pdbx_mutation": "C158S/C281S/Y330C/H333A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 388
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P28720"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P28720"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Zymomonas mobilis subsp. mobilis (strain ATCC 31821 / ZM4 / CP4)",
+   "ncbi_taxonomy_id": 264203,
+   "rcsb_gene_name": [
+    {
+     "value": "tgt"
+    },
+    {
+     "value": "ZMO0363"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Queuine tRNA-ribosyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tgt"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ZMO0363"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

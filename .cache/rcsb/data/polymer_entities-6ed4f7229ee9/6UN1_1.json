@@ -1,0 +1,109 @@
+{
+ "rcsb_id": "6UN1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidoglycan D,D-transpeptidase FtsI",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 533
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "G3XD46"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G3XD46"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "pbpB"
+    },
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "ftsI_1"
+    },
+    {
+     "value": "ftsI_2"
+    },
+    {
+     "value": "ALP65_00912"
+    },
+    {
+     "value": "CAZ10_21230"
+    },
+    {
+     "value": "CGU42_01090"
+    },
+    {
+     "value": "DZ934_06595"
+    },
+    {
+     "value": "DZ962_00565"
+    },
+    {
+     "value": "E4V10_06485"
+    },
+    {
+     "value": "EFK68_01815"
+    },
+    {
+     "value": "IPC1492_18840"
+    },
+    {
+     "value": "IPC3_13380"
+    },
+    {
+     "value": "IPC605_16140"
+    },
+    {
+     "value": "IPC669_10550"
+    },
+    {
+     "value": "PAERUG_E15_London_28_01_14_00534"
+    },
+    {
+     "value": "RW109_RW109_05757"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidoglycan D,D-transpeptidase FtsI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pbpB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA4418"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

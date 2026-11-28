@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3N8D_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-alanine--D-alanine ligase",
+  "pdbx_mutation": "Q260K, A283E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 364
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5HEB7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5HEB7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "ddl"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanine--D-alanine ligase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ddl"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL2074"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

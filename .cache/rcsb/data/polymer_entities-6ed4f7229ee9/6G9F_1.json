@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6G9F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidoglycan D,D-transpeptidase MrdA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 561
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AD65"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AD65"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "mrdA"
+    },
+    {
+     "value": "pbpA"
+    },
+    {
+     "value": "b0635"
+    },
+    {
+     "value": "JW0630"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidoglycan D,D-transpeptidase MrdA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mrdA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pbpA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0635"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0630"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

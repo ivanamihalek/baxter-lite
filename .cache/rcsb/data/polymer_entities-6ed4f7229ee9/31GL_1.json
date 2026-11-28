@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "31GL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "amidase",
+  "pdbx_mutation": "S181A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 475
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABW9FQ31"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABW9FQ31"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Prescottella equi",
+   "ncbi_taxonomy_id": 43767,
+   "rcsb_gene_name": [
+    {
+     "value": "ABEU19_000766"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "amidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ABEU19_000766"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

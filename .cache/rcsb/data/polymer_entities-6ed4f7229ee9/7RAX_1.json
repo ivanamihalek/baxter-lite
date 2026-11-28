@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "7RAX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chaperone protein DnaK",
+  "pdbx_mutation": "T199A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 393
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A6Y8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A6Y8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "dnaK"
+    },
+    {
+     "value": "FAZ83_07380"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chaperone protein DnaK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dnaK"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "groP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "grpF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "seg"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0014"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0013"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

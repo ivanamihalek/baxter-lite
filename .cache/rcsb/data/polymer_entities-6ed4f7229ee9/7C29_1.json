@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7C29_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Carboxylesterase",
+  "pdbx_mutation": "D178A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 205
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1Z1F9L9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1Z1F9L9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Croceicoccus marinus",
+   "ncbi_taxonomy_id": 450378,
+   "rcsb_gene_name": [
+    {
+     "value": "A9D14_03620"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carboxylesterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "A9D14_03620"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

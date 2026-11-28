@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "3KXE",
+ "struct": {
+  "title": "A conserved mode of protein recognition and binding in a ParD-ParE toxin-antitoxin complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "PROTEIN BINDING",
+  "text": "toxin, antitoxin, complex, Caulobacter, TA system, PROTEIN BINDING"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.6
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 88
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Antitoxin protein parD-1"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 110
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin protein parE-1"
+   }
+  }
+ ]
+}

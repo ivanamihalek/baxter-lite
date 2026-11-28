@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8DWZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor protein VanS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q06240"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q06240"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus",
+   "ncbi_taxonomy_id": 1350,
+   "rcsb_gene_name": [
+    {
+     "value": "vanS"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor protein VanS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vanS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "vanSA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

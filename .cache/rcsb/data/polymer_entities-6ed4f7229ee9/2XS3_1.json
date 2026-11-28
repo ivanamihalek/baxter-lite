@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2XS3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "KARILYSIN PROTEASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 166
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D0EM77"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D0EM77"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "TANNERELLA FORSYTHIA",
+   "ncbi_taxonomy_id": 28112,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Karilysin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "kly"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BFO_2683"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

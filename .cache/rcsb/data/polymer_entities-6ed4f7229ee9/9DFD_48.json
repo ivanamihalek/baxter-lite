@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9DFD_48",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S17",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 105
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "48",
+  "uniprot_ids": [
+   "P0DOY7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DOY7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus HB8",
+   "ncbi_taxonomy_id": 300852,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS17"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TTHA1683"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

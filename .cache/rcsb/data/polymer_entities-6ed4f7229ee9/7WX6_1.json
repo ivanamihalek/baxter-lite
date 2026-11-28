@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "7WX6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 305
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5C8M4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5C8M4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila",
+   "ncbi_taxonomy_id": 446,
+   "rcsb_gene_name": [
+    {
+     "value": "vipF"
+    },
+    {
+     "value": "C3927_15730"
+    },
+    {
+     "value": "DI026_06115"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GNAT family N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vipF"
+       },
+       {
+        "type": "ORF",
+        "value": "JBJ86_11720"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

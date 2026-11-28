@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6H1Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fimbrial adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 193
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B4EYH7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B4EYH7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Proteus mirabilis HI4320",
+   "ncbi_taxonomy_id": 529507,
+   "rcsb_gene_name": [
+    {
+     "value": "PMI2732"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fimbrial adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PMI2732"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

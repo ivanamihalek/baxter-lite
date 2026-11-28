@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4MY3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GCN5-related N-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 392
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D2PVF8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D2PVF8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Kribbella flavida",
+   "ncbi_taxonomy_id": 479435,
+   "rcsb_gene_name": [
+    {
+     "value": "Kfla_4406"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GCN5-related N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Kfla_4406"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

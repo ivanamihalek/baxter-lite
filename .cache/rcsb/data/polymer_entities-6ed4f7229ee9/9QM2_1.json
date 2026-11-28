@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9QM2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "FAD dependent monooxygenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 560
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "W8QLE8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "W8QLE8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces bottropensis",
+   "ncbi_taxonomy_id": 42235,
+   "rcsb_gene_name": [
+    {
+     "value": "rslO9"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "FAD dependent monooxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rslO9"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

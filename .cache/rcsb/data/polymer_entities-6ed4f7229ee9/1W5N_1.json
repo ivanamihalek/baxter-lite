@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1W5N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DELTA-AMINOLEVULINIC ACID DEHYDRATASE",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 337
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q59643"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q59643"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PSEUDOMONAS AERUGINOSA",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Delta-aminolevulinic acid dehydratase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hemB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA5243"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

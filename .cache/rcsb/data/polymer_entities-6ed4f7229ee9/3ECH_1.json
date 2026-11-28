@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3ECH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multidrug resistance operon repressor",
+  "pdbx_mutation": "Q106L, A110L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 142
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P52003"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P52003"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "mexR"
+    },
+    {
+     "value": "PA0424"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multidrug resistance operon repressor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mexR"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA0424"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

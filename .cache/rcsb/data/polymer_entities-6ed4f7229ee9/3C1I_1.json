@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "3C1I_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ammonia channel",
+  "pdbx_mutation": "F215A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 424
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P69681"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P69681"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "amtB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ammonium transporter AmtB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "amtB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ybaG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0451"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0441"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

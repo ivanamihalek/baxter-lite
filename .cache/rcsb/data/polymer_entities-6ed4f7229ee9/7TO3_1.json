@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "7TO3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cap2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 600
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A9Y2YA64"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A9Y2YA64"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterobacter cloacae",
+   "ncbi_taxonomy_id": 550,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cap2"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

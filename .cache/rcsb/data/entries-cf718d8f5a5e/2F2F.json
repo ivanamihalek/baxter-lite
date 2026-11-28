@@ -1,0 +1,102 @@
+{
+ "rcsb_id": "2F2F",
+ "struct": {
+  "title": "Crystal structure of cytolethal distending toxin (CDT) from Actinobacillus actinomycetemcomitans"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Cytolethal distending toxin, CDT, Actinobacillus actinomycetemcomitans, oligomerization, stability and toxic activity, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.4
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 186
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "cytolethal distending toxin C"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 283
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Cytolethal distending toxin B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 222
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Cytolethal distending toxin A"
+   }
+  }
+ ]
+}

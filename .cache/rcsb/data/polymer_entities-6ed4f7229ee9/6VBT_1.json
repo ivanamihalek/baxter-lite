@@ -1,0 +1,424 @@
+{
+ "rcsb_id": "6VBT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Superoxide dismutase [Cu-Zn]",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 165
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0CW86"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0CW86"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella typhimurium",
+   "ncbi_taxonomy_id": 90371,
+   "rcsb_gene_name": [
+    {
+     "value": "sodC1"
+    },
+    {
+     "value": "AAP89_24585"
+    },
+    {
+     "value": "ABO94_13165"
+    },
+    {
+     "value": "AF480_24525"
+    },
+    {
+     "value": "AF488_17800"
+    },
+    {
+     "value": "AF489_22535"
+    },
+    {
+     "value": "AIC76_23135"
+    },
+    {
+     "value": "AU613_25900"
+    },
+    {
+     "value": "AXR84_22600"
+    },
+    {
+     "value": "AXU58_25005"
+    },
+    {
+     "value": "C2253_23510"
+    },
+    {
+     "value": "CD48_19550"
+    },
+    {
+     "value": "CE87_24875"
+    },
+    {
+     "value": "CET98_19490"
+    },
+    {
+     "value": "CQG18_24025"
+    },
+    {
+     "value": "CVR97_00185"
+    },
+    {
+     "value": "D4369_24860"
+    },
+    {
+     "value": "D4380_23405"
+    },
+    {
+     "value": "D4401_24550"
+    },
+    {
+     "value": "D4E62_23815"
+    },
+    {
+     "value": "D6360_24640"
+    },
+    {
+     "value": "D7F20_18080"
+    },
+    {
+     "value": "D7H43_24310"
+    },
+    {
+     "value": "DD95_21320"
+    },
+    {
+     "value": "DJ388_22940"
+    },
+    {
+     "value": "DKJ11_15870"
+    },
+    {
+     "value": "DKU57_23325"
+    },
+    {
+     "value": "DLM31_21285"
+    },
+    {
+     "value": "DO698_19845"
+    },
+    {
+     "value": "DOJ90_22365"
+    },
+    {
+     "value": "DOQ88_23710"
+    },
+    {
+     "value": "DQ848_24435"
+    },
+    {
+     "value": "DRM14_23695"
+    },
+    {
+     "value": "DSF69_10260"
+    },
+    {
+     "value": "DSR36_22945"
+    },
+    {
+     "value": "DUW48_23400"
+    },
+    {
+     "value": "EBO41_23675"
+    },
+    {
+     "value": "EBP31_23480"
+    },
+    {
+     "value": "EGU67_12495"
+    },
+    {
+     "value": "EHB24_23490"
+    },
+    {
+     "value": "EHC98_23755"
+    },
+    {
+     "value": "EIW53_22710"
+    },
+    {
+     "value": "F0A00_10055"
+    },
+    {
+     "value": "F0A01_03930"
+    },
+    {
+     "value": "F0A02_16630"
+    },
+    {
+     "value": "F0A03_14260"
+    },
+    {
+     "value": "F0A04_11295"
+    },
+    {
+     "value": "F0A05_20695"
+    },
+    {
+     "value": "F0A06_10485"
+    },
+    {
+     "value": "F0U66_16995"
+    },
+    {
+     "value": "FKA80_23505"
+    },
+    {
+     "value": "FKA81_22545"
+    },
+    {
+     "value": "FKA82_23465"
+    },
+    {
+     "value": "FKA83_23450"
+    },
+    {
+     "value": "FKA84_23540"
+    },
+    {
+     "value": "FKA85_22415"
+    },
+    {
+     "value": "FKA86_23320"
+    },
+    {
+     "value": "FKA87_22565"
+    },
+    {
+     "value": "FKA88_23655"
+    },
+    {
+     "value": "FKA89_19440"
+    },
+    {
+     "value": "FKA90_23025"
+    },
+    {
+     "value": "FKA91_22685"
+    },
+    {
+     "value": "FKA92_23550"
+    },
+    {
+     "value": "FKA93_23530"
+    },
+    {
+     "value": "FKA94_23705"
+    },
+    {
+     "value": "FKA95_23590"
+    },
+    {
+     "value": "FKA96_23695"
+    },
+    {
+     "value": "FKA97_23460"
+    },
+    {
+     "value": "FKA98_23465"
+    },
+    {
+     "value": "FKA99_23670"
+    },
+    {
+     "value": "FKB00_23595"
+    },
+    {
+     "value": "FKB01_23750"
+    },
+    {
+     "value": "FKB02_23725"
+    },
+    {
+     "value": "FKB03_23595"
+    },
+    {
+     "value": "FKB12_23280"
+    },
+    {
+     "value": "FKB15_23500"
+    },
+    {
+     "value": "FKB18_22510"
+    },
+    {
+     "value": "FKB19_23085"
+    },
+    {
+     "value": "FYL57_20425"
+    },
+    {
+     "value": "FYL66_21285"
+    },
+    {
+     "value": "FYL68_13470"
+    },
+    {
+     "value": "FYL69_02095"
+    },
+    {
+     "value": "FYL71_08605"
+    },
+    {
+     "value": "FYL73_12165"
+    },
+    {
+     "value": "FYL74_21170"
+    },
+    {
+     "value": "FYL75_22020"
+    },
+    {
+     "value": "FYL77_03645"
+    },
+    {
+     "value": "FYL81_07750"
+    },
+    {
+     "value": "FYL84_20475"
+    },
+    {
+     "value": "FYL90_20575"
+    },
+    {
+     "value": "FYL92_04365"
+    },
+    {
+     "value": "FYL93_18435"
+    },
+    {
+     "value": "FYL94_21135"
+    },
+    {
+     "value": "FYL96_21895"
+    },
+    {
+     "value": "FYM06_15765"
+    },
+    {
+     "value": "FYM08_18765"
+    },
+    {
+     "value": "FYM09_02430"
+    },
+    {
+     "value": "FYM54_04305"
+    },
+    {
+     "value": "FZ992_22195"
+    },
+    {
+     "value": "FZ993_21050"
+    },
+    {
+     "value": "FZ994_04265"
+    },
+    {
+     "value": "FZ995_00435"
+    },
+    {
+     "value": "FZ996_12505"
+    },
+    {
+     "value": "FZ997_14980"
+    },
+    {
+     "value": "FZ998_14695"
+    },
+    {
+     "value": "FZ999_05915"
+    },
+    {
+     "value": "GW08_24555"
+    },
+    {
+     "value": "JO10_24570"
+    },
+    {
+     "value": "LZ63_20420"
+    },
+    {
+     "value": "NCTC13348_01621"
+    },
+    {
+     "value": "NG18_23390"
+    },
+    {
+     "value": "NU83_09530"
+    },
+    {
+     "value": "QA89_23615"
+    },
+    {
+     "value": "QD15_24180"
+    },
+    {
+     "value": "RJ78_24990"
+    },
+    {
+     "value": "SAMEA4398682_02945"
+    },
+    {
+     "value": "Y934_24990"
+    },
+    {
+     "value": "YG50_23900"
+    },
+    {
+     "value": "YI33_24375"
+    },
+    {
+     "value": "YR17_24730"
+    },
+    {
+     "value": "ZB89_24710"
+    },
+    {
+     "value": "ZC54_24870"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Superoxide dismutase [Cu-Zn] 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sodC1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sodC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM1044"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

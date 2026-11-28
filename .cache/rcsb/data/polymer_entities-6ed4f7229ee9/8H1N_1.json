@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8H1N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acylglucosamine 2-epimerase",
+  "pdbx_mutation": "D254A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 423
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A7U4E834"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A7U4E834"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Runella slithyformis",
+   "ncbi_taxonomy_id": 106,
+   "rcsb_gene_name": [
+    {
+     "value": "Runsl_4512"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mannose 2-epimerase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Runsl_4512"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

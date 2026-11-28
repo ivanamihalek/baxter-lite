@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "2OZG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GCN5-related N-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 396
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3M362"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3M362"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Anabaena variabilis",
+   "ncbi_taxonomy_id": 264691,
+   "rcsb_gene_name": [
+    {
+     "value": "YP_325469.1"
+    },
+    {
+     "value": "Ava_4977"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GCN5-related N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Ava_4977"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

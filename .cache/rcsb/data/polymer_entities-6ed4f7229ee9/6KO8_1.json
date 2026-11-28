@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6KO8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative regulatory protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8ZR43"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ZR43"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhimurium str. 14028S",
+   "ncbi_taxonomy_id": 588858,
+   "rcsb_gene_name": [
+    {
+     "value": "STM14_0676"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transcriptional regulator RamR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ramR"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM0580"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

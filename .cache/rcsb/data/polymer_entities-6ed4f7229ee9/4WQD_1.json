@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4WQD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Thiosulfate dehydrogenase",
+  "pdbx_mutation": "K208G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 252
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D3RVD4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D3RVD4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Allochromatium vinosum",
+   "ncbi_taxonomy_id": 572477,
+   "rcsb_gene_name": [
+    {
+     "value": "tsdA"
+    },
+    {
+     "value": "Alvin_0091"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Thiosulfate dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tsdA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Alvin_0091"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

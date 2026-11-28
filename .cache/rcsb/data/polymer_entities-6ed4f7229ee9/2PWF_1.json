@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2PWF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sucrose isomerase",
+  "pdbx_mutation": "D200A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 556
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2PS28"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2PS28"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas mesoacidophila",
+   "ncbi_taxonomy_id": 265293,
+   "rcsb_gene_name": [
+    {
+     "value": "mutB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sucrose isomerase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mutB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

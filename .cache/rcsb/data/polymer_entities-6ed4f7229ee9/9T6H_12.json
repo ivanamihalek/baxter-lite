@@ -1,0 +1,31 @@
+{
+ "rcsb_id": "9T6H_12",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Large ribosomal subunit protein uL16",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 137
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "12",
+  "uniprot_ids": [
+   "A0A0B3VDL9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0B3VDL9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Francisella tularensis",
+   "ncbi_taxonomy_id": 263,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": null
+}

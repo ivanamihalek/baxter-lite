@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "7I0P",
+ "struct": {
+  "title": "PanDDA analysis group deposition -- Crystal structure of Enterococcus faecium VatD in complex with Z287010572"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSFERASE",
+  "text": "VatD, antibiotic resistance, streptogramin, fragment-based drug discovery, TRANSFERASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.27
+  ],
+  "deposited_polymer_entity_instance_count": 3
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "A1BUR",
+     "name": "2-[2-(methanesulfonyl)-1H-1,3-benzimidazol-1-yl]ethan-1-ol"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A3"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 209
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Streptogramin A acetyltransferase"
+   }
+  }
+ ]
+}

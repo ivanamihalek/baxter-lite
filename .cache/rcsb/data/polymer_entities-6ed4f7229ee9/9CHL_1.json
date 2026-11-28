@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9CHL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Antitoxin HigA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 104
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7A224"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7A224"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Proteus vulgaris",
+   "ncbi_taxonomy_id": 585,
+   "rcsb_gene_name": [
+    {
+     "value": "higA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Antitoxin HigA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "higA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

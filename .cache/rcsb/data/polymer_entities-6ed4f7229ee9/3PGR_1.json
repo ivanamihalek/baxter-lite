@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "3PGR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Long-chain fatty acid transport protein",
+  "pdbx_mutation": "D373R"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 427
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P10384"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P10384"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b2344"
+    },
+    {
+     "value": "fadL"
+    },
+    {
+     "value": "JW2341"
+    },
+    {
+     "value": "ttr"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Long-chain fatty acid transport protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fadL"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ttr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2344"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2341"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

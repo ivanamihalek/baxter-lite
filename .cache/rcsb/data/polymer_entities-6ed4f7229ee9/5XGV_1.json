@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5XGV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PyrE3",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 462
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "K7QRJ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "K7QRJ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces rugosporus",
+   "ncbi_taxonomy_id": 295838,
+   "rcsb_gene_name": [
+    {
+     "value": "pyrE3"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dialkyldecalin synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pyrE3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

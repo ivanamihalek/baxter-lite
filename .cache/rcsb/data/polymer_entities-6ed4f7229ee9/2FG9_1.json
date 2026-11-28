@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2FG9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "5-nitroimidazole antibiotic resistance protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 178
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8A377"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8A377"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides thetaiotaomicron",
+   "ncbi_taxonomy_id": 226186,
+   "rcsb_gene_name": [
+    {
+     "value": "np_811990.1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "5-nitroimidazole antibiotic resistance protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BT_3078"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

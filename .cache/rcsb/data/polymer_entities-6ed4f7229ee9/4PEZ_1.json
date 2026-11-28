@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4PEZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative secreted protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 561
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "G2NFJ9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G2NFJ9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces sp. SirexAA-E",
+   "ncbi_taxonomy_id": 862751,
+   "rcsb_gene_name": [
+    {
+     "value": "SACTE_4363"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Exo-beta-1,3-glucanase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "SACTE_4363"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

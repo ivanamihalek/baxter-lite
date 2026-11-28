@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9EPN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sensor histidine kinase HprS",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 277
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P76339"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P76339"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "hprS"
+    },
+    {
+     "value": "yedV"
+    },
+    {
+     "value": "b1968"
+    },
+    {
+     "value": "JW1951"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor histidine kinase HprS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hprS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yedV"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1968"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1951"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

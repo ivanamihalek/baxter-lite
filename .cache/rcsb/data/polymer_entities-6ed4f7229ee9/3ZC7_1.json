@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3ZC7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ADENOSINE MONOPHOSPHATE-PROTEIN TRANSFERASE VBHT",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 254
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E6Z0R3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E6Z0R3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BARTONELLA SCHOENBUCHENSIS",
+   "ncbi_taxonomy_id": 165694,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein adenylyltransferase VbhT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vbhT"
+       },
+       {
+        "type": "ORF",
+        "value": "B11C_100026"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

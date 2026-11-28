@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9ZLL_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BREX-1 system phosphatase PglZ type A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 105
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "A0A558EY06"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A558EY06"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter sp. NEB 394",
+   "ncbi_taxonomy_id": 2743575,
+   "rcsb_gene_name": [
+    {
+     "value": "pglZ"
+    },
+    {
+     "value": "FPV60_17765"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "BREX-1 system phosphatase PglZ type A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pglZ"
+       },
+       {
+        "type": "ORF",
+        "value": "FPV60_17765"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

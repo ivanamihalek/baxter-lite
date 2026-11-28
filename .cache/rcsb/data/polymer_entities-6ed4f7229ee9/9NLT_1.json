@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9NLT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DUF3568 family protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 112
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AAP6R832"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AAP6R832"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Francisella tularensis",
+   "ncbi_taxonomy_id": 263,
+   "rcsb_gene_name": [
+    {
+     "value": "DR87_234"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DUF3568 family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "DR87_234"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8GJ4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Non-ribosomal peptide synthetase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 399
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A561VI36"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A561VI36"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Actinoplanes teichomyceticus",
+   "ncbi_taxonomy_id": 1867,
+   "rcsb_gene_name": [
+    {
+     "value": "tcp9"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Amino acid adenylation domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "FHX34_1061"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -157,6 +157,53 @@ Marked `@pytest.mark.network`:
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+Implemented 2026-11-28.
+
+* **Extra CLI options.** `--no-annotations` (skip the UniProt and RCSB
+  lookups, used by the offline tests) and `--cache-dir` (as in step 1) were
+  added to the planned interface.
+* **`--force` and re-runs.** Without `--force`, a kit that already has a
+  `ligand` block is left unchanged (exit 0). So changing the decision with
+  `--ligand` on such a kit needs `--force`, which also downloads the structure
+  again, as the plan specifies.
+* **`--list` downloads the structure** into `work/` if it is missing, because
+  nothing can be ranked without it. It never writes `kit.json`.
+* **Assembly.** The biological assembly is built from the asymmetric-unit
+  mmCIF by applying the `_pdbx_struct_assembly_gen` operators (copied chains
+  named `<chain>-<operator>`), rather than downloading RCSB's assembly files.
+  This keeps one file in `work/`, lets `--assembly asu` reuse it, and keeps
+  the deposited chain names and label numbering for the target chain.
+* **gemmi 0.7.5 has no `Entity.dbrefs` and no SASA.** UniProt references and
+  segment alignments are read from `_struct_ref` / `_struct_ref_seq` directly.
+  Surface areas use a small Shrake–Rupley implementation in numpy, since scipy
+  is not a dependency.
+* **Annotation sources.** "Annotated binding or active site" uses UniProt
+  features (network, cached). "Cofactor, drug or biologically relevant ligand"
+  uses a new curated list `data/cofactors.yaml`, DrugBank cross-references
+  from the RCSB chemical component records (network, cached), and the
+  wwPDB subject-of-investigation flag from the mmCIF file or from
+  `ligands_of_interest` of a `candidate` block. The mmCIF `struct_site`
+  records were not used: they are generated for every ligand, buffers
+  included, so they carry no evidence.
+* **Block layout.** Besides the planned keys, the block has `structure_file`
+  and `target_entity` (entity id, label chain, description, length, UniProt).
+  `target_chain` is the author chain id as a string. Candidate records carry a
+  `plausible` flag. Being "not rejected", as the metal test requires, means
+  plausible: every candidate other than the chosen one is still listed under
+  `rejected`, with the reason it lost.
+* **Interface records** have no `chain` key (they all belong to
+  `target_chain`) and no metal-coordination flag; coordination partners of a
+  metal candidate are listed in its reasons.
+* **Shared code moved to `baxterlite/`.** `load_additives`/`is_additive`
+  (`baxterlite/additives.py`) and `ResponseCache`/`digest`
+  (`baxterlite/cache.py`) moved out of `scripts/01_find_candidates.py`, which
+  now imports them; step 1's tests pass unchanged. `data/additives.yaml` got
+  further entries (listed in `doc/02_pick_ligand.md`); step 1's tests still
+  pass with the extended list.
+* **Fixture.** `structure_trimmed.cif` is trimmed from 3IOG (52 residues). Its
+  surface zinc is synthetic: a water bound only to Glu247 turned into ZN 401.
+  The generator `tests/fixtures/make_structure_trimmed.py` is committed next
+  to it. The fixture kit is `tests/fixtures/kit_3IOG/`. The expected interface
+  set was taken from an independent atom-by-atom gemmi scan of the full entry,
+  not from a molecular viewer.
+* **Network test** uses 1ENY (InhA with NADH) and asserts `NAD`.

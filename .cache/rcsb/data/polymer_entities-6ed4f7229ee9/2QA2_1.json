@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2QA2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Polyketide oxygenase CabE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 499
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D0VWY3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D0VWY3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces",
+   "ncbi_taxonomy_id": 1883,
+   "rcsb_gene_name": [
+    {
+     "value": "cabe"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Polyketide oxygenase CabE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cabe"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

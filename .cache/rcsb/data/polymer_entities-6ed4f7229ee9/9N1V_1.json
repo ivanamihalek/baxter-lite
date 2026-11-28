@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9N1V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Non-ribosomal peptide synthetase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 429
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1I9RH13"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1I9RH13"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paraburkholderia acidicola",
+   "ncbi_taxonomy_id": 1912599,
+   "rcsb_gene_name": [
+    {
+     "value": "sulM"
+    },
+    {
+     "value": "BWP39_23695"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Non-ribosomal peptide synthetase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sulM"
+       },
+       {
+        "type": "ORF",
+        "value": "BWP39_23695"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

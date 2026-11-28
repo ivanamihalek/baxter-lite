@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3A8K_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminomethyltransferase",
+  "pdbx_mutation": "D97N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 364
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P27248"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P27248"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminomethyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gcvT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2905"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2873"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

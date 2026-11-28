@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8Y21_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "(3R)-hydroxyacyl-ACP dehydratase subunit HadA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 164
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFK1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFK1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "Rv0635"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "UPF0336 protein Rv0635"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0635"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY20H10.16"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

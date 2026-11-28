@@ -10,19 +10,22 @@ exercise can then rest on real literature.
 
 This step runs before any kit exists: it takes no kit directory and does not
 touch `kit.json`. Its output, `candidates.json`, is what a later kit build
-(`scripts/09_make_kit.py --from-candidates`) consumes.
+(`scripts/09_make_kit.py --from-candidates`) consumes. A ranked summary table
+is written as a spreadsheet, `candidates.xlsx`, for reading and sorting by
+hand.
 
 ## Usage
 
 ```
-python scripts/01_find_candidates.py [-o candidates.json] [--max N]
+python scripts/01_find_candidates.py [-o candidates.json] [--table PATH] [--max N]
        [--theme THEME ...] [--organism NAME_OR_TAXID] [--resolution MAX_A]
        [--length MIN:MAX] [--no-vpr] [--cache-dir DIR] [--verbose]
 ```
 
 | option          | meaning                                                                                  |
 |-----------------|------------------------------------------------------------------------------------------|
-| `-o`, `--output` | where to write the candidate records (default `candidates.json`)                        |
+| `-o`, `--output` | where to write the candidate records as JSON (default `candidates.json`); must not end in `.xlsx` |
+| `--table PATH`  | where to write the ranked table spreadsheet (default: the `-o` path with suffix `.xlsx`) |
 | `--max N`       | number of candidates to report (default 20); pass B runs if pass A yields fewer          |
 | `--theme ...`   | VPR theme phrase(s) for pass A, replacing the list in `data/vpr_themes.yaml`; repeatable |
 | `--organism`    | restrict to a taxon: an NCBI taxonomy id (`1280`, `1773`), matched anywhere in the lineage, or an exact lineage name (`Staphylococcus aureus`, `Pseudomonas`) |
@@ -32,15 +35,18 @@ python scripts/01_find_candidates.py [-o candidates.json] [--max N]
 | `--cache-dir`   | where RCSB responses are cached (default `.cache/` in the repository)                    |
 | `--verbose`     | log every search, cache use and rejected hit                                             |
 
-stdout gets a ranked table; each row is followed by an indented line with the
-score contributions, so the ranking explains itself:
+The ranked table goes to a spreadsheet, `candidates.xlsx` by default, one row
+per candidate. The last column lists the score contributions, so the ranking
+explains itself:
 
-```
-  #  PDB   ent   score    res  organism                      gene        UniProt     ligands           mutation
----------------------------------------------------------------------------------------------------------------
-  1  5F83    1    8.50   1.38  Pseudomonas aeruginosa        blaGES-5    Q0Z8S4      IM2               C69G
-          +3.50 VPR theme: antibiotic resistance, beta-lactamase, carbapenemase; +3.00 described mutation (pdbx_mutation): C69G; +1.00 ligand: IM2; +0.50 wwPDB ligand of interest: IM2; +0.50 resolution 1.38 A
-```
+| #  | PDB  | ent | score | res  | organism               | gene     | UniProt | ligands | mutation | reasons |
+|----|------|-----|-------|------|------------------------|----------|---------|---------|----------|---------|
+| 1  | 5F83 | 1   | 8.50  | 1.38 | Pseudomonas aeruginosa | blaGES-5 | Q0Z8S4  | IM2     | C69G     | +3.50 VPR theme: antibiotic resistance, beta-lactamase, carbapenemase; +3.00 described mutation (pdbx_mutation): C69G; +1.00 ligand: IM2; +0.50 wwPDB ligand of interest: IM2; +0.50 resolution 1.38 A |
+
+`ligands` is `partner` when the only ligand is a second protein entity; empty
+cells mean none. `score` and `res` are shown to two decimals; the header row is
+frozen and every column has a filter. The spreadsheet is for reading only:
+later steps read `candidates.json`. Nothing is printed to stdout.
 
 Log messages go to stderr. Exit codes: `0` success, `1` no candidate passed
 the filters, `3` an RCSB request failed (and the response was not cached).
@@ -164,7 +170,10 @@ NA, K, MG, CA, ZN, ACT, ACY, TRS, MES, EPE, IMD, DMS, FMT, NO3, MPD, CIT,
 TLA), plus PEG fragments not covered by `PG*` (1PE, 2PE, P6G, 12P, 15P) and a
 few more ions seen in test runs (BR, IOD, NI, CD, NH4, SCN). MG, CA and ZN are
 on the list even though they are sometimes catalytic; such an entry is
-penalised only if it has no other ligand.
+penalised only if it has no other ligand. The list is shared with step 2
+(`baxterlite/additives.py` reads it), which added further detergents,
+alcohols, reducing agents and unknown-atom placeholders; see
+[02_pick_ligand.md](02_pick_ligand.md#the-additive-blacklist).
 
 ## The candidate record
 
@@ -215,9 +224,32 @@ RCSB responses are cached as JSON under `<cache-dir>/rcsb/`:
   entry, so that a later run with a larger pool fetches only the new ids.
 
 rcsb-api talks to RCSB through `httpx`, not `requests`, so `requests-cache`
-does not apply; the cache is written by the script itself. Delete the
-directory to refresh it. A run whose responses are all cached needs no
-network.
+does not apply; the cache is written by the script itself. A run whose
+responses are all cached needs no network.
+
+### When the cache can be deleted
+
+`<cache-dir>/rcsb/` can be deleted at any time; nothing breaks.
+
+* Only this script reads it. `candidates.json` and `candidates.xlsx` hold
+  everything a later step needs, and do not refer back to the cache.
+* The tests do not use it: they run on `tests/fixtures/` and temporary cache
+  directories.
+* The next run fetches everything again. That takes longer and needs the
+  network.
+
+Cached responses never expire. As long as the cache is there, a rerun with the
+same options gives the same `candidates.json`, and new or revised PDB entries
+(RCSB releases weekly) are not seen. So:
+
+* **keep** the cache while you may want to reproduce or extend a candidate
+  list you are working from (for example, rerun with a larger `--max`);
+* **delete** it when you want current RCSB data, or once you have chosen your
+  candidates and the space matters (a 20-candidate run caches about 50 MB).
+
+The plans for later steps (4 and 5) also cache network responses under
+`.cache/`. Once those steps exist, delete only `.cache/rcsb/` to refresh this
+step, and leave the rest of `.cache/` in place.
 
 rcsb-api 1.7.3 downloads the search-attribute schema on import and ships no
 local copy, so offline `import rcsbapi.search` fails. `import_rcsb_search()`
@@ -251,7 +283,8 @@ API responses for the nine hit entities:
 They cover the scoring order, the additive penalty, deduplication, non-empty
 `reasons`, mutation detection (from `pdbx_mutation`, from the title, and
 none), the length, resolution and organism options in the constructed query
-objects, the `candidates.json` round trip against `RECORD_KEYS`, and reuse of
+objects, the `candidates.json` round trip against `RECORD_KEYS`, the
+ranked table spreadsheet and the `--table` default, and reuse of
 the search cache. The network test runs a one-theme search into a temporary
 cache and checks the hits against the schema.
 

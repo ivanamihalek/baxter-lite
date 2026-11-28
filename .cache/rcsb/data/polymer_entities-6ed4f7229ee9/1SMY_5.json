@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1SMY_5",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "principal sigma factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 423
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "5",
+  "uniprot_ids": [
+   "Q72L95"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q72L95"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus",
+   "ncbi_taxonomy_id": 274,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RNA polymerase sigma factor SigA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sigA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rpoD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TT_C0164"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3TFH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GcvT-like Aminomethyltransferase protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 369
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q4FP21"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q4FP21"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Candidatus Pelagibacter ubique",
+   "ncbi_taxonomy_id": 335992,
+   "rcsb_gene_name": [
+    {
+     "value": "dmdA"
+    },
+    {
+     "value": "SAR11_0246"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dimethylsulfoniopropionate demethylase DmdA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dmdA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAR11_0246"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

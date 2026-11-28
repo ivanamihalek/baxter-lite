@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8F4A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetyltransferase Eis",
+  "pdbx_mutation": "C204A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 422
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "eis"
+    },
+    {
+     "value": "Rv2416c"
+    },
+    {
+     "value": "MTCY253.04"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acetyltransferase Eis"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "eis"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2416c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY253.04"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

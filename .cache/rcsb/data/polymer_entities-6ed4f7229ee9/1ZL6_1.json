@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1ZL6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "botulinum neurotoxin type E",
+  "pdbx_mutation": "Y350A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 420
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q00496"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q00496"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium botulinum",
+   "ncbi_taxonomy_id": 1491,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Botulinum neurotoxin type E"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "botE"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

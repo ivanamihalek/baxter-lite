@@ -1,0 +1,155 @@
+{
+ "rcsb_id": "11TV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "alpha/beta-hydrolase macrolide esterase EstX",
+  "pdbx_mutation": "S102A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 280
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q75WM3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q75WM3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "estX"
+    },
+    {
+     "value": "rdmC"
+    },
+    {
+     "value": "sat"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aclacinomycin methylesterase RdmC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "estX"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rdmC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sat"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_26405"
+       },
+       {
+        "type": "ORF",
+        "value": "ExPECSC038_05204"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_17530"
+       },
+       {
+        "type": "ORF",
+        "value": "FJQ40_28670"
+       },
+       {
+        "type": "ORF",
+        "value": "FPS11_28260"
+       },
+       {
+        "type": "ORF",
+        "value": "FPS11_30010"
+       },
+       {
+        "type": "ORF",
+        "value": "FPS11_30155"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_27040"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_29690"
+       },
+       {
+        "type": "ORF",
+        "value": "GOP25_25115"
+       },
+       {
+        "type": "ORF",
+        "value": "GOP25_28700"
+       },
+       {
+        "type": "ORF",
+        "value": "GQM13_25475"
+       },
+       {
+        "type": "ORF",
+        "value": "GQM21_20315"
+       },
+       {
+        "type": "ORF",
+        "value": "GTP92_18250"
+       },
+       {
+        "type": "ORF",
+        "value": "GTP92_25700"
+       },
+       {
+        "type": "ORF",
+        "value": "HVY77_26145"
+       },
+       {
+        "type": "ORF",
+        "value": "HX136_25400"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_005643"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_005925"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_005359"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_005682"
+       },
+       {
+        "type": "ORF",
+        "value": "J8F57_005685"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

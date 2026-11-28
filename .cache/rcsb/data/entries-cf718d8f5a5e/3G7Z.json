@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "3G7Z",
+ "struct": {
+  "title": "CcdB dimer in complex with two C-terminal CcdA domains"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN/TOXIN REPRESSOR",
+  "text": "ALPHA+BETA, SH3 domain, intrinsically disordered, TOXIN-TOXIN REPRESSOR COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.351
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 36
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Protein ccdA"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 101
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Cytotoxic protein ccdB"
+   }
+  }
+ ]
+}

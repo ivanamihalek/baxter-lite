@@ -1,0 +1,87 @@
+{
+ "rcsb_id": "3ZQE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN PRGI, CELL INVASION PROTEIN SIPD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 305
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P41784",
+   "Q56026"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P41784"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56026"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "SALMONELLA ENTERICA SUBSP. ENTERICA SEROVAR TYPHIMURIUM",
+   "ncbi_taxonomy_id": 216597,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SPI-1 type 3 secretion system needle filament protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sctF1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "prgI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM2873"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell invasion protein SipD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sipD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sspD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STM2883"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

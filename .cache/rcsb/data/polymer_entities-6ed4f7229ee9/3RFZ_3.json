@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "3RFZ_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chaperone protein fimC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 211
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P31697"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P31697"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimC"
+    },
+    {
+     "value": "c5395"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chaperone protein FimC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4316"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4279"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

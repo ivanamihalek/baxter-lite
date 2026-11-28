@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7RYG_21",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L21",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 103
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "21",
+  "uniprot_ids": [
+   "B7I6V9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B7I6V9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii (strain AB0057)",
+   "ncbi_taxonomy_id": 480119,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein bL21"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplU"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "AB57_3151"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "7CBR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "L-asparaginase",
+  "pdbx_mutation": "Y278M"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 376
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A6I7U6Y2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A6I7U6Y2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus paralicheniformis",
+   "ncbi_taxonomy_id": 1648923,
+   "rcsb_gene_name": [
+    {
+     "value": "B4121_3474"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "asparaginase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "B4121_3474"
+       },
+       {
+        "type": "ORF",
+        "value": "PVN32_05695"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

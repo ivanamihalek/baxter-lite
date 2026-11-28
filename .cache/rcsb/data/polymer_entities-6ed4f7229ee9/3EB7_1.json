@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "3EB7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Insecticidal Delta-Endotoxin Cry8Ea1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 589
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B3LEP7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B3LEP7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus Thuringiensis",
+   "ncbi_taxonomy_id": 1428,
+   "rcsb_gene_name": [
+    {
+     "value": "cry8Ea1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Crystaline entomocidal protoxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cry8Ea1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cry8E2"
+       },
+       {
+        "type": "ORF",
+        "value": "D7J84_27750"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

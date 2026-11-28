@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "3PJF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enoyl-[acyl-carrier-protein] reductase [NADH]",
+  "pdbx_mutation": "G93V"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 270
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AEK4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AEK4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ENVM"
+    },
+    {
+     "value": "fabI"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enoyl-[acyl-carrier-protein] reductase [NADH] FabI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fabI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "envM"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1288"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1281"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "3I1A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Spectinomycin phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 339
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O06916"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O06916"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Legionella pneumophila",
+   "ncbi_taxonomy_id": 66976,
+   "rcsb_gene_name": [
+    {
+     "value": "aph"
+    },
+    {
+     "value": "aph9"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Spectinomycin phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aph"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

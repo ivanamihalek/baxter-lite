@@ -1,0 +1,59 @@
+{
+ "rcsb_id": "8RLK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Class C beta-lactamase-related serine hydrolase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 391
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9HT32"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9HT32"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "CAZ10_27720"
+    },
+    {
+     "value": "DT376_01770"
+    },
+    {
+     "value": "GUL26_24405"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase-related domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA5542"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

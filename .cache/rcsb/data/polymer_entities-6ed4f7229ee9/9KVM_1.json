@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9KVM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Copper-containing nitrite reductase",
+  "pdbx_mutation": "C135A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 323
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A4IL26"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A4IL26"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Geobacillus thermodenitrificans (strain NG80-2)",
+   "ncbi_taxonomy_id": 420246,
+   "rcsb_gene_name": [
+    {
+     "value": "nirK"
+    },
+    {
+     "value": "GTNG_0650"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Copper-containing nitrite reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nirK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GTNG_0650"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "rcsb_id": "9KYB",
+ "struct": {
+  "title": "PltBd1/PltBd2 heteropentameric holotoxin from S. diarizonae"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "toxin, heteropentamer, virulence factor"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.32
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A3",
+      "B2",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A5",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 115
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Subtilase cytotoxin subunit B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 119
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Subtilase cytotoxin subunit B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 225
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Pertussis toxin-like subunit ArtA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "rcsb_id": "9J4H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Serine hydroxymethyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 417
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A133CK16"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A133CK16"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecium",
+   "ncbi_taxonomy_id": 1352,
+   "rcsb_gene_name": [
+    {
+     "value": "glyA"
+    },
+    {
+     "value": "glyA_1"
+    },
+    {
+     "value": "B1P95_02920"
+    },
+    {
+     "value": "BU183_09275"
+    },
+    {
+     "value": "BU187_13395"
+    },
+    {
+     "value": "BU190_13075"
+    },
+    {
+     "value": "BU192_03790"
+    },
+    {
+     "value": "BXT96_08900"
+    },
+    {
+     "value": "CQR37_06830"
+    },
+    {
+     "value": "CUM68_02790"
+    },
+    {
+     "value": "CUN04_11625"
+    },
+    {
+     "value": "CUS10_03200"
+    },
+    {
+     "value": "CWC53_10155"
+    },
+    {
+     "value": "DKP91_07450"
+    },
+    {
+     "value": "DTPHA_1400422"
+    },
+    {
+     "value": "DTPHA_600996"
+    },
+    {
+     "value": "EB12_01905"
+    },
+    {
+     "value": "EfmAA708_21800"
+    },
+    {
+     "value": "F6440_11360"
+    },
+    {
+     "value": "GBM44_11330"
+    },
+    {
+     "value": "GBM73_12625"
+    },
+    {
+     "value": "GJ652_13105"
+    },
+    {
+     "value": "SAMEA3893517_00378"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Serine hydroxymethyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "glyA"
+       },
+       {
+        "type": "ORF",
+        "value": "B1P95_02920"
+       },
+       {
+        "type": "ORF",
+        "value": "CQR37_06830"
+       },
+       {
+        "type": "ORF",
+        "value": "CUN04_11625"
+       },
+       {
+        "type": "ORF",
+        "value": "DKP91_07450"
+       },
+       {
+        "type": "ORF",
+        "value": "DTPHA_600996"
+       },
+       {
+        "type": "ORF",
+        "value": "EB12_01905"
+       },
+       {
+        "type": "ORF",
+        "value": "GBM73_12625"
+       },
+       {
+        "type": "ORF",
+        "value": "KYX88_05305"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3893874_00483"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "rcsb_id": "7BY3_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribonuclease VapC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 127
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A447RTX7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A447RTX7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "vapC"
+    },
+    {
+     "value": "B4U21_30185"
+    },
+    {
+     "value": "B4U61_14820"
+    },
+    {
+     "value": "B6R99_17695"
+    },
+    {
+     "value": "BANRA_02522"
+    },
+    {
+     "value": "BL124_00012810"
+    },
+    {
+     "value": "BN49_4675"
+    },
+    {
+     "value": "C1459_03020"
+    },
+    {
+     "value": "C2U49_19545"
+    },
+    {
+     "value": "C3F39_14640"
+    },
+    {
+     "value": "C4Y50_020995"
+    },
+    {
+     "value": "C7V41_25300"
+    },
+    {
+     "value": "CK508_014380"
+    },
+    {
+     "value": "DD581_07360"
+    },
+    {
+     "value": "DM060_29570"
+    },
+    {
+     "value": "DM078_20200"
+    },
+    {
+     "value": "EAO17_14150"
+    },
+    {
+     "value": "F1D54_19800"
+    },
+    {
+     "value": "F3G25_25425"
+    },
+    {
+     "value": "FAT93_13340"
+    },
+    {
+     "value": "FCH06_017265"
+    },
+    {
+     "value": "FXN60_10805"
+    },
+    {
+     "value": "NCTC11679_05636"
+    },
+    {
+     "value": "NCTC13443_00679"
+    },
+    {
+     "value": "NCTC13465_05507"
+    },
+    {
+     "value": "NCTC1936_00156"
+    },
+    {
+     "value": "NCTC204_01865"
+    },
+    {
+     "value": "NCTC8849_00075"
+    },
+    {
+     "value": "NCTC9128_03826"
+    },
+    {
+     "value": "SAMEA104567806_05448"
+    },
+    {
+     "value": "SAMEA1712987_04767"
+    },
+    {
+     "value": "SAMEA24002668_04177"
+    },
+    {
+     "value": "SAMEA3531867_04819"
+    },
+    {
+     "value": "SAMEA3649709_04059"
+    },
+    {
+     "value": "SAMEA3673128_04238"
+    },
+    {
+     "value": "SK89_02102"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonuclease VapC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vapC"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13635_03529"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

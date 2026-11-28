@@ -1,0 +1,106 @@
+{
+ "rcsb_id": "3QS3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fimbrillin matB homolog, EcpD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 191
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8CWB9",
+   "Q8FKL3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8CWB9"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8FKL3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 199310,
+   "rcsb_gene_name": [
+    {
+     "value": "matB"
+    },
+    {
+     "value": "ecpD"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 199310,
+   "rcsb_gene_name": [
+    {
+     "value": "matB"
+    },
+    {
+     "value": "ecpD"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Common pilus major fimbrillin subunit EcpA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ecpA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "matB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c0404"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fimbria adhesin EcpD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ecpD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yagW"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c0401"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

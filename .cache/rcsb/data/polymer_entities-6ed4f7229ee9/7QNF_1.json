@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "7QNF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lactaldehyde reductase",
+  "pdbx_mutation": "N151G,L259V,S315G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 390
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A9S1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A9S1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli str. K-12 substr. MG1655",
+   "ncbi_taxonomy_id": 511145,
+   "rcsb_gene_name": [
+    {
+     "value": "fucO"
+    },
+    {
+     "value": "Z4116"
+    },
+    {
+     "value": "ECs3659"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lactaldehyde reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fucO"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2799"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2770"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

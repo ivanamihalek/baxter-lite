@@ -1,0 +1,221 @@
+{
+ "rcsb_id": "4XCH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "S-ribosylhomocysteine lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B2CMA5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B2CMA5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus suis",
+   "ncbi_taxonomy_id": 1307,
+   "rcsb_gene_name": [
+    {
+     "value": "luxS"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "S-ribosylhomocysteine lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "luxS"
+       },
+       {
+        "type": "ORF",
+        "value": "BKM66_02135"
+       },
+       {
+        "type": "ORF",
+        "value": "CWI26_02315"
+       },
+       {
+        "type": "ORF",
+        "value": "E8L09_03510"
+       },
+       {
+        "type": "ORF",
+        "value": "EI219_01695"
+       },
+       {
+        "type": "ORF",
+        "value": "EI220_02925"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132356_01073"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132370_00961"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132385_02012"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132389_01834"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132392_01736"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132393_01644"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132394_02435"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132406_01843"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132410_02026"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132414_02185"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132416_02052"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132421_01978"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132426_01439"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132431_01162"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132442_01708"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132444_01395"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132452_02056"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132457_01732"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132461_01882"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132462_01078"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132521_01555"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132525_01386"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132536_01573"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS132551_01663"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS156295_01316"
+       },
+       {
+        "type": "ORF",
+        "value": "FAJ34_07790"
+       },
+       {
+        "type": "ORF",
+        "value": "FAJ35_04535"
+       },
+       {
+        "type": "ORF",
+        "value": "FH692_08165"
+       },
+       {
+        "type": "ORF",
+        "value": "HO898_07100"
+       },
+       {
+        "type": "ORF",
+        "value": "HU146_05635"
+       },
+       {
+        "type": "ORF",
+        "value": "I5V48_09340"
+       },
+       {
+        "type": "ORF",
+        "value": "NOL11_05995"
+       },
+       {
+        "type": "ORF",
+        "value": "NOL13_10460"
+       },
+       {
+        "type": "ORF",
+        "value": "NQD44_10285"
+       },
+       {
+        "type": "ORF",
+        "value": "Q7V66_04325"
+       },
+       {
+        "type": "ORF",
+        "value": "Q7V77_08490"
+       },
+       {
+        "type": "ORF",
+        "value": "SSU1300283_00411"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9HLN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "tRNA-specific 2-thiouridylase MnmA",
+  "pdbx_mutation": "D100C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 375
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q97T38"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q97T38"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae TIGR4",
+   "ncbi_taxonomy_id": 170187,
+   "rcsb_gene_name": [
+    {
+     "value": "mnmA"
+    },
+    {
+     "value": "trmU"
+    },
+    {
+     "value": "SP_0118"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "tRNA-specific 2-thiouridylase MnmA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mnmA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "trmU"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_0118"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

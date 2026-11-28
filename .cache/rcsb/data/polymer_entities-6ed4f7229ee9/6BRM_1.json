@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "6BRM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative metal-dependent isothiocyanate hydrolase SaxA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 269
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0N7FW12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0N7FW12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pectobacterium carotovorum",
+   "ncbi_taxonomy_id": 554,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative metal-dependent isothiocyanate hydrolase SaxA"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "3B07_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Gamma-hemolysin component A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 290
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0A071"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A071"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 158878,
+   "rcsb_gene_name": [
+    {
+     "value": "SAV2419"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Gamma-hemolysin component A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hlgA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hlg2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAV2419"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

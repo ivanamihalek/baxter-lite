@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7R6A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "L-asparaginase I",
+  "pdbx_mutation": "L124D, R125A, C273S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 338
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3N4B0Q2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3N4B0Q2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "ansA"
+    },
+    {
+     "value": "YPO2161"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "L-asparaginase 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ansA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPO2161"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

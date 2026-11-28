@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6LZJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA mismatch repair protein MutL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 308
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O67518"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O67518"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus VF5",
+   "ncbi_taxonomy_id": 224324,
+   "rcsb_gene_name": [
+    {
+     "value": "mutL"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA mismatch repair protein MutL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mutL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_1578"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

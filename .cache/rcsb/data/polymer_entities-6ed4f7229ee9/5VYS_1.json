@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "5VYS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Gdp-mannose 4,6-dehydratase / gdp-4-amino-4,6-dideoxy-d-mannose formyltransferase",
+  "pdbx_mutation": "C47S, D78A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F8WJP6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F8WJP6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brucella melitensis biotype 1 (strain 16M / ATCC 23456 / NCTC 10094)",
+   "ncbi_taxonomy_id": 224914,
+   "rcsb_gene_name": [
+    {
+     "value": "BMEI1418"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "GDP-perosamine N-formyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "wbkC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BMEI1418"
+       },
+       {
+        "type": "ORF",
+        "value": "BAWG_0804"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

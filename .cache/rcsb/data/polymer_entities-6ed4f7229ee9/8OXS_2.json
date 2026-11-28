@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8OXS_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cholera enterotoxin subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 103
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P01556"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P01556"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae O1",
+   "ncbi_taxonomy_id": 127906,
+   "rcsb_gene_name": [
+    {
+     "value": "ctxB"
+    },
+    {
+     "value": "toxB"
+    },
+    {
+     "value": "VC_1456"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cholera enterotoxin subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ctxB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "toxB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_1456"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

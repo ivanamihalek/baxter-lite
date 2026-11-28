@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4FU0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-alanine--D-alanine ligase 7",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 357
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6WRY5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6WRY5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis",
+   "ncbi_taxonomy_id": 1351,
+   "rcsb_gene_name": [
+    {
+     "value": "ddl7"
+    },
+    {
+     "value": "vanG"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanine--D-alanine ligase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vanG"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ddl"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "7O23_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Autotransporter adhesin BpaC,Autotransporter adhesin BpaC,General control transcription factor GCN4",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 351
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3HIJ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3HIJ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei 1026b",
+   "ncbi_taxonomy_id": 884204,
+   "rcsb_gene_name": [
+    {
+     "value": "bpaC"
+    },
+    {
+     "value": "BP1026B_I1575"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Saccharomyces cerevisiae S288C",
+   "ncbi_taxonomy_id": 559292,
+   "rcsb_gene_name": [
+    {
+     "value": "GCN4"
+    },
+    {
+     "value": "AAS101"
+    },
+    {
+     "value": "AAS3"
+    },
+    {
+     "value": "ARG9"
+    },
+    {
+     "value": "YEL009C"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Autotransporter adhesin BpaC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bpaC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BP1026B_I1575"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "1TLT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PUTATIVE OXIDOREDUCTASE (VIRULENCE FACTOR mviM HOMOLOG)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 319
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P75931"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P75931"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "MVIM"
+    },
+    {
+     "value": "B1068"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative oxidoreductase YceM"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yceM"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mviM"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1068"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW1055"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

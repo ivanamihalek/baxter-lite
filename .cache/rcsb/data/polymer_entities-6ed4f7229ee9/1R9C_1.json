@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1R9C_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "glutathione transferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 139
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q98GG1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q98GG1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mesorhizobium loti",
+   "ncbi_taxonomy_id": 381,
+   "rcsb_gene_name": [
+    {
+     "value": "fosfomycin resistance protein"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fosfomycin resistance protein FosX"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fosX"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "mlr3345"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

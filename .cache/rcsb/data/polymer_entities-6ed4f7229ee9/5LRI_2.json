@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5LRI_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Reaction center protein M chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 307
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q3J1A6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3J1A6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodobacter sphaeroides (strain ATCC 17023 / 2.4.1 / NCIB 8253 / DSM 158)",
+   "ncbi_taxonomy_id": 272943,
+   "rcsb_gene_name": [
+    {
+     "value": "pufM"
+    },
+    {
+     "value": "RHOS4_18600"
+    },
+    {
+     "value": "RSP_0256"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Reaction center protein M chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pufM"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RHOS4_18600"
+       },
+       {
+        "type": "ORF",
+        "value": "RSP_0256"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

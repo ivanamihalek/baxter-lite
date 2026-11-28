@@ -1,0 +1,73 @@
+{
+ "rcsb_id": "1GFQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MATRIX PORIN OUTER MEMBRANE PROTEIN F",
+  "pdbx_mutation": "R82C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 340
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P02931"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P02931"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Outer membrane porin F"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ompF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cmlB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "coa"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cry"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "tolF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0929"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0912"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

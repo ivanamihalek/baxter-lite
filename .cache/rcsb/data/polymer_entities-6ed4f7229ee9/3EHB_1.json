@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "3EHB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytochrome c oxidase subunit 1-beta",
+  "pdbx_mutation": "N131D"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 558
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P98002"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P98002"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paracoccus denitrificans",
+   "ncbi_taxonomy_id": 266,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytochrome c oxidase subunit 1-beta"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ctaDII"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

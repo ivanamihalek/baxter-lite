@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2B5U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Colicin E3",
+  "pdbx_mutation": "V206C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 551
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00646"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00646"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "ceaC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Colicin E3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ceaC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "col"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

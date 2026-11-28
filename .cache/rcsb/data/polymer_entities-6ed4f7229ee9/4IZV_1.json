@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4IZV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Amidase",
+  "pdbx_mutation": "E41Q, C145A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 283
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D0VWZ1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D0VWZ1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nesterenkonia sp. 10004",
+   "ncbi_taxonomy_id": 501897,
+   "rcsb_gene_name": [
+    {
+     "value": "Nit2"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Amidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "Nit2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

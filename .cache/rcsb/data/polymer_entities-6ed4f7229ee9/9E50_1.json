@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9E50_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Amino acid adenylation domain protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 399
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F4Y2B0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F4Y2B0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Moorena producens 3L",
+   "ncbi_taxonomy_id": 489825,
+   "rcsb_gene_name": [
+    {
+     "value": "LYNGBM3L_66040"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Amino acid adenylation domain protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "LYNGBM3L_66040"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

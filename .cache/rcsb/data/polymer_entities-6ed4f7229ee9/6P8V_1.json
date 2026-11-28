@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "6P8V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATPase, AAA family",
+  "pdbx_mutation": "E159Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 311
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D7Y2H4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D7Y2H4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli MS 115-1",
+   "ncbi_taxonomy_id": 749537,
+   "rcsb_gene_name": [
+    {
+     "value": "HMPREF9540_01760"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CD-NTase-associated protein 6"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cap6"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "trip13"
+       },
+       {
+        "type": "ORF",
+        "value": "HMPREF9540_01760"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

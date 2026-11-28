@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "1OFN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PCZA361.16",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 205
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O52806"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O52806"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "AMYCOLATOPSIS ORIENTALIS",
+   "ncbi_taxonomy_id": 31958,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PCZA361.16"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

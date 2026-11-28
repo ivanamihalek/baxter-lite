@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6IFG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Zinc metalloprotease",
+  "pdbx_mutation": "E323A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 474
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9RVZ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9RVZ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / LMG 4051 / NBRC 15346 / NCIMB 9279 / R1 / VKM B-1422)",
+   "ncbi_taxonomy_id": 243230,
+   "rcsb_gene_name": [
+    {
+     "value": "DR_0875"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminopeptidase N"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "DR_0875"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

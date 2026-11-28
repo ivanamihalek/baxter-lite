@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6U8T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PfhB2",
+  "pdbx_mutation": "C3733S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 222
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9CPH9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9CPH9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pasteurella multocida (strain Pm70)",
+   "ncbi_taxonomy_id": 272843,
+   "rcsb_gene_name": [
+    {
+     "value": "pfhB2"
+    },
+    {
+     "value": "PM0059"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "PfhB2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pfhB2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PM0059"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

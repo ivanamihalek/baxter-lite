@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4U06_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LIC10831",
+  "pdbx_mutation": "E135G, T266(MSE)"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 344
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q72U33"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q72U33"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Leptospira interrogans serovar Copenhageni str. Fiocruz L1-130",
+   "ncbi_taxonomy_id": 267671,
+   "rcsb_gene_name": [
+    {
+     "value": "LIC_10831"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Disease resistance R13L4/SHOC-2-like LRR domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LIC_10831"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

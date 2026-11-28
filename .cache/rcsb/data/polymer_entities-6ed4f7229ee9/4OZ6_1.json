@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OZ6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Mxe gyrA intein",
+  "pdbx_mutation": "S1A, T184A, A185C, H187(TIH)"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 202
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P72065"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P72065"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium xenopi",
+   "ncbi_taxonomy_id": 1789,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

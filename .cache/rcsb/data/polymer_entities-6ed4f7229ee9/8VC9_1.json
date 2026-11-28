@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8VC9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Leptospira virulence regulator B (LvrB)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 382
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8F424"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8F424"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Leptospira interrogans serovar Copenhageni",
+   "ncbi_taxonomy_id": 44275,
+   "rcsb_gene_name": [
+    {
+     "value": "lic11708"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "histidine kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LA_2223"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

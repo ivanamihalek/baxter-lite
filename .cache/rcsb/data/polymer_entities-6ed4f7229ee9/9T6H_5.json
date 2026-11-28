@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9T6H_5",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Large ribosomal subunit protein uL4",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 207
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "5",
+  "uniprot_ids": [
+   "Q14JB9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q14JB9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Francisella tularensis",
+   "ncbi_taxonomy_id": 263,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL4"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "FTF0326"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

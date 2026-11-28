@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5TCH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Tryptophan synthase alpha chain",
+  "pdbx_mutation": "G66V"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 276
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFY1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFY1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "trpA"
+    },
+    {
+     "value": "Rv1613"
+    },
+    {
+     "value": "MTCY01B2.05"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Tryptophan synthase alpha chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "trpA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1613"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY01B2.05"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "rcsb_id": "8V3J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type 1 fimbrin D-mannose specific adhesin,Protein FimG",
+  "pdbx_mutation": "N7S,G15A,G16A,V27A,N70S,N228Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 310
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P08190",
+   "P08191"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08190"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08191"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimH"
+    },
+    {
+     "value": "b4320"
+    },
+    {
+     "value": "JW4283"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "fimG"
+    },
+    {
+     "value": "b4319"
+    },
+    {
+     "value": "JW4282"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein FimG"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4319"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4282"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 1 fimbrin D-mannose specific adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4320"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4283"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

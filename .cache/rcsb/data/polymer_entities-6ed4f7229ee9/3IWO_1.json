@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "3IWO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "Y221G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 358
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00811"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00811"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ampA"
+    },
+    {
+     "value": "ampC"
+    },
+    {
+     "value": "b4150"
+    },
+    {
+     "value": "JW4111"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ampA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4150"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4111"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

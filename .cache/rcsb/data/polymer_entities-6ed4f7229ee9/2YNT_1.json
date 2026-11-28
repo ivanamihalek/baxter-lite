@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2YNT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GIM-1 PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 233
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q704V1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q704V1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "PSEUDOMONAS AERUGINOSA",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaGIM-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaGim-1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

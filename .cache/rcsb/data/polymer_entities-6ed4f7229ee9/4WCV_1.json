@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4WCV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Haloalkane dehalogenase",
+  "pdbx_mutation": "T148L+G171Q+A172V+C176G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 299
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A3G2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A3G2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodococcus rhodochrous",
+   "ncbi_taxonomy_id": 1829,
+   "rcsb_gene_name": [
+    {
+     "value": "dhaA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Haloalkane dehalogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dhaA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4YE5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidoglycan synthetase penicillin-binding protein 3",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 566
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A1A2F5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A1A2F5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bifidobacterium adolescentis (strain ATCC 15703 / DSM 20083 / NCTC 11814 / E194a)",
+   "ncbi_taxonomy_id": 367928,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "BAD_1107"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidoglycan synthetase penicillin-binding protein 3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BAD_1107"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

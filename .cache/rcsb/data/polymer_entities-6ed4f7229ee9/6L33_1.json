@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "6L33_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MexT protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 212
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9I0Z0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I0Z0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "mexT"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transcriptional regulator MexT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mexT"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nfxC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA2492"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

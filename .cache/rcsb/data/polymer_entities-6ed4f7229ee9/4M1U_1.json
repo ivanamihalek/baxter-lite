@@ -1,0 +1,69 @@
+{
+ "rcsb_id": "4M1U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Shiga toxin 2 A-subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7DI68"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7DI68"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O157:H7",
+   "ncbi_taxonomy_id": 83334,
+   "rcsb_gene_name": [
+    {
+     "value": "ECs1205"
+    },
+    {
+     "value": "stx 2 A-subunit"
+    },
+    {
+     "value": "stx2 A-subunit"
+    },
+    {
+     "value": "stx2A"
+    },
+    {
+     "value": "Z1464"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "rRNA N-glycosylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stx2 A-subunit"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx 2 A-subunit"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

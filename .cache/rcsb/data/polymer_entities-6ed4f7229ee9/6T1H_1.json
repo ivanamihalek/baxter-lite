@@ -1,0 +1,147 @@
+{
+ "rcsb_id": "6T1H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase OXA-66",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 274
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q58XD2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q58XD2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "bla-oxa-66"
+    },
+    {
+     "value": "bla(OXA-66)"
+    },
+    {
+     "value": "bla-oxa66"
+    },
+    {
+     "value": "bla_1"
+    },
+    {
+     "value": "bla_2"
+    },
+    {
+     "value": "blaOXA-66"
+    },
+    {
+     "value": "oxa-66"
+    },
+    {
+     "value": "oxa66"
+    },
+    {
+     "value": "AB719_14180"
+    },
+    {
+     "value": "B9X91_20195"
+    },
+    {
+     "value": "CEJ63_17380"
+    },
+    {
+     "value": "E2535_07655"
+    },
+    {
+     "value": "EJB02_15170"
+    },
+    {
+     "value": "SAMEA104305229_04225"
+    },
+    {
+     "value": "SAMEA104305337_09008"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bla-oxa-66"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla(OXA-66)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-oxa66"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-66"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOxa-66"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa-66"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa66"
+       },
+       {
+        "type": "ORF",
+        "value": "B9W25_07675"
+       },
+       {
+        "type": "ORF",
+        "value": "FPK63_04170"
+       },
+       {
+        "type": "ORF",
+        "value": "FPK87_15415"
+       },
+       {
+        "type": "ORF",
+        "value": "FQZ18_11090"
+       },
+       {
+        "type": "ORF",
+        "value": "IAG11_15195"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4394745_02375"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

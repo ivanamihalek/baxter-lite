@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7VE6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Response regulator protein VraR",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 209
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7A2Q1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7A2Q1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus (strain Mu50 / ATCC 700699)",
+   "ncbi_taxonomy_id": 158878,
+   "rcsb_gene_name": [
+    {
+     "value": "vraR"
+    },
+    {
+     "value": "SAV1884"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Response regulator protein VraR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vraR"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAV1884"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

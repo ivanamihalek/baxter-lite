@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "2QN0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Neurotoxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 430
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P18640"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P18640"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium botulinum",
+   "ncbi_taxonomy_id": 1491,
+   "rcsb_gene_name": [
+    {
+     "value": "bont/C"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Botulinum neurotoxin type C"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

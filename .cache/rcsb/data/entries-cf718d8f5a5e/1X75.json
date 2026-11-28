@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "1X75",
+ "struct": {
+  "title": "CcdB:GyrA14 complex"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ISOMERASE/SIGNALING PROTEIN",
+  "text": "gyrase, CcdB, topoisomerase, plasmid addiction, TA system, bacterial cell death, ISOMERASE-SIGNALING PROTEIN COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 101
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Cytotoxic protein ccdB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 132
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA gyrase subunit A"
+   }
+  }
+ ]
+}

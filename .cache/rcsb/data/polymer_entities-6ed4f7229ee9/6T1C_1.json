@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6T1C_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type-1Aa cytolytic delta-endotoxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 249
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A382"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A382"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus thuringiensis subsp. israelensis",
+   "ncbi_taxonomy_id": 1430,
+   "rcsb_gene_name": [
+    {
+     "value": "cyt1Aa"
+    },
+    {
+     "value": "cytA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type-1Aa cytolytic delta-endotoxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cyt1Aa"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cytA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

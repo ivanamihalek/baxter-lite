@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "9V8I",
+ "struct": {
+  "title": "Crystal structure for YxiD-YxxD toxin-immunity protein complex from Bacillus subtilis 6633."
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "Toxin, YxiD, YxxD, Immunity-protein, tRNase, Bacillus subtilis 6633"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.7
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 141
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "YxiDCTD"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 110
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "YxxD"
+   }
+  }
+ ]
+}

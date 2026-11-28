@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "6MFK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chloramphenicol acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 216
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "X5KVH4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "X5KVH4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Elizabethkingia anophelis",
+   "ncbi_taxonomy_id": 1117645,
+   "rcsb_gene_name": [
+    {
+     "value": "catB"
+    },
+    {
+     "value": "BAY10_06425"
+    },
+    {
+     "value": "E18064_290343"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chloramphenicol acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cat"
+       },
+       {
+        "type": "ORF",
+        "value": "AYC66_03310"
+       },
+       {
+        "type": "ORF",
+        "value": "BAY09_16675"
+       },
+       {
+        "type": "ORF",
+        "value": "CMU51_09960"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC10588_01805"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

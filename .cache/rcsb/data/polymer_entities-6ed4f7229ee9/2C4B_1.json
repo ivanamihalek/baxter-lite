@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "2C4B_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BARNASE MCOEETI FUSION",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 143
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00648",
+   "P12071",
+   "P82409"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00648"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P12071"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "P82409"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BACILLUS AMYLOLIQUEFACIENS",
+   "ncbi_taxonomy_id": 1390,
+   "rcsb_gene_name": null
+  },
+  {
+   "scientific_name": "MOMORDICA COCHINCHINENSIS",
+   "ncbi_taxonomy_id": 3674,
+   "rcsb_gene_name": null
+  },
+  {
+   "scientific_name": "ECBALLIUM ELATERIUM",
+   "ncbi_taxonomy_id": 3679,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribonuclease"
+    },
+    "gene": null
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Trypsin inhibitor 2"
+    },
+    "gene": null
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Trypsin inhibitor 2"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1CG4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PROTEIN (ADENYLOSUCCINATE SYNTHETASE)",
+  "pdbx_mutation": "R303L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 431
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A7D4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A7D4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Adenylosuccinate synthetase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "purA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "adeK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4177"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4135"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

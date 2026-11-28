@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3D0F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding 1 transmembrane protein MrcA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 106
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q81ZZ3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q81ZZ3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nitrosomonas europaea ATCC 19718",
+   "ncbi_taxonomy_id": 228410,
+   "rcsb_gene_name": [
+    {
+     "value": "mrcA"
+    },
+    {
+     "value": "NE2317"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mrcA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NE2317"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

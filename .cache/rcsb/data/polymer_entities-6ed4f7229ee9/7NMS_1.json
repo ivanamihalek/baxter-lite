@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7NMS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Internalin B",
+  "pdbx_mutation": "T332E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 362
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DQD2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DQD2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Listeria monocytogenes serovar 1/2a (strain ATCC BAA-679 / EGD-e)",
+   "ncbi_taxonomy_id": 169963,
+   "rcsb_gene_name": [
+    {
+     "value": "inlB"
+    },
+    {
+     "value": "lmo0434"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Internalin B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "inlB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "lmo0434"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

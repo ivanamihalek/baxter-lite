@@ -1,0 +1,110 @@
+{
+ "rcsb_id": "7ONN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Peptidoglycan D,D-transpeptidase FtsI",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 410
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AD68"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AD68"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "pbpB"
+    },
+    {
+     "value": "b0084"
+    },
+    {
+     "value": "JW0082"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "pbpB"
+    },
+    {
+     "value": "b0084"
+    },
+    {
+     "value": "JW0082"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli (strain K12)",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsI"
+    },
+    {
+     "value": "pbpB"
+    },
+    {
+     "value": "b0084"
+    },
+    {
+     "value": "JW0082"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Peptidoglycan D,D-transpeptidase FtsI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pbpB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0084"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0082"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

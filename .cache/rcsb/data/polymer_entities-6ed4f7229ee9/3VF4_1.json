@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3VF4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "O-carbamoyltransferase TobZ",
+  "pdbx_mutation": "S530A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 576
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q70IY1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q70IY1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptoalloteichus tenebrarius",
+   "ncbi_taxonomy_id": 1933,
+   "rcsb_gene_name": [
+    {
+     "value": "tacA"
+    },
+    {
+     "value": "tobZ"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "nebramycin 5' synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tobZ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "tacA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

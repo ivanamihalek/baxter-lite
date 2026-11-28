@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2NP9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DpgC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 440
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8KLK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8KLK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces toyocaensis",
+   "ncbi_taxonomy_id": 55952,
+   "rcsb_gene_name": [
+    {
+     "value": "DpgC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "(3,5-dihydroxyphenyl)acetyl-CoA 1,2-dioxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BU52_01220"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

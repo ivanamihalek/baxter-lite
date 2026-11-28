@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "5EIN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetyl-gamma-glutamyl-phosphate/N-acetyl-gamma-aminoadipyl-phosphate reductase",
+  "pdbx_mutation": "C148A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 344
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O50146"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O50146"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermus thermophilus (strain HB27 / ATCC BAA-163 / DSM 7039)",
+   "ncbi_taxonomy_id": 262724,
+   "rcsb_gene_name": [
+    {
+     "value": "argC2"
+    },
+    {
+     "value": "argC"
+    },
+    {
+     "value": "lysY"
+    },
+    {
+     "value": "TT_C1542"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "[LysW]-L-2-aminoadipate 6-phosphate reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lysY"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "argC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TT_C1542"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "4KAW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribosome-recycling factor",
+  "pdbx_mutation": "R39G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 185
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WGY1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGY1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "frr"
+    },
+    {
+     "value": "MT2949"
+    },
+    {
+     "value": "MTCY274.13c"
+    },
+    {
+     "value": "Rv2882c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosome-recycling factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "frr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2882c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY274.13c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

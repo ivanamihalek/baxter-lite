@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6W0V",
+ "struct": {
+  "title": "The Crystal Structure of the Mutant Nuclease Domain of Pyocin S8 with its Cognate Immunity Protein"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ANTIMICROBIAL PROTEIN",
+  "text": "protein antibiotic, H-H-N DNase, toxin, ANTIMICROBIAL PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.381
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 82
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Bacteriocin immunity protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 125
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Pyocin S8"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7QZ6_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Transcriptional regulator, PadR-like family",
+  "pdbx_mutation": "W67 and W96 are replaced by 5-fluoroTrp"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 122
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A2RI36"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A2RI36"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactococcus cremoris",
+   "ncbi_taxonomy_id": 1359,
+   "rcsb_gene_name": [
+    {
+     "value": "llmg_0323"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Transcriptional regulator, PadR-like family"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "llmg_0323"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

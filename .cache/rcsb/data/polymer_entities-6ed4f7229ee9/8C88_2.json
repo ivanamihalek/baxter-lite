@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "8C88_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Reaction center protein L chain",
+  "pdbx_mutation": "S178T, T214C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 281
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q3J1A5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3J1A5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Cereibacter sphaeroides 2.4.1",
+   "ncbi_taxonomy_id": 272943,
+   "rcsb_gene_name": [
+    {
+     "value": "pufL"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Reaction center protein L chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pufL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RHOS4_18610"
+       },
+       {
+        "type": "ORF",
+        "value": "RSP_0257"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1AJ0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DIHYDROPTEROATE SYNTHASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 282
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AC13"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AC13"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydropteroate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "folP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dhpS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3177"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3144"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

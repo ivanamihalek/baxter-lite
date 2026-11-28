@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8X5N_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Gabija protein GajB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 499
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "J8HQ06"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "J8HQ06"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus cereus VD045",
+   "ncbi_taxonomy_id": 1053225,
+   "rcsb_gene_name": [
+    {
+     "value": "gajB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Gabija protein GajB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gajB"
+       },
+       {
+        "type": "ORF",
+        "value": "IIE_04983"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

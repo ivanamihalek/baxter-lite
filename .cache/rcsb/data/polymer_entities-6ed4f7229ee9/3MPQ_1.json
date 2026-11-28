@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3MPQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Transporter",
+  "pdbx_mutation": "I204C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 507
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O67854"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O67854"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus",
+   "ncbi_taxonomy_id": 63363,
+   "rcsb_gene_name": [
+    {
+     "value": "snf"
+    },
+    {
+     "value": "aq_2077"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Na(+):neurotransmitter symporter (Snf family)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "snf"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_2077"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

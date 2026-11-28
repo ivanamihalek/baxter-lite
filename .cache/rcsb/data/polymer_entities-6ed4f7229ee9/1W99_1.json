@@ -1,0 +1,69 @@
+{
+ "rcsb_id": "1W99_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PESTICIDIAL CRYSTAL PROTEIN CRY4BA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 558
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P05519"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P05519"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "BACILLUS THURINGIENSIS SEROVAR ISRAELENSIS",
+   "ncbi_taxonomy_id": 1430,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pesticidal crystal protein Cry4B protoxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cry4Ba"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bt8"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cry4B"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cryD2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cryIVB(a)"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "isrH3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

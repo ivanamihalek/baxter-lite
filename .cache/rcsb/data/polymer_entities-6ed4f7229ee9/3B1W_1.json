@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3B1W_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ferrous iron uptake transporter protein B",
+  "pdbx_mutation": "E67A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 272
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5M586"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5M586"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus thermophilus",
+   "ncbi_taxonomy_id": 264199,
+   "rcsb_gene_name": [
+    {
+     "value": "FeoB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ferrous iron transport protein B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "feoB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "stu0608"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "4E03_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Plasmid partitioning protein ParF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 206
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B0ZE06"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B0ZE06"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "parF"
+    },
+    {
+     "value": "pOLA52_52"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chromosome partitioning protein ParA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parF"
+       },
+       {
+        "type": "ORF",
+        "value": "DNQ45_07005"
+       },
+       {
+        "type": "ORF",
+        "value": "EIZ93_19540"
+       },
+       {
+        "type": "ORF",
+        "value": "HEP30_021835"
+       },
+       {
+        "type": "ORF",
+        "value": "NOI85_24980"
+       },
+       {
+        "type": "ORF",
+        "value": "pOLA52_52"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

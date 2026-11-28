@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "3JWN_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Protein fimG",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 144
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P08190"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08190"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "b4319"
+    },
+    {
+     "value": "fimG"
+    },
+    {
+     "value": "JW4282"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein FimG"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fimG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4319"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4282"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

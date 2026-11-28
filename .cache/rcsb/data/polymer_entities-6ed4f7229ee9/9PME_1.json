@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "9PME_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Endoribonuclease toxin MazF",
+  "pdbx_mutation": "E24A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 111
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0AE70"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AE70"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "mazF"
+    },
+    {
+     "value": "chpA"
+    },
+    {
+     "value": "chpAK"
+    },
+    {
+     "value": "b2782"
+    },
+    {
+     "value": "JW2753"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endoribonuclease toxin MazF"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mazF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "chpA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "chpAK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2782"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2753"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

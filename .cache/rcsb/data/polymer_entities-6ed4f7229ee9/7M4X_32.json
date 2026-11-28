@@ -1,0 +1,189 @@
+{
+ "rcsb_id": "7M4X_32",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "32",
+  "uniprot_ids": [
+   "V5VBC2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "V5VBC2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii (strain AB0057)",
+   "ncbi_taxonomy_id": 480119,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsB"
+       },
+       {
+        "type": "ORF",
+        "value": "A7M90_04810"
+       },
+       {
+        "type": "ORF",
+        "value": "ABR2091_2511"
+       },
+       {
+        "type": "ORF",
+        "value": "APD06_11050"
+       },
+       {
+        "type": "ORF",
+        "value": "APD33_02640"
+       },
+       {
+        "type": "ORF",
+        "value": "APD33_12810"
+       },
+       {
+        "type": "ORF",
+        "value": "AUO97_00545"
+       },
+       {
+        "type": "ORF",
+        "value": "B9W25_05725"
+       },
+       {
+        "type": "ORF",
+        "value": "B9X95_11710"
+       },
+       {
+        "type": "ORF",
+        "value": "C5U34_00425"
+       },
+       {
+        "type": "ORF",
+        "value": "CBE85_00460"
+       },
+       {
+        "type": "ORF",
+        "value": "CPI82_15745"
+       },
+       {
+        "type": "ORF",
+        "value": "CV954_005970"
+       },
+       {
+        "type": "ORF",
+        "value": "DOL94_04645"
+       },
+       {
+        "type": "ORF",
+        "value": "EA722_08625"
+       },
+       {
+        "type": "ORF",
+        "value": "EJ062_14840"
+       },
+       {
+        "type": "ORF",
+        "value": "F2P40_02015"
+       },
+       {
+        "type": "ORF",
+        "value": "F4T83_00490"
+       },
+       {
+        "type": "ORF",
+        "value": "FJU42_15265"
+       },
+       {
+        "type": "ORF",
+        "value": "FPK63_08535"
+       },
+       {
+        "type": "ORF",
+        "value": "FPK81_01785"
+       },
+       {
+        "type": "ORF",
+        "value": "FPK87_09275"
+       },
+       {
+        "type": "ORF",
+        "value": "FQZ18_06350"
+       },
+       {
+        "type": "ORF",
+        "value": "G3N53_09920"
+       },
+       {
+        "type": "ORF",
+        "value": "GNY86_13625"
+       },
+       {
+        "type": "ORF",
+        "value": "GSE42_14090"
+       },
+       {
+        "type": "ORF",
+        "value": "IAG11_02475"
+       },
+       {
+        "type": "ORF",
+        "value": "IMO23_12420"
+       },
+       {
+        "type": "ORF",
+        "value": "J6E47_06125"
+       },
+       {
+        "type": "ORF",
+        "value": "JHZ39_000921"
+       },
+       {
+        "type": "ORF",
+        "value": "LV35_03406"
+       },
+       {
+        "type": "ORF",
+        "value": "MKP18_000954"
+       },
+       {
+        "type": "ORF",
+        "value": "P9867_012810"
+       },
+       {
+        "type": "ORF",
+        "value": "P9867_17040"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA104305318_02019"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4394745_01929"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

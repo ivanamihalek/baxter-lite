@@ -1,0 +1,119 @@
+{
+ "rcsb_id": "2R6G",
+ "struct": {
+  "title": "The Crystal Structure of the E. coli Maltose Transporter"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE/TRANSPORT PROTEIN",
+  "text": "ABC transporter, catalytic intermediate, E. coli maltose transporter, MBP, maltodextrin binding protein, MalK, ATP binding cassette, ATP-binding, Hydrolase, Inner membrane, Membrane, Nucleotide-binding, Sugar transport, Transmembrane, HYDROLASE-TRANSPORT PROTEIN COMPLEX"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 5
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ATP",
+     "name": "ADENOSINE-5'-TRIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "pentameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 296
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Maltose transport system permease protein malG"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 514
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Maltose transport system permease protein malF"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 370
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Maltose-binding periplasmic protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 381
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Maltose/maltodextrin import ATP-binding protein malK"
+   }
+  }
+ ]
+}

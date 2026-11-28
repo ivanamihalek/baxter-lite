@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7XBT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CmnG",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 513
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A6YEH8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A6YEH8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Saccharothrix mutabilis subsp. capreolus",
+   "ncbi_taxonomy_id": 66854,
+   "rcsb_gene_name": [
+    {
+     "value": "cmnG"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CmnG"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cmnG"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

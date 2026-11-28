@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6QFS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Exoglucanase/xylanase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 106
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P07986"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P07986"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Cellulomonas fimi",
+   "ncbi_taxonomy_id": 1708,
+   "rcsb_gene_name": [
+    {
+     "value": "cex"
+    },
+    {
+     "value": "xynB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Exoglucanase/xylanase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cex"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "xynB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

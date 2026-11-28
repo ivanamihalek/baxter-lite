@@ -1,0 +1,92 @@
+{
+ "rcsb_id": "4F8N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "pH 6 antigen",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 145
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P31522"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P31522"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "psaA"
+    },
+    {
+     "value": "y2882"
+    },
+    {
+     "value": "YPO1303"
+    },
+    {
+     "value": "YP_1289"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "psaA"
+    },
+    {
+     "value": "y2882"
+    },
+    {
+     "value": "YPO1303"
+    },
+    {
+     "value": "YP_1289"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "pH 6 antigen"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "psaA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPO1303"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "y2882"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YP_1289"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

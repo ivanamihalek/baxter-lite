@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2HKL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "L,D-TRANSPEPTIDASE",
+  "pdbx_mutation": "C442S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3Y185"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3Y185"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecium",
+   "ncbi_taxonomy_id": 1352,
+   "rcsb_gene_name": [
+    {
+     "value": "ldtfm"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ErfK/YbiS/YcfS/YnhG family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "HMPREF0351_12555"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

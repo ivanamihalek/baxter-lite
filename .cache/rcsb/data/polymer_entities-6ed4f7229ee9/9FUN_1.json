@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9FUN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Subunit of Benzylsuccinate CoA-transferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 410
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5P687"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5P687"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aromatoleum aromaticum EbN1",
+   "ncbi_taxonomy_id": 76114,
+   "rcsb_gene_name": [
+    {
+     "value": "bbsE"
+    },
+    {
+     "value": "c2A312"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Subunit of Benzylsuccinate CoA-transferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bbsE"
+       },
+       {
+        "type": "ORF",
+        "value": "c2A312"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

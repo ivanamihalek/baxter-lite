@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4G6T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type III chaperone protein ShcA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 128
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q87UE6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q87UE6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas syringae pv. tomato",
+   "ncbi_taxonomy_id": 223283,
+   "rcsb_gene_name": [
+    {
+     "value": "shcA"
+    },
+    {
+     "value": "PSPTO_5353"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type III chaperone protein ShcA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "shcA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PSPTO_5353"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

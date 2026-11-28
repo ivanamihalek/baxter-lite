@@ -1,0 +1,40 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P00648.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "P00648",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 120,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 120,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton acceptor"
+   },
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 149,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 149,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton donor"
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI000013432A"
+  }
+ }
+}

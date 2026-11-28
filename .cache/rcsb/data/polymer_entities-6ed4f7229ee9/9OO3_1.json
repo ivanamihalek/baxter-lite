@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9OO3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallothiol transferase FosB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 139
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F1C939"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F1C939"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecium",
+   "ncbi_taxonomy_id": 1352,
+   "rcsb_gene_name": [
+    {
+     "value": "fosB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Metallothiol transferase FosB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fosB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

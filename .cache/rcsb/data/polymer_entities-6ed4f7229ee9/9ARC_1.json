@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9ARC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bacterial Ig-like domain protein C0362",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 476
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q73QT1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q73QT1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Treponema denticola",
+   "ncbi_taxonomy_id": 158,
+   "rcsb_gene_name": [
+    {
+     "value": "TDE_0362"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bacterial Ig-like domain protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TDE_0362"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

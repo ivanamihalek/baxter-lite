@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9U98_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative beta-glucosidase",
+  "pdbx_mutation": "E318G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 414
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B1W1N0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B1W1N0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces griseus subsp. griseus NBRC 13350",
+   "ncbi_taxonomy_id": 455632,
+   "rcsb_gene_name": [
+    {
+     "value": "SGR_2426"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-glucosidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SGR_2426"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

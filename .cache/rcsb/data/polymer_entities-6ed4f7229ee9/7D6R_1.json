@@ -1,0 +1,109 @@
+{
+ "rcsb_id": "7D6R_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "rRNA N-glycosylase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8XBV2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8XBV2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "stx2a"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "rRNA N-glycosylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stx2 A-subunit"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx-2 A subunit"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2A"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2a"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2A_1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2cA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2vA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stxA2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "vta"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "vtx2A"
+       },
+       {
+        "type": "ORF",
+        "value": "ABE91_023155"
+       },
+       {
+        "type": "ORF",
+        "value": "BTQ06_25175"
+       },
+       {
+        "type": "ORF",
+        "value": "BvCmsKKP061_02557"
+       },
+       {
+        "type": "ORF",
+        "value": "DIV22_21825"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

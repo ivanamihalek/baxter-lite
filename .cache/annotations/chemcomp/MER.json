@@ -1,0 +1,196 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/MER",
+ "body": {
+  "chem_comp": {
+   "formula": "C17 H27 N3 O5 S",
+   "formula_weight": 385.478,
+   "id": "MER",
+   "name": "(4R,5S)-3-{[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl}-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-4-methyl-4,5-d\nihydro-1H-pyrrole-2-carboxylic acid",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2001-02-17T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "MER",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "MER",
+    "date": "2001-02-17T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "MER",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Other modification",
+    "comp_id": "MER",
+    "date": "2012-05-04T00:00:00.000+00:00",
+    "ordinal": 3
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "MER",
+    "date": "2020-06-05T00:00:00.000+00:00",
+    "ordinal": 4
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "MER",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 5
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "MER",
+    "descriptor": "O=C(O)C2=C(SC1CC(C(=O)N(C)C)NC1)C(C(N2)C(C=O)C(O)C)C",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "InChI=1S/C17H27N3O5S/c1-8-13(11(7-21)9(2)22)19-14(17(24)25)15(8)26-10-5-12(18-6-10)16(23)20(3)4/h7-13,18-19,22H,5-6H2,1-4H3,(H,24,25)/t8-,9-,10+,11-,12+,13-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "DYQHXZPAIVAJRU-HTXLXMOSSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "C[C@@H](O)[C@@H](C=O)[C@@H]1NC(=C(S[C@@H]2CN[C@@H](C2)C(=O)N(C)C)[C@@H]1C)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.370",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "C[CH](O)[CH](C=O)[CH]1NC(=C(S[CH]2CN[CH](C2)C(=O)N(C)C)[CH]1C)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.370",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "C[C@@H]1[C@@H](NC(=C1S[C@H]2C[C@H](NC2)C(=O)N(C)C)C(=O)O)[C@H](C=O)[C@@H](C)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "MER",
+    "descriptor": "CC1C(NC(=C1SC2CC(NC2)C(=O)N(C)C)C(=O)O)C(C=O)C(C)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "MER",
+    "identifier": "(4R,5S)-3-{[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl}-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-4-methyl-4,5-dihydro-1H-pyrrole-2-carboxylic acid",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "MER",
+    "identifier": "(2S,3R)-4-[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl-3-methyl-2-[(2S,3R)-3-oxidanyl-1-oxidanylidene-butan-2-yl]-2,3-dihydro-1H-pyrrole-5-carboxylic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C1",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "MER",
+   "rcsb_id": "MER"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C17H27N3O5S/c1-8-13(11(7-21)9(2)22)19-14(17(24)25)15(8)26-10-5-12(18-6-10)16(23)20(3)4/h7-13,18-19,22H,5-6H2,1-4H3,(H,24,25)/t8-,9-,10+,11-,12+,13-/m1/s1",
+   "InChIKey": "DYQHXZPAIVAJRU-HTXLXMOSSA-N",
+   "SMILES": "CC1C(NC(=C1SC2CC(NC2)C(=O)N(C)C)C(=O)O)C(C=O)C(C)O",
+   "SMILES_stereo": "C[C@@H]1[C@@H](NC(=C1S[C@H]2C[C@H](NC2)C(=O)N(C)C)C(=O)O)[C@H](C=O)[C@@H](C)O",
+   "comp_id": "MER"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 53,
+   "atom_count_chiral": 6,
+   "atom_count_heavy": 26,
+   "bond_count": 54,
+   "bond_count_aromatic": 0,
+   "comp_id": "MER",
+   "initial_deposition_date": "2001-02-17T00:00:00.000+00:00",
+   "initial_release_date": "2001-07-12T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "MER",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "77232202",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "MER",
+    "name": "(4R,5S)-3-{[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl}-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-4-methyl-4,5-d\nihydro-1H-pyrrole-2-carboxylic acid",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "MER",
+    "name": "Meropenem, bound form",
+    "ordinal": 2,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "MER",
+    "name": "(4R,5S)-3-{[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl}-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-4-methyl-4,5-dihydro-1H-pyrrole-2-carboxylic acid",
+    "ordinal": 3,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "MER",
+    "name": "(2S,3R)-4-[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl-3-methyl-2-[(2S,3R)-3-oxidanyl-1-oxidanylidene-butan-2-yl]-2,3-dihydro-1H-pyrrole-5-carboxylic acid",
+    "ordinal": 4,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "MER"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "6FMV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Undecaprenyl-diphosphatase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 282
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P60932"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P60932"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "uppP"
+    },
+    {
+     "value": "bacA"
+    },
+    {
+     "value": "upk"
+    },
+    {
+     "value": "b3057"
+    },
+    {
+     "value": "JW3029"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Undecaprenyl-diphosphatase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "uppP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bacA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "upk"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3057"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3029"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

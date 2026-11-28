@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "3VR2",
+ "struct": {
+  "title": "Crystal structure of nucleotide-free A3B3 complex from Enterococcus hirae V-ATPase [eA3B3]"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "HYDROLASE",
+  "text": "V-ATPase, Enterococcus hirae, Rotary motor, P-loop, Hydrolase, Na(+)-ATPase, ATP Binding"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.8
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A3",
+      "B3"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A6"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 465
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "V-type sodium ATPase subunit B"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 600
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "V-type sodium ATPase catalytic subunit A"
+   }
+  }
+ ]
+}

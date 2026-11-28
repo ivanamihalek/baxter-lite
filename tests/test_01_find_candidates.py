@@ -310,11 +310,28 @@ def test_candidates_json_round_trip(tmp_path: Path, fixture_records: List[Dict[s
         check_record_schema(record)
 
 
-def test_table_lists_every_candidate(fixture_records: List[Dict[str, Any]]) -> None:
-    table = fc.format_table(fixture_records)
-    for record in fixture_records:
-        assert record["pdb_id"] in table
-        assert record["reasons"][0] in table
+def test_table_xlsx_lists_every_candidate(tmp_path: Path, fixture_records: List[Dict[str, Any]]) -> None:
+    from openpyxl import load_workbook
+
+    path = tmp_path / "out" / "candidates.xlsx"
+    fc.write_table(fixture_records, path)
+    rows = list(load_workbook(path).active.iter_rows(values_only=True))
+    assert list(rows[0]) == [name for name, _ in fc.TABLE_COLUMNS]
+    assert len(rows) == len(fixture_records) + 1
+    columns = {name: index for index, name in enumerate(rows[0])}
+    for rank, (row, record) in enumerate(zip(rows[1:], fixture_records), start=1):
+        assert row[columns["#"]] == rank
+        assert row[columns["PDB"]] == record["pdb_id"]
+        assert row[columns["score"]] == pytest.approx(record["score"])
+        assert row[columns["mutation"]] == (record["mutation"] if record["known_mutation"] else None)
+        assert row[columns["reasons"]] == fc.TABLE_SEPARATOR.join(record["reasons"])
+
+
+def test_table_path_defaults_to_output_suffix() -> None:
+    args = fc.parse_args(["-o", "runs/found.json"])
+    assert args.table is None
+    with pytest.raises(SystemExit):
+        fc.parse_args(["-o", "found.xlsx"])
 
 
 def test_cached_search_is_reused(tmp_path: Path) -> None:

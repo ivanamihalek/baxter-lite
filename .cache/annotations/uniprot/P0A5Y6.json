@@ -1,0 +1,17 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P0A5Y6.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "Inactive",
+  "primaryAccession": "P0A5Y6",
+  "inactiveReason": {
+   "inactiveReasonType": "DEMERGED",
+   "mergeDemergeTo": [
+    "P9WGR0",
+    "P9WGR1"
+   ]
+  },
+  "extraAttributes": {
+   "uniParcId": "UPI0000005230"
+  }
+ }
+}

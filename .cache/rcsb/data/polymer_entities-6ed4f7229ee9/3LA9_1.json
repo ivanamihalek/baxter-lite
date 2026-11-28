@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3LA9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Haemagglutinin family protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 200
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q3JLD6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q3JLD6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia pseudomallei",
+   "ncbi_taxonomy_id": 320372,
+   "rcsb_gene_name": [
+    {
+     "value": "BURPS1710b_A0459"
+    },
+    {
+     "value": "xadA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Haemagluttinin family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "xadA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BURPS1710b_A0459"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

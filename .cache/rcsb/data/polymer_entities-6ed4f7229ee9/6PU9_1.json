@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6PU9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 210
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3Q0KYH6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3Q0KYH6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio vulnificus (strain CMCP6)",
+   "ncbi_taxonomy_id": 216895,
+   "rcsb_gene_name": [
+    {
+     "value": "VV2_0610"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chloramphenicol acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VV2_0610"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

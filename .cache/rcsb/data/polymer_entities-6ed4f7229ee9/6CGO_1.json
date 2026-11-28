@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6CGO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Condensation domain protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 545
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0B313"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0B313"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia ambifaria (strain ATCC BAA-244 / AMMD)",
+   "ncbi_taxonomy_id": 339670,
+   "rcsb_gene_name": [
+    {
+     "value": "Bamb_5915"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Condensation domain protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Bamb_5915"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

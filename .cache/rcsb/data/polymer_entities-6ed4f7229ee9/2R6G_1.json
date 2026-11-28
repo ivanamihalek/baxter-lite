@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2R6G_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Maltose/maltodextrin import ATP-binding protein malK",
+  "pdbx_mutation": "E159Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 381
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1R3Q1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1R3Q1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "malK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Maltose/maltodextrin import ATP-binding protein MalK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "malK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "UTI89_C4605"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

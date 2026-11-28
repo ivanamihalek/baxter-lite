@@ -1,0 +1,256 @@
+{
+ "rcsb_id": "9KYE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pertussis toxin-like subunit ArtA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 243
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A2I5HFM6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A2I5HFM6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. diarizonae",
+   "ncbi_taxonomy_id": 59204,
+   "rcsb_gene_name": [
+    {
+     "value": "artA"
+    },
+    {
+     "value": "ABB53_009925"
+    },
+    {
+     "value": "B4V94_22795"
+    },
+    {
+     "value": "CNQ75_07295"
+    },
+    {
+     "value": "DLB95_17850"
+    },
+    {
+     "value": "G2916_21300"
+    },
+    {
+     "value": "G2974_22565"
+    },
+    {
+     "value": "G2997_22660"
+    },
+    {
+     "value": "G3A00_19430"
+    },
+    {
+     "value": "GB016_19575"
+    },
+    {
+     "value": "GB034_20690"
+    },
+    {
+     "value": "GB088_22285"
+    },
+    {
+     "value": "GB236_21915"
+    },
+    {
+     "value": "GB246_19590"
+    },
+    {
+     "value": "GB337_19740"
+    },
+    {
+     "value": "GB348_18480"
+    },
+    {
+     "value": "GB480_00965"
+    },
+    {
+     "value": "GBS30_22125"
+    },
+    {
+     "value": "GBV97_20145"
+    },
+    {
+     "value": "GBW00_19900"
+    },
+    {
+     "value": "GBX19_22040"
+    },
+    {
+     "value": "GBX62_11515"
+    },
+    {
+     "value": "GBY11_22700"
+    },
+    {
+     "value": "GBY15_15100"
+    },
+    {
+     "value": "GBY49_11210"
+    },
+    {
+     "value": "GBZ04_18540"
+    },
+    {
+     "value": "GBZ10_19960"
+    },
+    {
+     "value": "GBZ12_10540"
+    },
+    {
+     "value": "GBZ37_18520"
+    },
+    {
+     "value": "GBZ41_22405"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis toxin-like subunit ArtA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "artA"
+       },
+       {
+        "type": "ORF",
+        "value": "ABB53_009925"
+       },
+       {
+        "type": "ORF",
+        "value": "B4V94_22795"
+       },
+       {
+        "type": "ORF",
+        "value": "CNQ75_07295"
+       },
+       {
+        "type": "ORF",
+        "value": "DLB95_17850"
+       },
+       {
+        "type": "ORF",
+        "value": "G2916_21300"
+       },
+       {
+        "type": "ORF",
+        "value": "G2974_22565"
+       },
+       {
+        "type": "ORF",
+        "value": "G2997_22660"
+       },
+       {
+        "type": "ORF",
+        "value": "G3A00_19430"
+       },
+       {
+        "type": "ORF",
+        "value": "GB016_19575"
+       },
+       {
+        "type": "ORF",
+        "value": "GB034_20690"
+       },
+       {
+        "type": "ORF",
+        "value": "GB088_22285"
+       },
+       {
+        "type": "ORF",
+        "value": "GB236_21915"
+       },
+       {
+        "type": "ORF",
+        "value": "GB246_19590"
+       },
+       {
+        "type": "ORF",
+        "value": "GB337_19740"
+       },
+       {
+        "type": "ORF",
+        "value": "GB348_18480"
+       },
+       {
+        "type": "ORF",
+        "value": "GB480_00965"
+       },
+       {
+        "type": "ORF",
+        "value": "GBS30_22125"
+       },
+       {
+        "type": "ORF",
+        "value": "GBV97_20145"
+       },
+       {
+        "type": "ORF",
+        "value": "GBW00_19900"
+       },
+       {
+        "type": "ORF",
+        "value": "GBX19_22040"
+       },
+       {
+        "type": "ORF",
+        "value": "GBX62_11515"
+       },
+       {
+        "type": "ORF",
+        "value": "GBY11_22700"
+       },
+       {
+        "type": "ORF",
+        "value": "GBY15_15100"
+       },
+       {
+        "type": "ORF",
+        "value": "GBY49_11210"
+       },
+       {
+        "type": "ORF",
+        "value": "GBZ04_18540"
+       },
+       {
+        "type": "ORF",
+        "value": "GBZ10_19960"
+       },
+       {
+        "type": "ORF",
+        "value": "GBZ12_10540"
+       },
+       {
+        "type": "ORF",
+        "value": "GBZ37_18520"
+       },
+       {
+        "type": "ORF",
+        "value": "GBZ41_22405"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

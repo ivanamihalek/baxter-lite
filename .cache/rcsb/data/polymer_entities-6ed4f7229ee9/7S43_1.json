@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7S43_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 165
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A8M0FGV6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A8M0FGV6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pullorum",
+   "ncbi_taxonomy_id": 35818,
+   "rcsb_gene_name": [
+    {
+     "value": "BA919_rs02330"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BA919_rs02330"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

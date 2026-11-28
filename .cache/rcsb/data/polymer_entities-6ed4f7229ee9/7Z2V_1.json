@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7Z2V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ferulic acid esterase",
+  "pdbx_mutation": "S114A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 282
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D7RU28"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D7RU28"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lentilactobacillus buchneri",
+   "ncbi_taxonomy_id": 1581,
+   "rcsb_gene_name": [
+    {
+     "value": "faeA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ferulic acid esterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "faeA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "4J1Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Polyketide synthase PksJ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 464
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P40806"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P40806"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "BSU17180"
+    },
+    {
+     "value": "pksJ"
+    },
+    {
+     "value": "pksJ (amino acids 2669-3111)"
+    },
+    {
+     "value": "pksK"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Polyketide synthase PksJ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pksJ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pksK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU17180"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

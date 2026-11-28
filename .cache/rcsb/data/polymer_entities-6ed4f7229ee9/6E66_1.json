@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6E66_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "NleB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 330
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B7UI21"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B7UI21"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein-arginine N-acetylglucosaminyltransferase NleB1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nleB1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nleB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "E2348C_3231"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

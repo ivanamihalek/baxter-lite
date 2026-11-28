@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5BW4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "16S rRNA (adenine(1408)-N(1))-methyltransferase",
+  "pdbx_mutation": "W203A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 267
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C7Q5P8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C7Q5P8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Catenulispora acidiphila",
+   "ncbi_taxonomy_id": 479433,
+   "rcsb_gene_name": [
+    {
+     "value": "Caci_9046"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "rRNA methyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Caci_9046"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4WH3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "N-acetylhexosamine 1-kinase",
+  "pdbx_mutation": "D7V"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 367
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E8MF12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E8MF12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bifidobacterium longum subsp. longum JCM 1217",
+   "ncbi_taxonomy_id": 565042,
+   "rcsb_gene_name": [
+    {
+     "value": "nahK"
+    },
+    {
+     "value": "lnpB"
+    },
+    {
+     "value": "BLLJ_1622"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "N-acetylhexosamine 1-kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nahK"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "lnpB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BLLJ_1622"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "rcsb_id": "6IZD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "R168H, M221I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 269
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A088DJ21",
+   "A0A088DK81"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A088DJ21"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A088DK81"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio parahaemolyticus",
+   "ncbi_taxonomy_id": 670,
+   "rcsb_gene_name": [
+    {
+     "value": "BS585_07485"
+    },
+    {
+     "value": "CGJ02_01605"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaACARB-17"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaACARB-19"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

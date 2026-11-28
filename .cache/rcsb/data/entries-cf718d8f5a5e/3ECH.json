@@ -1,0 +1,68 @@
+{
+ "rcsb_id": "3ECH",
+ "struct": {
+  "title": "The MarR-family repressor MexR in complex with its antirepressor ArmR"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "Transcription, Transcription regulation",
+  "text": "winged helix, helix-turn-helix, protein-peptide complex, DNA-binding, Repressor, Transcription, Transcription regulation"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.802
+  ],
+  "deposited_polymer_entity_instance_count": 3
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 25
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "25-mer fragment of protein ArmR"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 142
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Multidrug resistance operon repressor"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8R1R_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Short-chain dehydrogenase/reductase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 510
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABX6BBC2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABX6BBC2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces",
+   "ncbi_taxonomy_id": 1883,
+   "rcsb_gene_name": [
+    {
+     "value": "tedJ"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "FAD-binding domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CP977_05620"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

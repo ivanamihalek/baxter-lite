@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5CER_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bd0816",
+  "pdbx_mutation": "K26M, S58A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 401
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6MPN2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6MPN2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bdellovibrio bacteriovorus HD100",
+   "ncbi_taxonomy_id": 264462,
+   "rcsb_gene_name": [
+    {
+     "value": "Bd0816"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanyl-D-alanine carboxypeptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Bd0816"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

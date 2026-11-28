@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7UC3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 155
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "U2Q1B9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "U2Q1B9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Gemella bergeri",
+   "ncbi_taxonomy_id": 84136,
+   "rcsb_gene_name": [
+    {
+     "value": "HMPREF1983_01328"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative Cna protein B-type domain protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "HMPREF1983_01328"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

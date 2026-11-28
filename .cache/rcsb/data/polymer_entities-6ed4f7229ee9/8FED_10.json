@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8FED_10",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Transmembrane protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 191
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "10",
+  "uniprot_ids": [
+   "A0QWR2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QWR2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis MC2 155",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mce1 transporter accessory protein LucB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lucB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_3032"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

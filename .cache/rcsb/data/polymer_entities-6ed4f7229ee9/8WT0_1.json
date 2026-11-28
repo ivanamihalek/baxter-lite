@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "8WT0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell filamentation protein Fic",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 205
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A6N1CCF7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A6N1CCF7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas",
+   "ncbi_taxonomy_id": 286,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "protein adenylyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "GN234_08375"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6CP9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CdiA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 126
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B5Y0C2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B5Y0C2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae (strain 342)",
+   "ncbi_taxonomy_id": 507522,
+   "rcsb_gene_name": [
+    {
+     "value": "KPK_4110"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Filamentous haemagglutinin family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "KPK_4110"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

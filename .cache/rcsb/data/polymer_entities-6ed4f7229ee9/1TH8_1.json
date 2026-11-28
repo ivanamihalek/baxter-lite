@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1TH8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Anti-sigma F factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 145
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O32727"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O32727"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Geobacillus stearothermophilus",
+   "ncbi_taxonomy_id": 1422,
+   "rcsb_gene_name": [
+    {
+     "value": "SPOIIAB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Anti-sigma F factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "spoIIAB"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

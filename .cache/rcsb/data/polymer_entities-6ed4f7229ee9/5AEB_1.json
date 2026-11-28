@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5AEB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LRA-12",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 272
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B5L5V5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B5L5V5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "UNCULTURED BACTERIUM BLR12",
+   "ncbi_taxonomy_id": 506514,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "LRA-12"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaLRA-12"
+       },
+       {
+        "type": "ORF",
+        "value": "AKSOIL_0006"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

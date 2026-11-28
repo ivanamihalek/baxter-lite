@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "6KFN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "alginate lyase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 307
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A5S8WF57"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A5S8WF57"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paenibacillus sp. FPU-7",
+   "ncbi_taxonomy_id": 762821,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Alginate lyase"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

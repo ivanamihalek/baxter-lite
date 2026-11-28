@@ -1,0 +1,77 @@
+{
+ "rcsb_id": "3LAJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Arginine repressor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 170
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WPY9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPY9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "ahrC"
+    },
+    {
+     "value": "argR"
+    },
+    {
+     "value": "MT1695"
+    },
+    {
+     "value": "MTCY06H11.22"
+    },
+    {
+     "value": "Rv1657"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Arginine repressor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "argR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ahrC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1657"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY06H11.22"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

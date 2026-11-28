@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6SUM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AMICOUMACIN KINASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 335
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABV1S7Q3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABV1S7Q3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus altitudinis",
+   "ncbi_taxonomy_id": 293387,
+   "rcsb_gene_name": [
+    {
+     "value": "BW16_03450"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "ABQG71_15465"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

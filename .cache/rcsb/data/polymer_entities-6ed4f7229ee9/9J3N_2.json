@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "9J3N_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ADP,ATP carrier protein 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 586
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q9Z8J2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9Z8J2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Chlamydia pneumoniae",
+   "ncbi_taxonomy_id": 83558,
+   "rcsb_gene_name": [
+    {
+     "value": "tlcA"
+    },
+    {
+     "value": "adt_1"
+    },
+    {
+     "value": "CPn_0351"
+    },
+    {
+     "value": "CP_0408"
+    },
+    {
+     "value": "CpB0359"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ADP,ATP carrier protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tlcA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "adt_1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CPn_0351"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CP_0408"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CpB0359"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

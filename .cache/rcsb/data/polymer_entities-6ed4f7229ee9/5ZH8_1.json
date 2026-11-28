@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5ZH8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Protein FmtA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 397
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O50608"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O50608"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "fmtA"
+    },
+    {
+     "value": "fmt"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Teichoic acid D-alanine hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fmtA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "fmt"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "rcsb_id": "6CON_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CoA-transferase subunit beta",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P9WPV9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPV9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "catJ"
+    },
+    {
+     "value": "CRX58_09930"
+    },
+    {
+     "value": "ERS007657_01926"
+    },
+    {
+     "value": "ERS007661_02237"
+    },
+    {
+     "value": "ERS007665_02370"
+    },
+    {
+     "value": "ERS007670_03185"
+    },
+    {
+     "value": "ERS007672_03945"
+    },
+    {
+     "value": "ERS007679_04090"
+    },
+    {
+     "value": "ERS007681_03977"
+    },
+    {
+     "value": "ERS007688_03438"
+    },
+    {
+     "value": "ERS007703_04697"
+    },
+    {
+     "value": "ERS007722_01813"
+    },
+    {
+     "value": "ERS007741_03174"
+    },
+    {
+     "value": "ERS023446_02782"
+    },
+    {
+     "value": "ERS024213_01521"
+    },
+    {
+     "value": "ERS024276_02483"
+    },
+    {
+     "value": "ERS027644_04603"
+    },
+    {
+     "value": "ERS027646_00147"
+    },
+    {
+     "value": "ERS027656_00695"
+    },
+    {
+     "value": "ERS027659_03102"
+    },
+    {
+     "value": "ERS027661_03605"
+    },
+    {
+     "value": "ERS027666_03707"
+    },
+    {
+     "value": "ERS124361_01187"
+    },
+    {
+     "value": "SAMEA2682864_02619"
+    },
+    {
+     "value": "SAMEA2683035_00651"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cholesterol ring-cleaving hydrolase IpdB subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ipdB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3552"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY03C7.03c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

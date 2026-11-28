@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9TV9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Antitoxin HigA-2",
+  "pdbx_mutation": "E50D Q51S F52H M54L V58Q R61T S99A H100L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 103
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KMA5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KMA5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "higA-2"
+    },
+    {
+     "value": "VC_A0469"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Antitoxin HigA-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "higA-2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_A0469"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

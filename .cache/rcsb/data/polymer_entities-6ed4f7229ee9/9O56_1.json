@@ -1,0 +1,56 @@
+{
+ "rcsb_id": "9O56_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 355
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F5L6J0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F5L6J0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Caldalkalibacillus thermarum",
+   "ncbi_taxonomy_id": 296745,
+   "rcsb_gene_name": [
+    {
+     "value": "CathTA2_1440"
+    },
+    {
+     "value": "HUR95_15150"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "CathTA2_1440"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

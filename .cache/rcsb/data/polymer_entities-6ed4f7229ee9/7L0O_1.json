@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7L0O_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Agglutinin receptor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 507
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P16952"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P16952"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus gordonii",
+   "ncbi_taxonomy_id": 1302,
+   "rcsb_gene_name": [
+    {
+     "value": "ssp5"
+    },
+    {
+     "value": "sspB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Agglutinin receptor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sspB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ssp5"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

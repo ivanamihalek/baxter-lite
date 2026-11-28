@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9XOZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glutamine--fructose-6-phosphate aminotransferase [isomerizing]",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 364
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8FBT4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8FBT4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli CFT073",
+   "ncbi_taxonomy_id": 199310,
+   "rcsb_gene_name": [
+    {
+     "value": "glmS"
+    },
+    {
+     "value": "c4654"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glutamine--fructose-6-phosphate aminotransferase [isomerizing]"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "glmS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c4654"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

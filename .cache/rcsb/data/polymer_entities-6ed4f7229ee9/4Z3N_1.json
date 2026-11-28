@@ -1,0 +1,85 @@
+{
+ "rcsb_id": "4Z3N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative drug/sodium antiporter",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 499
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q0P7K3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q0P7K3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "ClbM"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multidrug-efflux transporter"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "clbM"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mepA_2"
+       },
+       {
+        "type": "ORF",
+        "value": "C1Q91_005014"
+       },
+       {
+        "type": "ORF",
+        "value": "D3C88_26930"
+       },
+       {
+        "type": "ORF",
+        "value": "EPS76_05790"
+       },
+       {
+        "type": "ORF",
+        "value": "EWK56_23780"
+       },
+       {
+        "type": "ORF",
+        "value": "FPI65_12345"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9075_02744"
+       },
+       {
+        "type": "ORF",
+        "value": "PWL68_000578"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

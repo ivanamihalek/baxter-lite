@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6U94_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "RND efflux system, outer membrane lipoprotein, NodT family",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 600
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2WCA9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2WCA9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia mallei (strain ATCC 23344)",
+   "ncbi_taxonomy_id": 243160,
+   "rcsb_gene_name": [
+    {
+     "value": "BMAA1392"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RND efflux system, outer membrane lipoprotein, NodT family"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BMAA1392"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

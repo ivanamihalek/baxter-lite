@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7LM5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesion protein",
+  "pdbx_mutation": "H65A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 295
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABX9PCP7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABX9PCP7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pseudopneumoniae 5247",
+   "ncbi_taxonomy_id": 1415761,
+   "rcsb_gene_name": [
+    {
+     "value": "U753_04975"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Zinc-binding lipoprotein AdcAII"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "D6867_03025"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

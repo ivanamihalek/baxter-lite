@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6M6U",
+ "struct": {
+  "title": "Crystal structure the toxin-antitoxin MntA-HpeT mutant-D39ED41E"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ANTITOXIN",
+  "text": "crystal structure of a unique toxin-antitoxin system, ANTITOXIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.349
+  ],
+  "deposited_polymer_entity_instance_count": 8
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A6",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "octameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 133
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin-antitoxin system toxin HepN family"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 139
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Toxin-antitoxin system antitoxin MntA family"
+   }
+  }
+ ]
+}

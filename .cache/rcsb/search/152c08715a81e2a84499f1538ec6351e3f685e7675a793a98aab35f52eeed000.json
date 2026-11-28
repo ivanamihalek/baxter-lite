@@ -1,0 +1,210 @@
+{
+ "request": {
+  "query": {
+   "type": "group",
+   "logical_operator": "and",
+   "nodes": [
+    {
+     "type": "group",
+     "logical_operator": "and",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "2"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_entity_polymer_type",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "Protein"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "entity_poly.rcsb_sample_sequence_length",
+        "operator": "range",
+        "negation": false,
+        "value": {
+         "from": 100,
+         "to": 600,
+         "include_lower": true,
+         "include_upper": true
+        }
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.resolution_combined",
+        "operator": "less_or_equal",
+        "negation": false,
+        "value": 2.8
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "exptl.method",
+        "operator": "in",
+        "negation": false,
+        "value": [
+         "X-RAY DIFFRACTION",
+         "ELECTRON MICROSCOPY"
+        ]
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+        "operator": "exact_match",
+        "negation": false,
+        "value": "UniProt"
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "or",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 1
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+          "operator": "greater_or_equal",
+          "negation": false,
+          "value": 2
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "full_text",
+       "parameters": {
+        "value": "\"virulence factor\""
+       },
+       "node_id": 0
+      },
+      {
+       "type": "group",
+       "logical_operator": "and",
+       "nodes": [
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.type",
+          "operator": "in",
+          "negation": false,
+          "value": [
+           "GO",
+           "InterPro",
+           "Pfam"
+          ]
+         },
+         "node_id": 0
+        },
+        {
+         "type": "terminal",
+         "service": "text",
+         "parameters": {
+          "attribute": "rcsb_polymer_entity_annotation.name",
+          "operator": "contains_phrase",
+          "negation": false,
+          "value": "virulence factor"
+         },
+         "node_id": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "return_type": "polymer_entity",
+  "rows": 40,
+  "sort": []
+ },
+ "total_count": 479,
+ "result_set": [
+  "8FED_1",
+  "8FED_3",
+  "8FED_5",
+  "8FED_6",
+  "8FEF_1",
+  "8FEF_2",
+  "8FED_4",
+  "8FEF_3",
+  "8FEF_6",
+  "8FED_2",
+  "8FEF_4",
+  "8FEF_5",
+  "2W3Y_1",
+  "5EVF_1",
+  "6BEA_1",
+  "9CDU_1",
+  "5KE1_1",
+  "3GO5_1",
+  "4Q1Q_1",
+  "12AJ_2",
+  "8SSM_1",
+  "5T86_1",
+  "4G6V_1",
+  "1PLU_1",
+  "8WM1_1",
+  "6GNK_2",
+  "6GN8_2",
+  "1VBL_1",
+  "9BEV_1",
+  "9CDV_1",
+  "1BN8_1",
+  "1EE6_1",
+  "24MR_1",
+  "7BZ0_1",
+  "4AUR_1",
+  "1AIR_1",
+  "1O88_1",
+  "1O8D_1",
+  "1O8J_1",
+  "1O8K_1"
+ ]
+}

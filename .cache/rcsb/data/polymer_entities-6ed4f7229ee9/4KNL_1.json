@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "4KNL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional autolysin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 225
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FZK7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FZK7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": [
+    {
+     "value": "atl"
+    },
+    {
+     "value": "nag"
+    },
+    {
+     "value": "SAOUHSC_00994"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional autolysin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "atl"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nag"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_00994"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

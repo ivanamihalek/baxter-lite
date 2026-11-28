@@ -1,0 +1,153 @@
+{
+ "rcsb_id": "4KQV",
+ "struct": {
+  "title": "Topoisomerase iv atp binding domain of francisella tularensis in complex with a small molecule inhibitor"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ISOMERASE",
+  "text": "ATP-binding, Nucleotide-binding, Topoisomerase, ATP-binding domain, DNA gyrase negatively supercoils closed circular double-stranded DNA, Isomerase"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.38
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "DOO",
+     "name": "6-fluoro-4-[(3aR,6aR)-hexahydropyrrolo[3,4-b]pyrrol-5(1H)-yl]-N-methyl-2-[(2-methylpyrimidin-5-yl)oxy]-9H-pyrimido[4,5-b]indol-8-amine"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "IOD",
+     "name": "IODIDE ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 390
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Topoisomerase IV, subunit B"
+   }
+  }
+ ]
+}

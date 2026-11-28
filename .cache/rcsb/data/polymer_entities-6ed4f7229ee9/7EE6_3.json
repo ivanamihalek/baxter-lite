@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "7EE6_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pertussis-like toxin subunit ArtA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 224
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "A0A716AET8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A716AET8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhi str. CT18",
+   "ncbi_taxonomy_id": 220341,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis-like toxin subunit ArtA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "artA"
+       },
+       {
+        "type": "ORF",
+        "value": "G1R72_22940"
+       },
+       {
+        "type": "ORF",
+        "value": "GYJ61_22780"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

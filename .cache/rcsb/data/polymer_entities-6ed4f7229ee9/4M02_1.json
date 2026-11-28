@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "4M02_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Serine-rich adhesin for platelets",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 204
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FUW1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FUW1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": [
+    {
+     "value": "sraP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Serine-rich adhesin for platelets"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sraP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sasA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_02990"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

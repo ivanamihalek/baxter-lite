@@ -1,0 +1,105 @@
+{
+ "rcsb_id": "9E1S_9",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 280
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "9",
+  "uniprot_ids": [
+   "A0A045H5T7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A045H5T7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplB"
+       },
+       {
+        "type": "ORF",
+        "value": "A4S10_00748"
+       },
+       {
+        "type": "ORF",
+        "value": "DKC2_0753"
+       },
+       {
+        "type": "ORF",
+        "value": "DSJ38_09325"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007679_03325"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007681_04144"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007688_02437"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007703_03955"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007720_01130"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007741_01510"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027646_00066"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027659_01091"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027661_02293"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS094118_01151"
+       },
+       {
+        "type": "ORF",
+        "value": "J8J21_02255"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

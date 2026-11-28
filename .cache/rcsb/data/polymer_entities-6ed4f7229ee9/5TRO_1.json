@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5TRO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 573
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2WVW5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2WVW5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus (strain COL)",
+   "ncbi_taxonomy_id": 93062,
+   "rcsb_gene_name": [
+    {
+     "value": "pbp1"
+    },
+    {
+     "value": "SACOL1194"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pbp1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL1194"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

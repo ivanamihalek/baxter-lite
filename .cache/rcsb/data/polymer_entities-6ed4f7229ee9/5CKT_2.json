@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5CKT_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "TrfB transcriptional repressor protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 101
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P03052"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P03052"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "trfB"
+    },
+    {
+     "value": "korA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "TrfB transcriptional repressor protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "trfB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "korA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

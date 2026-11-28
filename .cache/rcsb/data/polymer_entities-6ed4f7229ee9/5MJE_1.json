@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "5MJE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytotoxic translational repressor of toxin-antitoxin stability system",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 129
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KMA6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KMA6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "EN12_16040"
+    },
+    {
+     "value": "ERS013138_03879"
+    },
+    {
+     "value": "ERS013140_03929"
+    },
+    {
+     "value": "ERS013166_04476"
+    },
+    {
+     "value": "ERS013173_04173"
+    },
+    {
+     "value": "ERS013186_03907"
+    },
+    {
+     "value": "ERS013199_03648"
+    },
+    {
+     "value": "ERS013200_04302"
+    },
+    {
+     "value": "ERS013207_03773"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin HigB-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "higB-2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_A0468"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

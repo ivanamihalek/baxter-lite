@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6GFM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pyrimidine/purine nucleotide 5'-monophosphate nucleosidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 474
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0ADR8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0ADR8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "ppnN"
+    },
+    {
+     "value": "ygdH"
+    },
+    {
+     "value": "b2795"
+    },
+    {
+     "value": "JW2766"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pyrimidine/purine nucleotide 5'-monophosphate nucleosidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ppnN"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ygdH"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2795"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2766"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

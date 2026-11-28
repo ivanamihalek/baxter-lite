@@ -1,0 +1,1744 @@
+{
+ "description": "Raw RCSB responses for tests/test_01_find_candidates.py: pass A/B searches from scripts/01_find_candidates.py restricted to a handful of entries, and the batched Data API responses for their hits.",
+ "captured_utc": "2026-11-28T18:59:52Z",
+ "rcsb_api_version": "1.7.3",
+ "searches": [
+  {
+   "search_pass": "A",
+   "theme": "beta-lactamase",
+   "restricted_to": [
+    "5F83",
+    "4WZ5"
+   ],
+   "response": {
+    "result_type": "polymer_entity",
+    "total_count": 3,
+    "result_set": [
+     "4WZ5_1",
+     "4WZ5_2",
+     "5F83_1"
+    ]
+   }
+  },
+  {
+   "search_pass": "A",
+   "theme": "antibiotic resistance",
+   "restricted_to": [
+    "8RWP"
+   ],
+   "response": {
+    "result_type": "polymer_entity",
+    "total_count": 1,
+    "result_set": [
+     "8RWP_1"
+    ]
+   }
+  },
+  {
+   "search_pass": "A",
+   "theme": "isoniazid",
+   "restricted_to": [
+    "1XR3"
+   ],
+   "response": {
+    "result_type": "polymer_entity",
+    "total_count": 1,
+    "result_set": [
+     "1XR3_1"
+    ]
+   }
+  },
+  {
+   "search_pass": "A",
+   "theme": "vancomycin",
+   "restricted_to": [
+    "4MUS",
+    "4MUR"
+   ],
+   "response": {
+    "result_type": "polymer_entity",
+    "total_count": 2,
+    "result_set": [
+     "4MUR_1",
+     "4MUS_1"
+    ]
+   }
+  },
+  {
+   "search_pass": "B",
+   "theme": null,
+   "restricted_to": [
+    "1PBE",
+    "2ZOY"
+   ],
+   "response": {
+    "result_type": "polymer_entity",
+    "total_count": 2,
+    "result_set": [
+     "1PBE_1",
+     "2ZOY_1"
+    ]
+   }
+  }
+ ],
+ "polymer_entities_response": {
+  "data": {
+   "polymer_entities": [
+    {
+     "rcsb_id": "1PBE_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "P-HYDROXYBENZOATE HYDROXYLASE",
+      "pdbx_mutation": null
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 394
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "P00438"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "P00438"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Pseudomonas fluorescens",
+       "ncbi_taxonomy_id": 294,
+       "rcsb_gene_name": null
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "p-hydroxybenzoate hydroxylase"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "pobA"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "1XR3_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "ACTINORHODIN POLYKETIDE KETOREDUCTASE",
+      "pdbx_mutation": null
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 261
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "P16544"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "P16544"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Streptomyces coelicolor",
+       "ncbi_taxonomy_id": 1902,
+       "rcsb_gene_name": [
+        {
+         "value": "actIII"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Putative ketoacyl reductase"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "actIII"
+           },
+           {
+            "type": "ORDERED_LOCUS",
+            "value": "SCO5086"
+           },
+           {
+            "type": "ORF",
+            "value": "SCBAC28G1.12c"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "2ZOY_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "Transcriptional regulator",
+      "pdbx_mutation": null
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 185
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "Q8NMG3"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "Q8NMG3"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Corynebacterium glutamicum ATCC 13032",
+       "ncbi_taxonomy_id": 196627,
+       "rcsb_gene_name": [
+        {
+         "value": "Cgl2612"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Transcriptional regulator"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "ORDERED_LOCUS",
+            "value": "Cgl2612"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4WZ5_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "Beta-lactamase OXA-10",
+      "pdbx_mutation": "K53KCX"
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 248
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "P14489"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "P14489"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Pseudomonas aeruginosa",
+       "ncbi_taxonomy_id": 287,
+       "rcsb_gene_name": [
+        {
+         "value": "bla"
+        },
+        {
+         "value": "oxa10"
+        },
+        {
+         "value": "pse2"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Beta-lactamase OXA-10"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "OXA-10"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "bla"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "oxa10"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "pse2"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4WZ5_2",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "Beta-lactamase OXA-10",
+      "pdbx_mutation": null
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 248
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "2",
+      "uniprot_ids": [
+       "P14489"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "P14489"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Pseudomonas aeruginosa",
+       "ncbi_taxonomy_id": 287,
+       "rcsb_gene_name": [
+        {
+         "value": "bla"
+        },
+        {
+         "value": "oxa10"
+        },
+        {
+         "value": "pse2"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Beta-lactamase OXA-10"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "OXA-10"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "bla"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "oxa10"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "pse2"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "5F83_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "Beta-lactamase",
+      "pdbx_mutation": "C69G"
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 268
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "Q0Z8S4"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "Q0Z8S4"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Pseudomonas aeruginosa",
+       "ncbi_taxonomy_id": 287,
+       "rcsb_gene_name": [
+        {
+         "value": "blaGES-5"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "beta-lactamase"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "blaGES-5"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "8RWP_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "Carbapenem-hydrolyzing beta-lactamase KPC",
+      "pdbx_mutation": null
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 290
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "Q9F663"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "Q9F663"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Klebsiella pneumoniae",
+       "ncbi_taxonomy_id": 573,
+       "rcsb_gene_name": [
+        {
+         "value": "bla"
+        },
+        {
+         "value": "kpc"
+        },
+        {
+         "value": "kpc1"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Carbapenem-hydrolyzing beta-lactamase KPC-2"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "KPC-2"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "bla"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "kpc"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "KPC-1"
+           },
+           {
+            "type": "SYNONYM",
+            "value": "kpc1"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4MUS_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "D,D-dipeptidase/D,D-carboxypeptidase",
+      "pdbx_mutation": "D59S"
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 211
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "Q9JN36"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "Q9JN36"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Enterococcus gallinarum",
+       "ncbi_taxonomy_id": 1353,
+       "rcsb_gene_name": [
+        {
+         "value": "vanXYc"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Bifunctional D-Ala-D-Ala dipeptidase and D-Ala-D-Ala carboxypeptidase VanXYC"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "vanXYC"
+           },
+           {
+            "type": "ORF",
+            "value": "EGM181_06555"
+           },
+           {
+            "type": "ORF",
+            "value": "GTI89_02115"
+           },
+           {
+            "type": "ORF",
+            "value": "HZY99_04425"
+           },
+           {
+            "type": "ORF",
+            "value": "NCTC12360_01404"
+           },
+           {
+            "type": "ORF",
+            "value": "P7E30_05555"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4MUR_1",
+     "rcsb_polymer_entity": {
+      "pdbx_description": "D,D-dipeptidase/D,D-carboxypeptidase",
+      "pdbx_mutation": "D59S"
+     },
+     "entity_poly": {
+      "rcsb_entity_polymer_type": "Protein",
+      "rcsb_sample_sequence_length": 211
+     },
+     "rcsb_polymer_entity_container_identifiers": {
+      "entity_id": "1",
+      "uniprot_ids": [
+       "Q9JN36"
+      ],
+      "reference_sequence_identifiers": [
+       {
+        "database_name": "UniProt",
+        "database_accession": "Q9JN36"
+       }
+      ]
+     },
+     "rcsb_entity_source_organism": [
+      {
+       "scientific_name": "Enterococcus gallinarum",
+       "ncbi_taxonomy_id": 1353,
+       "rcsb_gene_name": [
+        {
+         "value": "vanXYc"
+        }
+       ]
+      }
+     ],
+     "uniprots": [
+      {
+       "rcsb_uniprot_protein": {
+        "name": {
+         "value": "Bifunctional D-Ala-D-Ala dipeptidase and D-Ala-D-Ala carboxypeptidase VanXYC"
+        },
+        "gene": [
+         {
+          "name": [
+           {
+            "type": "PRIMARY",
+            "value": "vanXYC"
+           },
+           {
+            "type": "ORF",
+            "value": "EGM181_06555"
+           },
+           {
+            "type": "ORF",
+            "value": "GTI89_02115"
+           },
+           {
+            "type": "ORF",
+            "value": "HZY99_04425"
+           },
+           {
+            "type": "ORF",
+            "value": "NCTC12360_01404"
+           },
+           {
+            "type": "ORF",
+            "value": "P7E30_05555"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "entries_response": {
+  "data": {
+   "entries": [
+    {
+     "rcsb_id": "1PBE",
+     "struct": {
+      "title": "CRYSTAL STRUCTURE OF THE P-HYDROXYBENZOATE HYDROXYLASE-SUBSTRATE COMPLEX REFINED AT 1.9 ANGSTROMS RESOLUTION. ANALYSIS OF THE ENZYME-SUBSTRATE AND ENZYME-PRODUCT COMPLEXES"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "OXIDOREDUCTASE",
+      "text": "OXIDOREDUCTASE"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.9
+      ],
+      "deposited_polymer_entity_instance_count": 1
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "FAD",
+         "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "PHB",
+         "name": "P-HYDROXYBENZOIC ACID"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 394
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "P-HYDROXYBENZOATE HYDROXYLASE"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "1XR3",
+     "struct": {
+      "title": "Actinorhodin Polyketide Ketoreductase with NADP and the Inhibitor Isoniazid bound"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "OXIDOREDUCTASE",
+      "text": "PROTEIN-INHIBITOR COMPLEX, OXIDOREDUCTASE"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       2.71
+      ],
+      "deposited_polymer_entity_instance_count": 2
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "NAP",
+         "name": "NADP NICOTINAMIDE-ADENINE-DINUCLEOTIDE PHOSPHATE"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "ISZ",
+         "name": "4-(DIAZENYLCARBONYL)PYRIDINE"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A4"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "tetrameric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 261
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "ACTINORHODIN POLYKETIDE KETOREDUCTASE"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "2ZOY",
+     "struct": {
+      "title": "The multi-drug binding transcriptional repressor CgmR (CGL2612 protein) from C.glutamicum"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "GENE REGULATION",
+      "text": "helix turn helix, DNA-binding, Transcription, Transcription regulation, GENE REGULATION"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.9
+      ],
+      "deposited_polymer_entity_instance_count": 2
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "GOL",
+         "name": "GLYCEROL"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 185
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "Transcriptional regulator"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4MUR",
+     "struct": {
+      "title": "Crystal structure of vancomycin resistance D,D-dipeptidase/D,D-pentapeptidase VanXYc D59S mutant"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "HYDROLASE",
+      "text": "CENTER FOR STRUCTURAL GENOMICS OF INFECTIOUS DISEASES, CSGID, NATIONAL INSTITUTE OF ALLERGY AND INFECTIOUS DISEASES, NIAID, ALPHA+BETA PROTEIN, METALLOPEPTIDASE, HEDGEHOG/DD-PEPTIDASE FOLD, MEROPS M15B SUBFAMILY, ZN2+-DEPENDENT D, D-DIPEPTIDASE, D-PENTAPEPTIDASE, VANCOMYCIN RESISTANCE, ANTIBIOTIC RESISTANCE, HYDROLASE"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.65
+      ],
+      "deposited_polymer_entity_instance_count": 2
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "ZN",
+         "name": "ZINC ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "CL",
+         "name": "CHLORIDE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "PE3",
+         "name": "3,6,9,12,15,18,21,24,27,30,33,36,39-TRIDECAOXAHENTETRACONTANE-1,41-DIOL"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "SO4",
+         "name": "SULFATE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 211
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "D,D-dipeptidase/D,D-carboxypeptidase"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4MUS",
+     "struct": {
+      "title": "Crystal structure of vancomycin resistance D,D-dipeptidase/D,D-pentapeptidase VanXYc D59S mutant in complex with D-Ala-D-Ala phosphinate analog"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "HYDROLASE",
+      "text": "CENTER FOR STRUCTURAL GENOMICS OF INFECTIOUS DISEASES, CSGID, NATIONAL INSTITUTE OF ALLERGY AND INFECTIOUS DISEASES, NIAID, ALPHA+BETA PROTEIN, METALLOPEPTIDASE, HEDGEHOG/DD-PEPTIDASE FOLD, MEROPS M15B SUBFAMILY, ZN2+-DEPENDENT D, D-DIPEPTIDASE, D-PENTAPEPTIDASE, ANTIBIOTIC RESISTANCE, VANCOMYCIN RESISTANCE, HYDROLASE"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.675
+      ],
+      "deposited_polymer_entity_instance_count": 2
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "ZN",
+         "name": "ZINC ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "2D8",
+         "name": "(2R)-3-[(R)-[(1S)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "LY0",
+         "name": "(2R)-3-[(R)-[(1R)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "SO4",
+         "name": "SULFATE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "GOL",
+         "name": "GLYCEROL"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "CL",
+         "name": "CHLORIDE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 211
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "D,D-dipeptidase/D,D-carboxypeptidase"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "4WZ5",
+     "struct": {
+      "title": "Crystal structure of P. aeruginosa OXA10"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "hydrolase/hydrolase inhibitor",
+      "text": "beta lactamase, inhibtor, hydrolase-hydrolase inhibitor complex"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.6
+      ],
+      "deposited_polymer_entity_instance_count": 4
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "SO4",
+         "name": "SULFATE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "3VU",
+         "name": "{(3R)-6-[(3-amino-1,2,4-thiadiazol-5-yl)oxy]-1-hydroxy-4,5-dimethyl-1,3-dihydro-2,1-benzoxaborol-3-yl}acetic acid"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "CO2",
+         "name": "CARBON DIOXIDE"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      },
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A2"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "dimeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 248
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "Beta-lactamase OXA-10"
+       }
+      },
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "2"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 248
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "Beta-lactamase OXA-10"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "5F83",
+     "struct": {
+      "title": "Imipenem complex of the GES-5 C69G mutant"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "HYDROLASE/ANTIBIOTIC",
+      "text": "antibiotic resistance, hydrolase, carbapenemase, imipenem, mutant, HYDROLASE-ANTIBIOTIC complex"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.38
+      ],
+      "deposited_polymer_entity_instance_count": 2
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "IM2",
+         "name": "(5R)-5-[(1S,2R)-1-formyl-2-hydroxypropyl]-3-[(2-{[(E)-iminomethyl]amino}ethyl)sulfanyl]-4,5-dihydro-1H-pyrrole-2-carbox\nylic acid"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A1"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "monomeric"
+       }
+      },
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A1"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "monomeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 268
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "Beta-lactamase"
+       }
+      }
+     ]
+    },
+    {
+     "rcsb_id": "8RWP",
+     "struct": {
+      "title": "KPC-2 G89D Mutant in Complex with Avibactam"
+     },
+     "struct_keywords": {
+      "pdbx_keywords": "ANTIMICROBIAL PROTEIN",
+      "text": "Beta-Lactamase, Inhibitor, Antibiotic Resistance, ANTIMICROBIAL PROTEIN"
+     },
+     "exptl": [
+      {
+       "method": "X-RAY DIFFRACTION"
+      }
+     ],
+     "rcsb_entry_info": {
+      "resolution_combined": [
+       1.19
+      ],
+      "deposited_polymer_entity_instance_count": 1
+     },
+     "nonpolymer_entities": [
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "GOL",
+         "name": "GLYCEROL"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          },
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "NXL",
+         "name": "(2S,5R)-1-formyl-5-[(sulfooxy)amino]piperidine-2-carboxamide"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "A1H3M",
+         "name": "(2~{S})-5-azanylidene-1-methanoyl-piperidine-2-carboxamide"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "Y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "nonpolymer_comp": {
+        "chem_comp": {
+         "id": "SO4",
+         "name": "SULFATE ION"
+        }
+       },
+       "nonpolymer_entity_instances": [
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        },
+        {
+         "rcsb_nonpolymer_instance_validation_score": [
+          {
+           "is_subject_of_investigation": "N"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "assemblies": [
+      {
+       "rcsb_struct_symmetry": [
+        {
+         "stoichiometry": [
+          "A1"
+         ]
+        }
+       ],
+       "pdbx_struct_assembly": {
+        "oligomeric_details": "monomeric"
+       }
+      }
+     ],
+     "polymer_entities": [
+      {
+       "rcsb_polymer_entity_container_identifiers": {
+        "entity_id": "1"
+       },
+       "entity_poly": {
+        "rcsb_entity_polymer_type": "Protein",
+        "rcsb_sample_sequence_length": 290
+       },
+       "rcsb_polymer_entity": {
+        "pdbx_description": "Carbapenem-hydrolyzing beta-lactamase KPC"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "7PRN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PORIN",
+  "pdbx_mutation": "E1M, D97A, E99A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 289
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P39767"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P39767"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodobacter blasticus",
+   "ncbi_taxonomy_id": 1075,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Porin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "opmA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

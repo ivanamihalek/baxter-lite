@@ -1,0 +1,69 @@
+{
+ "rcsb_id": "1JGS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MULTIPLE ANTIBIOTIC RESISTANCE PROTEIN MARR",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 138
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P27245"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P27245"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multiple antibiotic resistance protein MarR"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "marR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cfxB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "inaR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "soxQ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b1530"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW5248"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

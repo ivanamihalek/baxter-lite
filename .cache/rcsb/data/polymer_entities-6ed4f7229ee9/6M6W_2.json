@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "6M6W_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin-antitoxin system toxin HepN family",
+  "pdbx_mutation": "Y104A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 133
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q8ECH6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8ECH6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Shewanella oneidensis MR-1",
+   "ncbi_taxonomy_id": 211586,
+   "rcsb_gene_name": [
+    {
+     "value": "SO_3166"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "mRNA nuclease HepT"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hepT"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SO_3166"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

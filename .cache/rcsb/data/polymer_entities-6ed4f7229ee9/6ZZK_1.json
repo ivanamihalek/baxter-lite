@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "6ZZK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 241
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8NNJ2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8NNJ2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Corynebacterium glutamicum ATCC 13032",
+   "ncbi_taxonomy_id": 196627,
+   "rcsb_gene_name": [
+    {
+     "value": "aceF"
+    },
+    {
+     "value": "sucB"
+    },
+    {
+     "value": "Cgl2207"
+    },
+    {
+     "value": "cg2421"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aceF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sucB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Cgl2207"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "cg2421"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

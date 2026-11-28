@@ -1,0 +1,72 @@
+{
+ "rcsb_id": "6P8J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Nucleotidyltransferase",
+  "pdbx_mutation": "D62N, D64N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 302
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DTF7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DTF7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "DY979_07585"
+    },
+    {
+     "value": "EGY23_20895"
+    },
+    {
+     "value": "IPC669_24880"
+    },
+    {
+     "value": "PA5486_02902"
+    },
+    {
+     "value": "PAERUG_E15_London_28_01_14_04351"
+    },
+    {
+     "value": "PAMH19_6112"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cyclic AMP-AMP-AMP synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdnD"
+       },
+       {
+        "type": "ORF",
+        "value": "A4W92_29535"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

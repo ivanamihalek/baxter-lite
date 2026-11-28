@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5EVI_4",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-Lactamase/D-Alanine Carboxypeptidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 366
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "4",
+  "uniprot_ids": [
+   "Q87Z37"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q87Z37"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas syringae pv. tomato",
+   "ncbi_taxonomy_id": 223283,
+   "rcsb_gene_name": [
+    {
+     "value": "ampC"
+    },
+    {
+     "value": "PSPTO_3594"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PSPTO_3594"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "2CO2",
+ "struct": {
+  "title": "Salmonella enterica SafA pilin in complex with a 19-residue SafA Nte peptide (F3A mutant)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "FIBRIL PROTEIN",
+  "text": "PILUS SUBUNIT, FIBRIL PROTEIN, FOLD COMPLEMENTATION"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.3
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 125
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "SAFA PILUS SUBUNIT"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 19
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "SAFA N-TERMINAL EXTENSION"
+   }
+  }
+ ]
+}

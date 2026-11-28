@@ -1,0 +1,223 @@
+{
+ "request": {
+  "query": {
+   "type": "group",
+   "logical_operator": "and",
+   "nodes": [
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "2"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "entity_poly.rcsb_entity_polymer_type",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "Protein"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "entity_poly.rcsb_sample_sequence_length",
+      "operator": "range",
+      "negation": false,
+      "value": {
+       "from": 100,
+       "to": 600,
+       "include_lower": true,
+       "include_upper": true
+      }
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_entry_info.resolution_combined",
+      "operator": "less_or_equal",
+      "negation": false,
+      "value": 2.8
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "exptl.method",
+      "operator": "in",
+      "negation": false,
+      "value": [
+       "X-RAY DIFFRACTION",
+       "ELECTRON MICROSCOPY"
+      ]
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "UniProt"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+        "operator": "greater_or_equal",
+        "negation": false,
+        "value": 1
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+        "operator": "greater_or_equal",
+        "negation": false,
+        "value": 2
+       },
+       "node_id": 0
+      }
+     ]
+    }
+   ]
+  },
+  "return_type": "polymer_entity",
+  "rows": 100,
+  "sort": [
+   {
+    "sort_by": "rcsb_accession_info.initial_release_date",
+    "direction": "desc"
+   }
+  ]
+ },
+ "total_count": 69854,
+ "result_set": [
+  "10ZD_10",
+  "10ZD_11",
+  "10ZD_13",
+  "10ZD_14",
+  "10ZD_15",
+  "10ZD_16",
+  "10ZD_17",
+  "10ZD_18",
+  "10ZD_19",
+  "10ZD_20",
+  "10ZD_21",
+  "10ZD_22",
+  "10ZD_23",
+  "10ZD_24",
+  "10ZD_25",
+  "10ZD_26",
+  "10ZD_27",
+  "10ZD_28",
+  "10ZD_29",
+  "10ZD_30",
+  "10ZD_41",
+  "10ZD_42",
+  "10ZD_43",
+  "10ZD_44",
+  "10ZD_45",
+  "10ZD_47",
+  "10ZD_48",
+  "10ZD_55",
+  "10ZD_7",
+  "10ZD_8",
+  "10ZD_9",
+  "10ZE_14",
+  "10ZE_15",
+  "10ZE_16",
+  "10ZE_17",
+  "10ZE_18",
+  "10ZE_20",
+  "10ZE_21",
+  "10ZE_22",
+  "10ZE_23",
+  "10ZE_24",
+  "10ZE_25",
+  "10ZE_26",
+  "10ZE_27",
+  "10ZE_28",
+  "10ZE_29",
+  "10ZE_3",
+  "10ZE_30",
+  "10ZE_31",
+  "10ZE_32",
+  "10ZE_33",
+  "10ZE_4",
+  "10ZE_43",
+  "10ZE_44",
+  "10ZE_45",
+  "10ZE_46",
+  "10ZE_47",
+  "10ZE_49",
+  "10ZE_50",
+  "10ZE_51",
+  "10ZE_6",
+  "10ZE_7",
+  "22LK_1",
+  "23SU_1",
+  "23SU_3",
+  "23SU_4",
+  "23SU_5",
+  "23TF_1",
+  "23TF_2",
+  "24JW_1",
+  "24JX_1",
+  "25MD_1",
+  "27JN_1",
+  "30HV_1",
+  "31BK_1",
+  "31BL_1",
+  "31BM_1",
+  "33GK_1",
+  "33GL_1",
+  "9T7W_1",
+  "9T7Z_1",
+  "9T80_1",
+  "9T81_1",
+  "9T82_1",
+  "9T83_1",
+  "9T84_1",
+  "9T85_1",
+  "9T86_1",
+  "9T87_1",
+  "9T8V_1",
+  "9TVJ_1",
+  "9TWD_1",
+  "9TWD_2",
+  "9TXM_1",
+  "9TZS_1",
+  "9WDM_1",
+  "9XOY_1",
+  "9XOZ_1",
+  "9XQA_1",
+  "9XRG_1"
+ ]
+}

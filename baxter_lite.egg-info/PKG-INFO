@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: baxter-lite
+Version: 0.1.0
+Requires-Python: >=3.13
+Requires-Dist: rcsb-api
+Requires-Dist: gemmi
+Requires-Dist: biopython
+Requires-Dist: requests
+Requires-Dist: requests-cache
+Requires-Dist: python-pptx
+Requires-Dist: jinja2
+Requires-Dist: pyyaml
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

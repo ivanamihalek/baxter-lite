@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6A1H_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "4-hydroxymandelate oxidase",
+  "pdbx_mutation": "Y128F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 377
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O52792"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O52792"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Amycolatopsis orientalis",
+   "ncbi_taxonomy_id": 31958,
+   "rcsb_gene_name": [
+    {
+     "value": "hmo"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "4-hydroxymandelate oxidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hmo"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

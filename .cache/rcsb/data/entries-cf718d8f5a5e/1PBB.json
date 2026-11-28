@@ -1,0 +1,85 @@
+{
+ "rcsb_id": "1PBB",
+ "struct": {
+  "title": "CRYSTAL STRUCTURES OF WILD-TYPE P-HYDROXYBENZOATE HYDROXYLASE COMPLEXED WITH 4-AMINOBENZOATE, 2,4-DIHYDROXYBENZOATE AND 2-HYDROXY-4-AMINOBENZOATE AND OF THE TRY222ALA MUTANT, COMPLEXED WITH 2-HYDROXY-4-AMINOBENZOATE. EVIDENCE FOR A PROTON CHANNEL AND A NEW BINDING MODE OF THE FLAVIN RING"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "OXIDOREDUCTASE",
+  "text": "OXIDOREDUCTASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "FAD",
+     "name": "FLAVIN-ADENINE DINUCLEOTIDE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "DOB",
+     "name": "2,4-DIHYDROXYBENZOIC ACID"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 394
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "P-HYDROXYBENZOATE HYDROXYLASE"
+   }
+  }
+ ]
+}

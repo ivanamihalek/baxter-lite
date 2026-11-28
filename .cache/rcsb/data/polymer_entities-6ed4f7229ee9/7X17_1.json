@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7X17_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AMB antimetabolite synthase AmbB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 523
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9I1H0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9I1H0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa PAO1",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "ambB"
+    },
+    {
+     "value": "PA2305"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "AMB antimetabolite synthetase AmbB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ambB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA2305"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

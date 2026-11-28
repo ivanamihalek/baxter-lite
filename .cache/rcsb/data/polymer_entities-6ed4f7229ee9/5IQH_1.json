@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "5IQH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional AAC/APH",
+  "pdbx_mutation": "S214A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 305
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A0C1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A0C1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "aacA-aphD"
+    },
+    {
+     "value": "R015"
+    },
+    {
+     "value": "VRA0030"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional AAC/APH"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacA-aphD"
+       },
+       {
+        "type": "ORF",
+        "value": "R015"
+       },
+       {
+        "type": "ORF",
+        "value": "VRA0030"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "request": {
+  "query": {
+   "type": "group",
+   "logical_operator": "and",
+   "nodes": [
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "2"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "entity_poly.rcsb_entity_polymer_type",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "Protein"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "entity_poly.rcsb_sample_sequence_length",
+      "operator": "range",
+      "negation": false,
+      "value": {
+       "from": 100,
+       "to": 600,
+       "include_lower": true,
+       "include_upper": true
+      }
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_entry_info.resolution_combined",
+      "operator": "less_or_equal",
+      "negation": false,
+      "value": 2.8
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "exptl.method",
+      "operator": "in",
+      "negation": false,
+      "value": [
+       "X-RAY DIFFRACTION",
+       "ELECTRON MICROSCOPY"
+      ]
+     },
+     "node_id": 0
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_name",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "UniProt"
+     },
+     "node_id": 0
+    },
+    {
+     "type": "group",
+     "logical_operator": "or",
+     "nodes": [
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+        "operator": "greater_or_equal",
+        "negation": false,
+        "value": 1
+       },
+       "node_id": 0
+      },
+      {
+       "type": "terminal",
+       "service": "text",
+       "parameters": {
+        "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+        "operator": "greater_or_equal",
+        "negation": false,
+        "value": 2
+       },
+       "node_id": 0
+      }
+     ]
+    },
+    {
+     "type": "terminal",
+     "service": "text",
+     "parameters": {
+      "attribute": "rcsb_entity_source_organism.taxonomy_lineage.id",
+      "operator": "exact_match",
+      "negation": false,
+      "value": "1773"
+     },
+     "node_id": 0
+    }
+   ]
+  },
+  "return_type": "polymer_entity",
+  "rows": 150,
+  "sort": [
+   {
+    "sort_by": "rcsb_accession_info.initial_release_date",
+    "direction": "desc"
+   }
+  ]
+ },
+ "total_count": 3223,
+ "result_set": [
+  "12LG_1",
+  "30HL_1",
+  "35CF_1",
+  "9YXS_1",
+  "9YY6_1",
+  "9YYE_1",
+  "9YYF_1",
+  "9YYO_1",
+  "9YYT_1",
+  "9YZX_1",
+  "9Z09_1",
+  "36AP_1",
+  "36AP_2",
+  "39PS_1",
+  "9XA6_1",
+  "9XDH_1",
+  "9XF0_1",
+  "25IO_1",
+  "25IO_2",
+  "25IP_1",
+  "25IP_2",
+  "9T6A_1",
+  "9T6B_1",
+  "9Y77_1",
+  "9Y77_4",
+  "9Y77_5",
+  "9Y78_1",
+  "9Y78_4",
+  "9Y78_5",
+  "11MI_1",
+  "11MI_2",
+  "11PA_1",
+  "11PA_2",
+  "37QB_1",
+  "9M8E_1",
+  "9M8E_2",
+  "9UEO_1",
+  "9Y36_1",
+  "21GQ_1",
+  "21GQ_2",
+  "21GR_1",
+  "21GR_2",
+  "43FX_1",
+  "43FX_2",
+  "9E16_11",
+  "9E16_12",
+  "9E16_13",
+  "9E16_14",
+  "9E16_15",
+  "9E16_16",
+  "9E16_17",
+  "9E16_18",
+  "9E16_19",
+  "9E16_20",
+  "9E16_21",
+  "9E16_22",
+  "9E16_23",
+  "9E16_24",
+  "9E16_25",
+  "9E16_26",
+  "9E16_27",
+  "9E16_28",
+  "9E16_29",
+  "9E16_35",
+  "9E16_36",
+  "9E16_38",
+  "9E16_39",
+  "9E16_40",
+  "9E16_42",
+  "9E16_43",
+  "9E16_47",
+  "9E16_48",
+  "9E16_49",
+  "9E16_50",
+  "9E16_51",
+  "9E1S_10",
+  "9E1S_11",
+  "9E1S_12",
+  "9E1S_13",
+  "9E1S_14",
+  "9E1S_15",
+  "9E1S_16",
+  "9E1S_17",
+  "9E1S_18",
+  "9E1S_19",
+  "9E1S_20",
+  "9E1S_21",
+  "9E1S_22",
+  "9E1S_23",
+  "9E1S_24",
+  "9E1S_25",
+  "9E1S_26",
+  "9E1S_32",
+  "9E1S_9",
+  "9EBB_10",
+  "9EBB_11",
+  "9EBB_12",
+  "9EBB_13",
+  "9EBB_14",
+  "9EBB_15",
+  "9EBB_16",
+  "9EBB_17",
+  "9EBB_18",
+  "9EBB_19",
+  "9EBB_20",
+  "9EBB_21",
+  "9EBB_22",
+  "9EBB_23",
+  "9EBB_24",
+  "9EBB_25",
+  "9EBB_26",
+  "9EBB_27",
+  "9EBB_28",
+  "9EBB_33",
+  "9EBB_34",
+  "9EBB_35",
+  "9EBB_37",
+  "9EBB_38",
+  "9EBB_39",
+  "9EBB_40",
+  "9EBB_41",
+  "9EBB_42",
+  "9EBB_43",
+  "9EBB_45",
+  "9EBB_46",
+  "9EBB_50",
+  "9EBB_52",
+  "9XZ8_1",
+  "28RZ_1",
+  "9NQL_1",
+  "9NQL_2",
+  "9Q5P_1",
+  "9T0W_1",
+  "9Q3Z_1",
+  "14UH_1",
+  "14UI_1",
+  "14UJ_1",
+  "14UK_1",
+  "14UL_1",
+  "14UM_1",
+  "14UN_1",
+  "14UO_1",
+  "14UP_1",
+  "14UQ_1",
+  "14UR_1",
+  "14US_1",
+  "14UT_1",
+  "14UU_1",
+  "14UV_1",
+  "14UW_1"
+ ]
+}

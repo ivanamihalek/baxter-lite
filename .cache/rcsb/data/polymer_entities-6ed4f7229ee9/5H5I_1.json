@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5H5I_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell division protein FtsZ",
+  "pdbx_mutation": "R29A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 308
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6GHP9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6GHP9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus (strain MRSA252)",
+   "ncbi_taxonomy_id": 282458,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsZ"
+    },
+    {
+     "value": "SAR1162"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell division protein FtsZ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsZ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAR1162"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

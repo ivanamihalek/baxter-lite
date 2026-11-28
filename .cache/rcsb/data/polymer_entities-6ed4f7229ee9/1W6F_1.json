@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1W6F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ARYLAMINE N-ACETYLTRANSFERASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 278
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O86309"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O86309"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "MYCOBACTERIUM SMEGMATIS",
+   "ncbi_taxonomy_id": 1772,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Arylamine N-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nat"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

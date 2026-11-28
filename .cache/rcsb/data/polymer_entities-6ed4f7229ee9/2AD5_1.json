@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2AD5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CTP synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 545
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A7E5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A7E5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CTP synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pyrG"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2780"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2751"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

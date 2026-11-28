@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3GTH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Organophosphorus hydrolase",
+  "pdbx_mutation": "D71G, E101G, M234I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 337
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9RVU2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9RVU2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Deinococcus radiodurans",
+   "ncbi_taxonomy_id": 1299,
+   "rcsb_gene_name": [
+    {
+     "value": "DR_0930"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Phosphotriesterase, putative"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "DR_0930"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4TSH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Surface protein adhesin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 121
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C9E3B4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C9E3B4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus mutans",
+   "ncbi_taxonomy_id": 1309,
+   "rcsb_gene_name": [
+    {
+     "value": "spaP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Surface protein adhesin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "spaP"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

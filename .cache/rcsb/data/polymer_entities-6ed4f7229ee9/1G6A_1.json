@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1G6A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BETA-LACTAMASE PSE-4",
+  "pdbx_mutation": "R234K"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 271
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P16897"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P16897"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase PSE-4"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pse4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "carB1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4FEX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside 3'-phosphotransferase AphA1-IAB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 272
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00551"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00551"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 509173,
+   "rcsb_gene_name": [
+    {
+     "value": "ABAYE3578"
+    },
+    {
+     "value": "APHA1-IAB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside 3'-phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aphA1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nptI"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

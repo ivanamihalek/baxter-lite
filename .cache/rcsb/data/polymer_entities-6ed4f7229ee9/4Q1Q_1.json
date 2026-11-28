@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "4Q1Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin/invasin TibA autotransporter",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 305
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9XD84"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9XD84"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 316401,
+   "rcsb_gene_name": [
+    {
+     "value": "tibA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Autotransporter adhesin/invasin TibA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tibA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ETEC_2141"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

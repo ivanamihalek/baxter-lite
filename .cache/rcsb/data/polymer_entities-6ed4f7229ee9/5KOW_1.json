@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5KOW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pentachlorophenol 4-monooxygenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 476
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5YTV5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5YTV5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nocardia farcinica",
+   "ncbi_taxonomy_id": 37329,
+   "rcsb_gene_name": [
+    {
+     "value": "pcpB_1"
+    },
+    {
+     "value": "ERS450000_00511"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Rifampicin monooxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rox"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NFA_35380"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

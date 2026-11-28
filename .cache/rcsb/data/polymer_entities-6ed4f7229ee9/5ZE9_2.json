@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5ZE9_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "V-type sodium ATPase subunit B",
+  "pdbx_mutation": "L65Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 465
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q08637"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q08637"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus hirae (strain ATCC 9790 / DSM 20160 / JCM 8729 / LMG 6399 / NBRC 3181 / NCIMB 6459 / NCDO 1258)",
+   "ncbi_taxonomy_id": 768486,
+   "rcsb_gene_name": [
+    {
+     "value": "ntpB"
+    },
+    {
+     "value": "EHR_08265"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "V-type sodium ATPase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ntpB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EHR_08265"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

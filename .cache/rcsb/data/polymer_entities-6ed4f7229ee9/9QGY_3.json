@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9QGY_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Macrolide export protein MacA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 371
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "P75830"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P75830"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "macA"
+    },
+    {
+     "value": "ybjY"
+    },
+    {
+     "value": "b0878"
+    },
+    {
+     "value": "JW0862"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Macrolide export protein MacA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "macA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ybjY"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0878"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0862"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

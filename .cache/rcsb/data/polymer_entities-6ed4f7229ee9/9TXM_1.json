@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "9TXM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable L-galactonate transporter",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 460
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P39398"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P39398"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "lgoT"
+    },
+    {
+     "value": "yjiZ"
+    },
+    {
+     "value": "yjjL"
+    },
+    {
+     "value": "b4356"
+    },
+    {
+     "value": "JW4319"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable L-galactonate transporter"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lgoT"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yjiZ"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yjjL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4356"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4319"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "rcsb_id": "9G2P",
+ "struct": {
+  "title": "Cryo-EM structure of IrtAB 2xEQ mutant in outward-occluded state in nanodisc"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "MEMBRANE PROTEIN",
+  "text": "ABC transporter, type IV ABC importer siderophore, mycobactin, heterodimeric ABC transporter, MEMBRANE PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.5
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ATP",
+     "name": "ADENOSINE-5'-TRIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ZN",
+     "name": "ZINC ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "MG",
+     "name": "MAGNESIUM ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 586
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Mycobactin import ATP-binding/permease protein IrtB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 630
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Mycobactin import ATP-binding/permease protein IrtA"
+   }
+  }
+ ]
+}

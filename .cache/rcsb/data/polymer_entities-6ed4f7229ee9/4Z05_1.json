@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4Z05_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pectate lyase",
+  "pdbx_mutation": "E351A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 204
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B9MKT4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B9MKT4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Caldicellulosiruptor bescii (strain ATCC BAA-1888 / DSM 6725 / Z-1320)",
+   "ncbi_taxonomy_id": 521460,
+   "rcsb_gene_name": [
+    {
+     "value": "Athe_1854"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "pectate lyase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Athe_1854"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

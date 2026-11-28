@@ -1,0 +1,66 @@
+{
+ "rcsb_id": "3N0M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside N3-acetyltransferase",
+  "pdbx_mutation": "H183G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 268
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A3P1UCA6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A3P1UCA6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 198094,
+   "rcsb_gene_name": [
+    {
+     "value": "aacC7"
+    },
+    {
+     "value": "BA_2930"
+    },
+    {
+     "value": "GBAA2930"
+    },
+    {
+     "value": "GBAA_2930"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(3)-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aacC7"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "GBAA_2930"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

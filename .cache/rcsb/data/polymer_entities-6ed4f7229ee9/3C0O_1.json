@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3C0O_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aerolysin",
+  "pdbx_mutation": "Y221G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 470
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P09167"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09167"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aeromonas hydrophila",
+   "ncbi_taxonomy_id": 644,
+   "rcsb_gene_name": [
+    {
+     "value": "aerA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aerolysin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aerA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

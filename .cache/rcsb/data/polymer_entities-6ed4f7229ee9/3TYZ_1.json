@@ -1,0 +1,73 @@
+{
+ "rcsb_id": "3TYZ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "7,8-dihydropteroate synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 280
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A2S9PLG4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A2S9PLG4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "dhpS"
+    },
+    {
+     "value": "folP"
+    },
+    {
+     "value": "y0683"
+    },
+    {
+     "value": "YPO3501"
+    },
+    {
+     "value": "YP_0582"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydropteroate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dhpS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "folP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPO3501"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

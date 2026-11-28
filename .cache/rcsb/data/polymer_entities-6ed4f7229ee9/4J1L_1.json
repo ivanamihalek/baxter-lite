@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "4J1L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Tetanus toxin",
+  "pdbx_mutation": "K168E, L230I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 426
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P04958"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P04958"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium tetani",
+   "ncbi_taxonomy_id": 212717,
+   "rcsb_gene_name": [
+    {
+     "value": "tetX"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Tetanus toxin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tetX"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CTC_p60"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

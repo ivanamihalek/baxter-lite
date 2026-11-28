@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9O4A_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Retron Ec83 putative HNH endonuclease",
+  "pdbx_mutation": "H71A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 260
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0DV93"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DV93"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "Ga0124318_11283"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Retron Ec83 putative HNH endonuclease"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "Ga0124318_11283"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

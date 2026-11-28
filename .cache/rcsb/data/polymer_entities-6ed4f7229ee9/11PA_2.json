@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "11PA_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP-dependent Clp protease proteolytic subunit 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P9WPC5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPC5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "clpP1"
+    },
+    {
+     "value": "clpP"
+    },
+    {
+     "value": "Rv2461c"
+    },
+    {
+     "value": "MTV008.17c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP-dependent Clp protease proteolytic subunit 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "clpP1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "clpP"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2461c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTV008.17c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

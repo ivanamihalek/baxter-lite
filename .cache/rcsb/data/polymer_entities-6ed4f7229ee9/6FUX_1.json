@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "6FUX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 272
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "L8EXH9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "L8EXH9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces rimosus subsp. rimosus ATCC 10970",
+   "ncbi_taxonomy_id": 1265868,
+   "rcsb_gene_name": [
+    {
+     "value": "SRIM_08058"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9Q3Z_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP-dependent Clp protease ATP-binding subunit ClpC1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 158
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WPC9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPC9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "clpC1"
+    },
+    {
+     "value": "Rv3596c"
+    },
+    {
+     "value": "MTCY07H7B.26"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP-dependent Clp protease ATP-binding subunit ClpC1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "clpC1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3596c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY07H7B.26"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

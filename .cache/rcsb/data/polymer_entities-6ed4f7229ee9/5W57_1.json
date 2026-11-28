@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5W57_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Periplasmic solute binding protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 286
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A1B2F3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A1B2F3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paracoccus denitrificans (strain Pd 1222)",
+   "ncbi_taxonomy_id": 318586,
+   "rcsb_gene_name": [
+    {
+     "value": "Pden_1597"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "High-affinity zinc uptake system protein AztC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aztC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Pden_1597"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

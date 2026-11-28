@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "2VR3",
+ "struct": {
+  "title": "Structural and Biochemical Characterization of Fibrinogen binding to ClfA from Staphylocccus aureus"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CELL ADHESION",
+  "text": "PLATELET AGGREGATION, PEPTIDOGLYCAN-ANCHOR, CELL ADHESION, STAPHYLOCOCCUS AUREUS, FIBRINOGEN GAMMA-CHAIN, SECRETED, CELL WALL, VIRULENCE, CLUMPING FACTOR"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.95
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 13
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "FIBRINOGEN GAMMA-CHAIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 329
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "CLUMPING FACTOR A"
+   }
+  }
+ ]
+}

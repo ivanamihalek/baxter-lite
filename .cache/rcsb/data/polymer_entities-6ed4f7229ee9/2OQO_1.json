@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "2OQO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 1A (PBP-1a) (PBP1a)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 200
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O66874"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O66874"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus",
+   "ncbi_taxonomy_id": 224324,
+   "rcsb_gene_name": [
+    {
+     "value": "mrcA"
+    },
+    {
+     "value": "ponA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mrcA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ponA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_624"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+# Chemical component ids treated as crystallisation additives, buffer, salt or cryoprotectant by
+# scripts/01_find_candidates.py. An entry whose only non-polymer components match this list is penalised.
+#
+# Entries are matched case-insensitively against the PDB chemical component id; shell-style wildcards
+# are allowed (`PG*` matches PGE, PG4, PG5, ...).
+
+additives:
+  # cryoprotectants, polyethylene glycol and its fragments
+  - GOL
+  - EDO
+  - PEG
+  - PG*
+  - 1PE
+  - 2PE
+  - P6G
+  - 12P
+  - 15P
+  - MPD
+  - DMS
+  # ions
+  - SO4
+  - PO4
+  - NO3
+  - CL
+  - NA
+  - K
+  - MG
+  - CA
+  - ZN
+  - BR
+  - IOD
+  - NI
+  - CD
+  - NH4
+  - SCN
+  # buffers and small organic acids
+  - ACT
+  - ACY
+  - FMT
+  - CIT
+  - TLA
+  - TRS
+  - MES
+  - EPE
+  - IMD

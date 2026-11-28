@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4X2D_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Fic family protein putative filamentation induced by cAMP protein",
+  "pdbx_mutation": "S31A, E35A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 235
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A9R0BIG9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A9R0BIG9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Peptoclostridium difficile",
+   "ncbi_taxonomy_id": 645463,
+   "rcsb_gene_name": [
+    {
+     "value": "CDR20291_0569"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Fic family protein putative filamentation induced by cAMP protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CDR20291_0569"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

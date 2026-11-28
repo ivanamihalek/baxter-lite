@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1K24_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "outer membrane protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q51227"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q51227"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis",
+   "ncbi_taxonomy_id": 487,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "OpcA protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "opc"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "opcA"
+       },
+       {
+        "type": "ORF",
+        "value": "NMA510612_1388"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

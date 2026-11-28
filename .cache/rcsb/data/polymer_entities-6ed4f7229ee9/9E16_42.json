@@ -1,0 +1,93 @@
+{
+ "rcsb_id": "9E16_42",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S16",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 162
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "42",
+  "uniprot_ids": [
+   "A0A045JER3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A045JER3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein bS16"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsP"
+       },
+       {
+        "type": "ORF",
+        "value": "A4S10_03037"
+       },
+       {
+        "type": "ORF",
+        "value": "DKC2_3094"
+       },
+       {
+        "type": "ORF",
+        "value": "DSJ38_20705"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007679_00181"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007681_01823"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007688_00348"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007741_03717"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027646_00645"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027661_01003"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS094118_02175"
+       },
+       {
+        "type": "ORF",
+        "value": "J8J21_18070"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

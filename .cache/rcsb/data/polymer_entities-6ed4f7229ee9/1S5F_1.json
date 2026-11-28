@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "1S5F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cholera enterotoxin, A chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 240
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P01555"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P01555"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "CTXA"
+    },
+    {
+     "value": "TOXA"
+    },
+    {
+     "value": "VC1457"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cholera enterotoxin subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ctxA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "toxA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_1457"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "9Q9U_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Extracellular enterotoxin L",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 231
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9F0L7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9F0L7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "sel"
+    },
+    {
+     "value": "sei_1"
+    },
+    {
+     "value": "M1K003_1711"
+    },
+    {
+     "value": "NCTC7972_01537"
+    },
+    {
+     "value": "SAMEA1466929_01817"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Extracellular enterotoxin L"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sel"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sei_1"
+       },
+       {
+        "type": "ORF",
+        "value": "M1K003_1711"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC7972_01537"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1466929_01817"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

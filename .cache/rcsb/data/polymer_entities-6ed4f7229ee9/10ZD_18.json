@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "10ZD_18",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Large ribosomal subunit protein bL9",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 149
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "18",
+  "uniprot_ids": [
+   "P0A7R1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A7R1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein bL9"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b4203"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW4161"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

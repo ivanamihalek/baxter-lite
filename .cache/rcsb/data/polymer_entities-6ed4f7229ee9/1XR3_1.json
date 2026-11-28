@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1XR3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ACTINORHODIN POLYKETIDE KETOREDUCTASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P16544"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P16544"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces coelicolor",
+   "ncbi_taxonomy_id": 1902,
+   "rcsb_gene_name": [
+    {
+     "value": "actIII"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative ketoacyl reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "actIII"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SCO5086"
+       },
+       {
+        "type": "ORF",
+        "value": "SCBAC28G1.12c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "5LS3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase IMP-1",
+  "pdbx_mutation": "Y58C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 250
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8G9Q0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8G9Q0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "spm-1"
+    },
+    {
+     "value": "bla SPM-1"
+    },
+    {
+     "value": "blaSPM-1"
+    },
+    {
+     "value": "CCBH4851_00081"
+    },
+    {
+     "value": "ICEPaeSP_00028"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "spm-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla SPM-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaSPM-1"
+       },
+       {
+        "type": "ORF",
+        "value": "CCBH4851_00081"
+       },
+       {
+        "type": "ORF",
+        "value": "ICEPaeSP_00028"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

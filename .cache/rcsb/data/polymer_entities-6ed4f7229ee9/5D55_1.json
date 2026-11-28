@@ -1,0 +1,84 @@
+{
+ "rcsb_id": "5D55_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HdaB,HdaA (Adhesin), HUS-associated diffuse adherence",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B3V224",
+   "Q08JP6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B3V224"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q08JP6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "hdaB"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "hdaA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "HdaB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hdaB"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "HdaA (Adhesin), HUS-associated diffuse adherence"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hdaA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

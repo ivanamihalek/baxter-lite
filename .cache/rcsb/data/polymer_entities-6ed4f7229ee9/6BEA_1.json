@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6BEA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Autotransporter protein UpaB",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 466
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2V5A3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2V5A3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli O6:H1",
+   "ncbi_taxonomy_id": 199310,
+   "rcsb_gene_name": [
+    {
+     "value": "c0426"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Autotransporter domain-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "c0426"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

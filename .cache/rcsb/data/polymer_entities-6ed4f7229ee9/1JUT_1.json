@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1JUT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "THYMIDYLATE SYNTHASE",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A884"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A884"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "THYA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Thymidylate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "thyA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b2827"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2795"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

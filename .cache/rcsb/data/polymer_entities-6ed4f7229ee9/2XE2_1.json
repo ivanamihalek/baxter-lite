@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "2XE2_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "OUTER MEMBRANE PORIN C",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 343
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9K597"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9K597"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Porin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ompC"
+       },
+       {
+        "type": "ORF",
+        "value": "BKL28_000773"
+       },
+       {
+        "type": "ORF",
+        "value": "D9D43_01315"
+       },
+       {
+        "type": "ORF",
+        "value": "DD762_02040"
+       },
+       {
+        "type": "ORF",
+        "value": "F7N46_15155"
+       },
+       {
+        "type": "ORF",
+        "value": "F9B07_08225"
+       },
+       {
+        "type": "ORF",
+        "value": "FKO60_02770"
+       },
+       {
+        "type": "ORF",
+        "value": "HL563_04725"
+       },
+       {
+        "type": "ORF",
+        "value": "HLZ39_00670"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6BQ9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA topoisomerase 4 subunit A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 496
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q88DB5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q88DB5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas putida (strain ATCC 47054 / DSM 6125 / NCIMB 11950 / KT2440)",
+   "ncbi_taxonomy_id": 160488,
+   "rcsb_gene_name": [
+    {
+     "value": "parC"
+    },
+    {
+     "value": "PP_4912"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA topoisomerase 4 subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PP_4912"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

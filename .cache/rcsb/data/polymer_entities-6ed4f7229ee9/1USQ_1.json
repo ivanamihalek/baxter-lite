@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1USQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DR HEMAGGLUTININ STRUCTURAL SUBUNIT",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 149
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P24093"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P24093"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dr hemagglutinin structural subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "draA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

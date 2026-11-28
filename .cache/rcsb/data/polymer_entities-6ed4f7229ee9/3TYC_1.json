@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "3TYC_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydropteroate synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q81VW8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q81VW8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus anthracis",
+   "ncbi_taxonomy_id": 191218,
+   "rcsb_gene_name": [
+    {
+     "value": "folP"
+    },
+    {
+     "value": "BAS0071"
+    },
+    {
+     "value": "BA_0071"
+    },
+    {
+     "value": "GBAA_0071"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydropteroate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "folP"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

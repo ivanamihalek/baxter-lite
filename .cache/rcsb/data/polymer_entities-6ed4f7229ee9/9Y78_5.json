@@ -1,0 +1,88 @@
+{
+ "rcsb_id": "9Y78_5",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "RNA polymerase sigma factor SigA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 537
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "5",
+  "uniprot_ids": [
+   "P9WGI1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGI1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "sigA"
+    },
+    {
+     "value": "mysA"
+    },
+    {
+     "value": "rpoD"
+    },
+    {
+     "value": "rpoV"
+    },
+    {
+     "value": "Rv2703"
+    },
+    {
+     "value": "MTCY05A6.24"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "RNA polymerase sigma factor SigA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sigA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mysA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rpoD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rpoV"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2703"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY05A6.24"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

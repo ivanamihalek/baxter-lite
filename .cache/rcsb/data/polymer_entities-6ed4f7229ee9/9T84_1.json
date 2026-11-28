@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9T84_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cryptochrome/photolyase family protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 509
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9AAF5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9AAF5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Caulobacter vibrioides",
+   "ncbi_taxonomy_id": 155892,
+   "rcsb_gene_name": [
+    {
+     "value": "CC_0646"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cryptochrome/photolyase family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "CC_0646"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

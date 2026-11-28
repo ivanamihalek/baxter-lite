@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "30HV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Haloalkane dehalogenase",
+  "pdbx_mutation": "L47V, S58T, D78G, Y87F, L88M, C128F, P142S, F144L, F149A, A155T, E160K, A167V, A172T, K175M, C176G, K195N, A224E, N227D, E257K, T264A, H272Y, Y273L, P291S, A292T"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A3G3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A3G3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodococcus sp. #1",
+   "ncbi_taxonomy_id": 299396,
+   "rcsb_gene_name": [
+    {
+     "value": "dhaA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Haloalkane dehalogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dhaA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

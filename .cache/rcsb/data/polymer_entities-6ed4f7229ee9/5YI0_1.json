@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5YI0_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Zinc transport transcriptional regulator",
+  "pdbx_mutation": "C30A H42A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 146
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9CDU5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9CDU5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactococcus lactis subsp. lactis (strain IL1403)",
+   "ncbi_taxonomy_id": 272623,
+   "rcsb_gene_name": [
+    {
+     "value": "zitR"
+    },
+    {
+     "value": "L168265"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Zinc transport transcriptional regulator"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "zitR"
+       },
+       {
+        "type": "ORF",
+        "value": "L168265"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "24MR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lacto-N-biosidase",
+  "pdbx_mutation": "D418S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 589
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A024QYS6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A024QYS6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bifidobacterium longum",
+   "ncbi_taxonomy_id": 216816,
+   "rcsb_gene_name": [
+    {
+     "value": "lnbX"
+    },
+    {
+     "value": "BLLJ_1505"
+    },
+    {
+     "value": "MCC10119_1521"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lacto-N-biosidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lnbX"
+       },
+       {
+        "type": "ORF",
+        "value": "BLLJ_1505"
+       },
+       {
+        "type": "ORF",
+        "value": "MCC10119_1521"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

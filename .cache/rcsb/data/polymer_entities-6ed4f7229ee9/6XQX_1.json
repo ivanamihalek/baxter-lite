@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "6XQX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable peptidoglycan D,D-transpeptidase PenA",
+  "pdbx_mutation": "S310A, H514A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 327
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P08149"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P08149"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": [
+    {
+     "value": "penA"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": [
+    {
+     "value": "penA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable peptidoglycan D,D-transpeptidase PenA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "penA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

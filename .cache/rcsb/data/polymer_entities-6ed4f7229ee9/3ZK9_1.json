@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3ZK9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "MANGANESE ABC TRANSPORTER SUBSTRATE-BINDING LIPOPROTEIN",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 278
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A4G2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A4G2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STREPTOCOCCUS PNEUMONIAE",
+   "ncbi_taxonomy_id": 1313,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Manganese ABC transporter substrate-binding lipoprotein PsaA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "psaA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_1650"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

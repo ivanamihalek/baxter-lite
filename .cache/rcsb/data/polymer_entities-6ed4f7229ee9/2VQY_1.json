@@ -1,0 +1,145 @@
+{
+ "rcsb_id": "2VQY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "AAC(6')-IB",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 202
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6SJ71"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6SJ71"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside N(6')-acetyltransferase type 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "AAC(6')-Ib"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(6')-Ib-cr"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aac(6`)-Ib-cr"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA-aphD"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA-aphD_1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA-aphD_2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA4"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA4-cr"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "aacA4_2"
+       },
+       {
+        "type": "ORF",
+        "value": "AZ95_0017"
+       },
+       {
+        "type": "ORF",
+        "value": "B634_00009"
+       },
+       {
+        "type": "ORF",
+        "value": "IDONEFKE_05364"
+       },
+       {
+        "type": "ORF",
+        "value": "pCTXM15_EC8_00014"
+       },
+       {
+        "type": "ORF",
+        "value": "pEcNDM0_00009"
+       },
+       {
+        "type": "ORF",
+        "value": "pHKU1_04"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS102_P0137"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS105_pI0073"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS22_P0007"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS52_p0080"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS57_p0092"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS59_P0123"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS67_P0023"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4370365_00001"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4370365_00042"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

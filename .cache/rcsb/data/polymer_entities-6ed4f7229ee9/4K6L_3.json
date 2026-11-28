@@ -1,0 +1,224 @@
+{
+ "rcsb_id": "4K6L_3",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative pertussis-like toxin subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 224
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "3",
+  "uniprot_ids": [
+   "Q8Z6A4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8Z6A4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Salmonella enterica subsp. enterica serovar Typhi",
+   "ncbi_taxonomy_id": 90370,
+   "rcsb_gene_name": [
+    {
+     "value": "STY1890"
+    },
+    {
+     "value": "t1108"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pertussis toxin-like subunit ArtA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "artA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pltA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "STY1890"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ76_21365"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ80_20455"
+       },
+       {
+        "type": "ORF",
+        "value": "CAJ85_21850"
+       },
+       {
+        "type": "ORF",
+        "value": "CAL67_19315"
+       },
+       {
+        "type": "ORF",
+        "value": "CB224_22000"
+       },
+       {
+        "type": "ORF",
+        "value": "CC884_21775"
+       },
+       {
+        "type": "ORF",
+        "value": "CC907_20730"
+       },
+       {
+        "type": "ORF",
+        "value": "CC972_22125"
+       },
+       {
+        "type": "ORF",
+        "value": "D4Z37_22875"
+       },
+       {
+        "type": "ORF",
+        "value": "D6Q30_20405"
+       },
+       {
+        "type": "ORF",
+        "value": "DKA88_22920"
+       },
+       {
+        "type": "ORF",
+        "value": "DNM71_22620"
+       },
+       {
+        "type": "ORF",
+        "value": "DNV09_22460"
+       },
+       {
+        "type": "ORF",
+        "value": "DS261_23225"
+       },
+       {
+        "type": "ORF",
+        "value": "DUQ91_23130"
+       },
+       {
+        "type": "ORF",
+        "value": "DUV11_22860"
+       },
+       {
+        "type": "ORF",
+        "value": "DVG36_22590"
+       },
+       {
+        "type": "ORF",
+        "value": "EBC38_22940"
+       },
+       {
+        "type": "ORF",
+        "value": "EID90_22315"
+       },
+       {
+        "type": "ORF",
+        "value": "ELQ62_22910"
+       },
+       {
+        "type": "ORF",
+        "value": "EU445_23065"
+       },
+       {
+        "type": "ORF",
+        "value": "EVI00_22270"
+       },
+       {
+        "type": "ORF",
+        "value": "F9R11_22580"
+       },
+       {
+        "type": "ORF",
+        "value": "F9Y21_22595"
+       },
+       {
+        "type": "ORF",
+        "value": "FI137_21155"
+       },
+       {
+        "type": "ORF",
+        "value": "G2227_22530"
+       },
+       {
+        "type": "ORF",
+        "value": "G2244_22960"
+       },
+       {
+        "type": "ORF",
+        "value": "G3982_004275"
+       },
+       {
+        "type": "ORF",
+        "value": "G3V49_004720"
+       },
+       {
+        "type": "ORF",
+        "value": "G4I71_004184"
+       },
+       {
+        "type": "ORF",
+        "value": "G4L28_004282"
+       },
+       {
+        "type": "ORF",
+        "value": "G4P30_004280"
+       },
+       {
+        "type": "ORF",
+        "value": "G4Y41_004488"
+       },
+       {
+        "type": "ORF",
+        "value": "G4Y55_004475"
+       },
+       {
+        "type": "ORF",
+        "value": "G9264_003910"
+       },
+       {
+        "type": "ORF",
+        "value": "G9C68_004514"
+       },
+       {
+        "type": "ORF",
+        "value": "GDI29_22180"
+       },
+       {
+        "type": "ORF",
+        "value": "GND71_004364"
+       },
+       {
+        "type": "ORF",
+        "value": "K3U68_05555"
+       },
+       {
+        "type": "ORF",
+        "value": "ZZ17_21795"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

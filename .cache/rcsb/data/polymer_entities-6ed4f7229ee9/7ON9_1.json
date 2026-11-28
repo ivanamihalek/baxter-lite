@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7ON9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "4-hydroxybenzoate 3-monooxygenase (NAD(P)H)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 402
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C4TP09"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C4TP09"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paenibacillus sp. JJ-1b",
+   "ncbi_taxonomy_id": 649508,
+   "rcsb_gene_name": [
+    {
+     "value": "praI"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "4-hydroxybenzoate 3-monooxygenase (NAD(P)H)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "praI"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

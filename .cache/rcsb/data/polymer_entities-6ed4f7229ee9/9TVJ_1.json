@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9TVJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SPbeta prophage-derived uncharacterized protein YosL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 117
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O31877"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O31877"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis str. 168",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "yosL"
+    },
+    {
+     "value": "BSU20080"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SPbeta prophage-derived uncharacterized protein YosL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "yosL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU20080"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "rcsb_id": "3PIK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cation efflux system protein cusC",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 446
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P77211"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P77211"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "cusC"
+    },
+    {
+     "value": "ibeB"
+    },
+    {
+     "value": "ylcB"
+    },
+    {
+     "value": "b0572"
+    },
+    {
+     "value": "JW0561"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cation efflux system protein CusC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cusC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ibeB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ylcB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0572"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0561"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

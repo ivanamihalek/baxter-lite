@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "5KAW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SA2223 protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 165
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3JRN6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3JRN6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus (strain N315)",
+   "ncbi_taxonomy_id": 158879,
+   "rcsb_gene_name": [
+    {
+     "value": "SA2223"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6IY9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hygromycin-B 7''-O-kinase",
+  "pdbx_mutation": "D63G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 340
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P09979"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09979"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces hygroscopicus",
+   "ncbi_taxonomy_id": 1912,
+   "rcsb_gene_name": [
+    {
+     "value": "hyg"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hygromycin-B 7''-O-kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hyg"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

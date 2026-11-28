@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7C1L_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Non-ribosomal peptide synthetase modules",
+  "pdbx_mutation": "R148A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 434
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "E5ATN9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "E5ATN9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paraburkholderia rhizoxinica HKI 454",
+   "ncbi_taxonomy_id": 882378,
+   "rcsb_gene_name": [
+    {
+     "value": "RBRH_01504"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Non-ribosomal peptide synthetase modules"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RBRH_01504"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

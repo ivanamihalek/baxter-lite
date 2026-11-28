@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "10ZE_21",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Large ribosomal subunit protein uL5",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 179
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "21",
+  "uniprot_ids": [
+   "P62399"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P62399"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL5"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3308"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW3270"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9Z0W_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 2",
+  "pdbx_mutation": "A311V, I312M, V316P, F504L, N512Y, G545S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 329
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AB74EE38"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AB74EE38"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria gonorrhoeae FA19",
+   "ncbi_taxonomy_id": 528352,
+   "rcsb_gene_name": [
+    {
+     "value": "penA"
+    },
+    {
+     "value": "WHOF_00731"
+    },
+    {
+     "value": "WHOF_01799C"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable peptidoglycan D,D-transpeptidase PenA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "penA"
+       },
+       {
+        "type": "ORF",
+        "value": "WHOF_00731"
+       },
+       {
+        "type": "ORF",
+        "value": "WHOF_01799C"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

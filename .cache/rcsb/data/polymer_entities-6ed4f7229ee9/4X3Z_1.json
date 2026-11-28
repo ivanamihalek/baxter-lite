@@ -1,0 +1,72 @@
+{
+ "rcsb_id": "4X3Z_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Inosine-5'-monophosphate dehydrogenase",
+  "pdbx_mutation": "91-219 residues were deleted and replaced with SGG linker"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 366
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KTW3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KTW3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae O1 biovar El Tor str. N16961",
+   "ncbi_taxonomy_id": 243277,
+   "rcsb_gene_name": [
+    {
+     "value": "guaB"
+    },
+    {
+     "value": "VC_0767"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Vibrio cholerae O1 biovar El Tor str. N16961",
+   "ncbi_taxonomy_id": 243277,
+   "rcsb_gene_name": [
+    {
+     "value": "guaB"
+    },
+    {
+     "value": "VC_0767"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Inosine-5'-monophosphate dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "guaB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_0767"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

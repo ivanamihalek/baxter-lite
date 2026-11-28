@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1J7K_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HOLLIDAY JUNCTION DNA HELICASE RUVB",
+  "pdbx_mutation": "P216G"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 334
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q56313"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56313"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermotoga maritima",
+   "ncbi_taxonomy_id": 2336,
+   "rcsb_gene_name": [
+    {
+     "value": "RuvB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Holliday junction branch migration complex subunit RuvB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ruvB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "TM_1730"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

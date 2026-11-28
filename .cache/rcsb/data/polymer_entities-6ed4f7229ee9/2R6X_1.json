@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2R6X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cobalamin adenosyltransferase PduO-like protein",
+  "pdbx_mutation": "D35N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q50EJ2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q50EJ2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Lactobacillus reuteri",
+   "ncbi_taxonomy_id": 1598,
+   "rcsb_gene_name": [
+    {
+     "value": "cobA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Corrinoid adenosyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cobA"
+       },
+       {
+        "type": "ORF",
+        "value": "GIX77_03270"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

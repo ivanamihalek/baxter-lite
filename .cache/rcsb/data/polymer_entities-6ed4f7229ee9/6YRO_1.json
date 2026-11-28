@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "6YRO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SadP",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 223
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "G5DSS1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G5DSS1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus suis",
+   "ncbi_taxonomy_id": 1307,
+   "rcsb_gene_name": [
+    {
+     "value": "sadP"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SadP"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sadP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bag_1"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS156295_00659"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

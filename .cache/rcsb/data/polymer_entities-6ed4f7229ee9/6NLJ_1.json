@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6NLJ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ferroxidase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 158
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9HY79"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9HY79"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa (strain ATCC 15692 / PAO1 / 1C / PRS 101 / LMG 12228)",
+   "ncbi_taxonomy_id": 208964,
+   "rcsb_gene_name": [
+    {
+     "value": "bfrB"
+    },
+    {
+     "value": "PA3531"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bacterioferritin BfrB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "bfrB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA3531"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

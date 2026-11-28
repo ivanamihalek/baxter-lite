@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5ZE9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "V-type sodium ATPase catalytic subunit A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 600
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q08636"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q08636"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus hirae (strain ATCC 9790 / DSM 20160 / JCM 8729 / LMG 6399 / NBRC 3181 / NCIMB 6459 / NCDO 1258)",
+   "ncbi_taxonomy_id": 768486,
+   "rcsb_gene_name": [
+    {
+     "value": "ntpA"
+    },
+    {
+     "value": "EHR_08260"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "V-type sodium ATPase catalytic subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ntpA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EHR_08260"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6P1Y_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aspartate 1-decarboxylase alpha chain",
+  "pdbx_mutation": "M117I"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 123
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P9WIL3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WIL3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "panD"
+    },
+    {
+     "value": "Rv3601c"
+    },
+    {
+     "value": "MTCY07H7B.21"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aspartate 1-decarboxylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "panD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3601c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY07H7B.21"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

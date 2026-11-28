@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "14UT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cell division protein FtsZ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 379
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WN94"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WN94"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis CDC1551",
+   "ncbi_taxonomy_id": 83331,
+   "rcsb_gene_name": [
+    {
+     "value": "ftsZ"
+    },
+    {
+     "value": "MT2209"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cell division protein FtsZ"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftsZ"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MT2209"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

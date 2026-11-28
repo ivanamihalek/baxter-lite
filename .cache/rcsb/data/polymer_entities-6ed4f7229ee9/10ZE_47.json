@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "10ZE_47",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "30S ribosomal protein S11",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 129
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "47",
+  "uniprot_ids": [
+   "B7MCR3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B7MCR3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS11"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsK"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECS88_3685"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

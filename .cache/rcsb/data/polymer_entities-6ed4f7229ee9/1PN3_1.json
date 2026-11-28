@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1PN3_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GLYCOSYLTRANSFERASE GTFA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 404
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P96558"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P96558"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "AMYCOLATOPSIS ORIENTALIS",
+   "ncbi_taxonomy_id": 31958,
+   "rcsb_gene_name": [
+    {
+     "value": "GTFA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "dTDP-epi-vancosaminyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gtfA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "27JN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytochrome P450",
+  "pdbx_mutation": "V206Y,D251Q,T252E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 420
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2IU02"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2IU02"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Rhodopseudomonas palustris HaA2",
+   "ncbi_taxonomy_id": 316058,
+   "rcsb_gene_name": [
+    {
+     "value": "RPB_3613"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytochrome P450"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "RPB_3613"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

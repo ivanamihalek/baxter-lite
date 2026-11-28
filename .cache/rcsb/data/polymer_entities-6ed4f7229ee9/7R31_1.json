@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "7R31_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Membrane-associated protein slr1513",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 120
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P73954"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P73954"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Synechocystis sp. PCC 6803",
+   "ncbi_taxonomy_id": 1148,
+   "rcsb_gene_name": [
+    {
+     "value": "slr1513"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Membrane-associated protein slr1513"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "slr1513"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

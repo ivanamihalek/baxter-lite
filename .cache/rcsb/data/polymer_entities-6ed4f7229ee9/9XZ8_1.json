@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9XZ8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Anthranilate phosphoribosyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 378
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WFX5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WFX5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "trpD"
+    },
+    {
+     "value": "Rv2192c"
+    },
+    {
+     "value": "MTCY190.03c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Anthranilate phosphoribosyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "trpD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2192c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY190.03c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

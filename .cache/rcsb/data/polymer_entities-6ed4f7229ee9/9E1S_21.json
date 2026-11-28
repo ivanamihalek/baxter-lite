@@ -1,0 +1,117 @@
+{
+ "rcsb_id": "9E1S_21",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L19",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 113
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "21",
+  "uniprot_ids": [
+   "A0A045IDD2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A045IDD2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein bL19"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplS"
+       },
+       {
+        "type": "ORF",
+        "value": "A4S10_03032"
+       },
+       {
+        "type": "ORF",
+        "value": "CAB90_03238"
+       },
+       {
+        "type": "ORF",
+        "value": "DKC2_3089"
+       },
+       {
+        "type": "ORF",
+        "value": "DSJ38_20730"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007657_02841"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007661_01764"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007679_00186"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007681_01828"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007688_00353"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007703_01238"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007720_04647"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007739_02370"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007741_02533"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027646_00405"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027659_03521"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS094118_02180"
+       },
+       {
+        "type": "ORF",
+        "value": "J8J21_18095"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "7P8T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Leucotoxin LukEv",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 308
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FXB0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FXB0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "lukEv"
+    },
+    {
+     "value": "SAOUHSC_01955"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Leucotoxin LukEv"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lukEv"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_01955"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

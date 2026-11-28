@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5EQ4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Platelet-binding glycoprotein",
+  "pdbx_mutation": "R347E"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 201
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A3CM52"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A3CM52"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus sanguinis",
+   "ncbi_taxonomy_id": 388919,
+   "rcsb_gene_name": [
+    {
+     "value": "srpA"
+    },
+    {
+     "value": "SSA_0829"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Platelet-binding glycoprotein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "srpA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SSA_0829"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9XQA_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Inositol monophosphatase",
+  "pdbx_mutation": "A18V"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 253
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A6TGX4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A6TGX4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "KPN_04453"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Inositol monophosphatase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "KPN_04453"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

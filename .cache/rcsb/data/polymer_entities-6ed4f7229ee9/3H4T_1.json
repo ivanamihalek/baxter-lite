@@ -1,0 +1,84 @@
+{
+ "rcsb_id": "3H4T_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glycosyltransferase GtfA, Glycosyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 404
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P96558",
+   "Q6ZZJ7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P96558"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6ZZJ7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Amycolatopsis orientalis",
+   "ncbi_taxonomy_id": 31958,
+   "rcsb_gene_name": [
+    {
+     "value": "GtfA"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Actinoplanes teichomyceticus",
+   "ncbi_taxonomy_id": 1867,
+   "rcsb_gene_name": [
+    {
+     "value": "GtfA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "dTDP-epi-vancosaminyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gtfA"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glycosyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "tcp8"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

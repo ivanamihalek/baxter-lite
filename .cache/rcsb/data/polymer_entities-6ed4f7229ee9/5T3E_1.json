@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "5T3E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bacillamide synthetase heterocyclization domain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 445
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A8X6EGY8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A8X6EGY8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermoactinomyces vulgaris",
+   "ncbi_taxonomy_id": 2026,
+   "rcsb_gene_name": [
+    {
+     "value": "ADL26_17380"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "BmdB, Bacillamide NRPS"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

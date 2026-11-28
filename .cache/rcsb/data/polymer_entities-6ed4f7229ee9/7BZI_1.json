@@ -1,0 +1,31 @@
+{
+ "rcsb_id": "7BZI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Metallo-beta-lactamase PNGM-1",
+  "pdbx_mutation": "H91A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 372
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A2U8UYM6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A2U8UYM6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "uncultured bacterium",
+   "ncbi_taxonomy_id": 77133,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": null
+}

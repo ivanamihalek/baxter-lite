@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "2YB5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PUTATIVE FUSIDIC ACID RESISTANCE PROTEIN",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 215
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "M1XHT1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "M1XHT1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "STAPHYLOCOCCUS AUREUS",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "3-dehydroquinate dehydratase short=3-dehydroquinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "aroD"
+       },
+       {
+        "type": "ORF",
+        "value": "ORF023"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

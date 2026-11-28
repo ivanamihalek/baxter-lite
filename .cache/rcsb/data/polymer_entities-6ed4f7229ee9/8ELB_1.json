@@ -1,0 +1,245 @@
+{
+ "rcsb_id": "8ELB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "N132A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9L5C7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9L5C7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaCTX-M-14"
+    },
+    {
+     "value": "beta-lactamase CTX-M-14"
+    },
+    {
+     "value": "bla"
+    },
+    {
+     "value": "bla CTX-M-14"
+    },
+    {
+     "value": "bla-CTX-M-14a"
+    },
+    {
+     "value": "blaCTX-M"
+    },
+    {
+     "value": "blaCTX-M-14a"
+    },
+    {
+     "value": "blaCTX-M-14b"
+    },
+    {
+     "value": "blaCTX-M-14c"
+    },
+    {
+     "value": "blaCTX-M-27b"
+    },
+    {
+     "value": "blatoho-3"
+    },
+    {
+     "value": "blaUOE-2"
+    },
+    {
+     "value": "CTX-M-14"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaCTX-M-14"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "beta-lactamase CTX-M-14"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla CTX-M-14"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-CTX-M-14a"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-14a"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-14b"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-14c"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaCTX-M-27b"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blatoho-3"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaUOE-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "CTX-M-14"
+       },
+       {
+        "type": "ORF",
+        "value": "BKL28_004840"
+       },
+       {
+        "type": "ORF",
+        "value": "BKL28_005521"
+       },
+       {
+        "type": "ORF",
+        "value": "BXT93_06855"
+       },
+       {
+        "type": "ORF",
+        "value": "CR538_26855"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_21070"
+       },
+       {
+        "type": "ORF",
+        "value": "EIA08_25160"
+       },
+       {
+        "type": "ORF",
+        "value": "ETN48_p0088"
+       },
+       {
+        "type": "ORF",
+        "value": "HL563_21800"
+       },
+       {
+        "type": "ORF",
+        "value": "HL563_23665"
+       },
+       {
+        "type": "ORF",
+        "value": "HLZ39_20540"
+       },
+       {
+        "type": "ORF",
+        "value": "HLZ39_26710"
+       },
+       {
+        "type": "ORF",
+        "value": "IDONEFKE_05417"
+       },
+       {
+        "type": "ORF",
+        "value": "NY836_21775"
+       },
+       {
+        "type": "ORF",
+        "value": "pCT_085"
+       },
+       {
+        "type": "ORF",
+        "value": "pHK01_011"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS101_P0028"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS103_P0010"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS30_P0082"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS56_P0085"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS60_P0031"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS63_P0006"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS65_P0008"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS66_P0053"
+       },
+       {
+        "type": "ORF",
+        "value": "RCS68_P0054"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4362930_00013"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4363083_00099"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4370290_00046"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6ZT4_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Pentapeptide repeat protein MfpA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 192
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0QSY0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0QSY0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155)",
+   "ncbi_taxonomy_id": 246196,
+   "rcsb_gene_name": [
+    {
+     "value": "mfpA"
+    },
+    {
+     "value": "MSMEG_1641"
+    },
+    {
+     "value": "MSMEI_1602"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Pentapeptide repeat protein MfpA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mfpA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEG_1641"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MSMEI_1602"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

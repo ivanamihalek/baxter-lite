@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5ISW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Gramicidin S synthase 1",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 573
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0C062"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0C062"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Brevibacillus brevis",
+   "ncbi_taxonomy_id": 1393,
+   "rcsb_gene_name": [
+    {
+     "value": "grsA"
+    },
+    {
+     "value": "grs1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Gramicidin S synthase 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "grsA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "grs1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

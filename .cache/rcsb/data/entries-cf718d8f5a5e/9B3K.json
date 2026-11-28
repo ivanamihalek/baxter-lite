@@ -1,0 +1,82 @@
+{
+ "rcsb_id": "9B3K",
+ "struct": {
+  "title": "NorA in complex with Fab36 (NorA-BRIL fusion)"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSPORT PROTEIN/IMMUNE SYSTEM",
+  "text": "membrane protein, Staphylococcus aureus, antibiotic resistance, efflux pump, TRANSPORT PROTEIN, TRANSPORT PROTEIN-IMMUNE SYSTEM complex"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.56
+  ],
+  "deposited_polymer_entity_instance_count": 3
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 238
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Fab36 light chain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 262
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Fab36 heavy chain"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 489
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "NorA-BRIL(3A) fusion"
+   }
+  }
+ ]
+}

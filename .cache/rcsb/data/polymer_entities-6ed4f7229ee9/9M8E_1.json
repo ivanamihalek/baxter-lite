@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9M8E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 563
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WIS7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WIS7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "dlaT"
+    },
+    {
+     "value": "sucB"
+    },
+    {
+     "value": "Rv2215"
+    },
+    {
+     "value": "MTCY190.26"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dlaT"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "sucB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv2215"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY190.26"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

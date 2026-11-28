@@ -1,0 +1,64 @@
+{
+ "rcsb_id": "5XZ9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP-dependent 6-phosphofructokinase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 330
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P99165"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P99165"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus (strain NCTC 8325)",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": [
+    {
+     "value": "pfkA"
+    },
+    {
+     "value": "SAOUHSC_01807"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ATP-dependent 6-phosphofructokinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pfkA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pfk"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SA1521"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

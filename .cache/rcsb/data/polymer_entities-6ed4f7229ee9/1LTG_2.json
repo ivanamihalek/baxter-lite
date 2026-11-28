@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1LTG_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "HEAT-LABILE ENTEROTOXIN",
+  "pdbx_mutation": "ARG A 7 LYS"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 191
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P06717"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P06717"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Heat-labile enterotoxin A chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "eltA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ltpA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

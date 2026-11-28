@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "28VJ",
+ "struct": {
+  "title": "NorA bound to miniprotein I-23"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TRANSPORT PROTEIN",
+  "text": "Multidrug efflux transporter, efflux pump inhibitor, TRANSPORT PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.79
+  ],
+  "deposited_polymer_entity_instance_count": 2
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 489
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Quinolone resistance protein NorA,Soluble cytochrome b562"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 70
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "I23 miniprotein"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "9BEV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "GH110A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 600
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A2K4XG31"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A2K4XG31"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudoalteromonas distincta",
+   "ncbi_taxonomy_id": 77608,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Alpha-1,3-galactosidase, family GH110"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "PCAR9_P0070"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "1R4P_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "shiga-like toxin type II A subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 297
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P09385"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P09385"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "STX2A"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Shiga-like toxin 2 subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "stxA2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "stx2A"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "L0103"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "rcsb_id": "10ZE_26",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L15",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 144
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "26",
+  "uniprot_ids": [
+   "A0A037Y8L6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A037Y8L6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL15"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplO"
+       },
+       {
+        "type": "ORF",
+        "value": "ACU57_21045"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_00817"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_03684"
+       },
+       {
+        "type": "ORF",
+        "value": "BGM66_003610"
+       },
+       {
+        "type": "ORF",
+        "value": "C0P57_002651"
+       },
+       {
+        "type": "ORF",
+        "value": "CIG67_10760"
+       },
+       {
+        "type": "ORF",
+        "value": "CTR35_003613"
+       },
+       {
+        "type": "ORF",
+        "value": "DL968_17170"
+       },
+       {
+        "type": "ORF",
+        "value": "DTL43_21000"
+       },
+       {
+        "type": "ORF",
+        "value": "E4K51_21490"
+       },
+       {
+        "type": "ORF",
+        "value": "EIZ93_12470"
+       },
+       {
+        "type": "ORF",
+        "value": "FOI11_019260"
+       },
+       {
+        "type": "ORF",
+        "value": "FOI11_03920"
+       },
+       {
+        "type": "ORF",
+        "value": "FV293_22465"
+       },
+       {
+        "type": "ORF",
+        "value": "FWK02_06270"
+       },
+       {
+        "type": "ORF",
+        "value": "G3V95_19845"
+       },
+       {
+        "type": "ORF",
+        "value": "G4A38_21510"
+       },
+       {
+        "type": "ORF",
+        "value": "G4A47_20780"
+       },
+       {
+        "type": "ORF",
+        "value": "GNW61_16630"
+       },
+       {
+        "type": "ORF",
+        "value": "GOP25_22705"
+       },
+       {
+        "type": "ORF",
+        "value": "GP944_18790"
+       },
+       {
+        "type": "ORF",
+        "value": "GP954_00945"
+       },
+       {
+        "type": "ORF",
+        "value": "GP965_04295"
+       },
+       {
+        "type": "ORF",
+        "value": "GP979_02005"
+       },
+       {
+        "type": "ORF",
+        "value": "GRW05_09060"
+       },
+       {
+        "type": "ORF",
+        "value": "HMV95_19605"
+       },
+       {
+        "type": "ORF",
+        "value": "HVY77_02175"
+       },
+       {
+        "type": "ORF",
+        "value": "HX136_02195"
+       },
+       {
+        "type": "ORF",
+        "value": "IDONEFKE_04603"
+       },
+       {
+        "type": "ORF",
+        "value": "IH772_24015"
+       },
+       {
+        "type": "ORF",
+        "value": "J0541_004396"
+       },
+       {
+        "type": "ORF",
+        "value": "JNP96_25305"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC11126_02772"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9045_00567"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9117_00757"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9706_02738"
+       },
+       {
+        "type": "ORF",
+        "value": "NQD80_14900"
+       },
+       {
+        "type": "ORF",
+        "value": "P6223_003982"
+       },
+       {
+        "type": "ORF",
+        "value": "QDW62_02195"
+       },
+       {
+        "type": "ORF",
+        "value": "RZR61_12890"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

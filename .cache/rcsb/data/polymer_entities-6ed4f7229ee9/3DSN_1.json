@@ -1,0 +1,77 @@
+{
+ "rcsb_id": "3DSN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chaperone protein caf1M",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 235
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P26926"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P26926"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Yersinia pestis",
+   "ncbi_taxonomy_id": 632,
+   "rcsb_gene_name": [
+    {
+     "value": "caf1M"
+    },
+    {
+     "value": "YPMT1.82"
+    },
+    {
+     "value": "y5194"
+    },
+    {
+     "value": "y1098"
+    },
+    {
+     "value": "YP_pMT084"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chaperone protein caf1M"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "caf1M"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YPMT1.82"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Y1098"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "YP_pMT084"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

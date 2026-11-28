@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "39PS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cytidylate kinase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 228
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WPA9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WPA9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "cmk"
+    },
+    {
+     "value": "Rv1712"
+    },
+    {
+     "value": "MTCI125.34"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytidylate kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cmk"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1712"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCI125.34"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

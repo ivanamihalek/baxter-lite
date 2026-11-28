@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9NIK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "NcdE",
+  "pdbx_mutation": "E1277A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 201
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A1J0VTN6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A1J0VTN6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Nocardia carnea",
+   "ncbi_taxonomy_id": 1206726,
+   "rcsb_gene_name": [
+    {
+     "value": "ncdE"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lysine N-acyltransferase MbtK"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "BOX37_17025"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

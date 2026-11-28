@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "6EUP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Adhesin A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 156
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0DV44"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0DV44"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Neisseria meningitidis",
+   "ncbi_taxonomy_id": 487,
+   "rcsb_gene_name": [
+    {
+     "value": "nadA"
+    },
+    {
+     "value": "nadA_1"
+    },
+    {
+     "value": "ERS040961_00445"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Neisseria adhesin A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "nadA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nadA3"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

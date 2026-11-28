@@ -1,0 +1,85 @@
+{
+ "rcsb_id": "7C1R",
+ "struct": {
+  "title": "Crystal structure of the starter condensation domain of rhizomide synthetase RzmA mutant H140A/R148A in complex with C8-CoA"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "BIOSYNTHETIC PROTEIN",
+  "text": "nonribosomal peptide synthesis, RzmA-Cs, starter condensation (Cs) domains, C8-CoA, BIOSYNTHETIC PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.698
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "CO8",
+     "name": "OCTANOYL-COENZYME A"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "TRS",
+     "name": "2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 434
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Non-ribosomal peptide synthetase modules"
+   }
+  }
+ ]
+}

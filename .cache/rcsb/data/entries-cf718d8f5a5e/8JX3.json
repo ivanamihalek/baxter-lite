@@ -1,0 +1,62 @@
+{
+ "rcsb_id": "8JX3",
+ "struct": {
+  "title": "alpha-Hemolysin(G122S/K147R/K237C)-SpyTag/SpyCatcher head to head 14-mer"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "pore, chimera protein, spy-catcher, spy-tag, dimer, TOXIN"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.2
+  ],
+  "deposited_polymer_entity_instance_count": 14
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A14"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetradecameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 324
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "alpha hemolysin fused with spy-tag"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 421
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "alpha hemolysin fused with spy-catcher"
+   }
+  }
+ ]
+}

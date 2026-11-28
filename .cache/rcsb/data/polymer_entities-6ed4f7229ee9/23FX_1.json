@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "23FX_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sulfonamide monooxygenase",
+  "pdbx_mutation": "A399S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 423
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A482P9Z9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A482P9Z9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Microbacterium sp. CJ77",
+   "ncbi_taxonomy_id": 2079201,
+   "rcsb_gene_name": [
+    {
+     "value": "sulX"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sulfonamide monooxygenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sulX"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

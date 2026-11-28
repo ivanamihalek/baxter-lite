@@ -1,0 +1,91 @@
+{
+ "rcsb_id": "28VJ_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Quinolone resistance protein NorA,Soluble cytochrome b562",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 489
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P0ABE7",
+   "Q5HHX4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0ABE7"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5HHX4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "norA"
+    },
+    {
+     "value": "SACOL0754"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "cybC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Soluble cytochrome b562"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cybC"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Quinolone resistance protein NorA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "norA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL0754"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

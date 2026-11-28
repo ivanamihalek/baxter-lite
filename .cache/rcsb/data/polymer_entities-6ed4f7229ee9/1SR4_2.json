@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1SR4_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "cytolethal distending toxin protein B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 261
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "O06523"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O06523"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Haemophilus ducreyi",
+   "ncbi_taxonomy_id": 730,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cytolethal distending toxin protein B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdtB"
+       },
+       {
+        "type": "ORF",
+        "value": "RZ57_03560"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

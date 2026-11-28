@@ -1,0 +1,77 @@
+{
+ "rcsb_id": "6RHV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-channel forming cytolysin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 309
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FWP0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FWP0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "lukG"
+    },
+    {
+     "value": "ELQ85_15505"
+    },
+    {
+     "value": "EP54_11070"
+    },
+    {
+     "value": "EQ90_09460"
+    },
+    {
+     "value": "HMPREF3211_02235"
+    },
+    {
+     "value": "NCTC10654_02179"
+    },
+    {
+     "value": "NCTC10702_03203"
+    },
+    {
+     "value": "NCTC13131_01350"
+    },
+    {
+     "value": "RK64_10675"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized leukocidin-like protein 1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_02241"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

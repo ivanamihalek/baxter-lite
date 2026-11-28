@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8WM1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "3-dehydroshikimate dehydratase (DHS dehydratase)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 484
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F0KF79"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F0KF79"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter pittii PHEA-2",
+   "ncbi_taxonomy_id": 871585,
+   "rcsb_gene_name": [
+    {
+     "value": "quiC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "3-dehydroshikimate dehydratase (DHS dehydratase)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "quiC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BDGL_001361"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

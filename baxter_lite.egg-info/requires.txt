@@ -1,0 +1,11 @@
+rcsb-api
+gemmi
+biopython
+requests
+requests-cache
+python-pptx
+jinja2
+pyyaml
+
+[dev]
+pytest

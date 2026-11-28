@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4AUR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "LEOA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 577
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9RFR9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9RFR9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ESCHERICHIA COLI",
+   "ncbi_taxonomy_id": 316401,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dynamin family protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "leoA"
+       },
+       {
+        "type": "ORF",
+        "value": "IH772_15345"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

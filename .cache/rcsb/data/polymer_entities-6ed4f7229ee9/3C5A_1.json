@@ -1,0 +1,89 @@
+{
+ "rcsb_id": "3C5A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Class A carbapenemase KPC-2",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A8DS27"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A8DS27"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaKPC-2"
+       },
+       {
+        "type": "ORF",
+        "value": "C3F40_28335"
+       },
+       {
+        "type": "ORF",
+        "value": "KKS20_p00170"
+       },
+       {
+        "type": "ORF",
+        "value": "KKS54_p00475"
+       },
+       {
+        "type": "ORF",
+        "value": "KKS75_p00135"
+       },
+       {
+        "type": "ORF",
+        "value": "KKV62_p00235"
+       },
+       {
+        "type": "ORF",
+        "value": "KKV62_p00345"
+       },
+       {
+        "type": "ORF",
+        "value": "KPCE_089"
+       },
+       {
+        "type": "ORF",
+        "value": "pec386IL_00095"
+       },
+       {
+        "type": "ORF",
+        "value": "RZR61_18960"
+       },
+       {
+        "type": "ORF",
+        "value": "UC327_005"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

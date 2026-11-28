@@ -1,0 +1,77 @@
+{
+ "rcsb_id": "9E16_22",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "50S ribosomal protein L18",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 122
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "22",
+  "uniprot_ids": [
+   "A0A045JK28"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A045JK28"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL18"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplR"
+       },
+       {
+        "type": "ORF",
+        "value": "A4S10_00765"
+       },
+       {
+        "type": "ORF",
+        "value": "DKC2_0769"
+       },
+       {
+        "type": "ORF",
+        "value": "DSJ38_09245"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007679_00524"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027646_02859"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS094118_01135"
+       },
+       {
+        "type": "ORF",
+        "value": "J8J21_02335"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

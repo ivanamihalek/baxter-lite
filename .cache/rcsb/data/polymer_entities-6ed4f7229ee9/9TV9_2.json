@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9TV9_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin HigB-2",
+  "pdbx_mutation": "R25K A29H E30K M32A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 129
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q9KMA6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KMA6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": [
+    {
+     "value": "higB-2"
+    },
+    {
+     "value": "VC_A0468"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Toxin HigB-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "higB-2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_A0468"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

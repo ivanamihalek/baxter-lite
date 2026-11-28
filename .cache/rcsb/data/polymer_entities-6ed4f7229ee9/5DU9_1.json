@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "5DU9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "CDA peptide synthetase I",
+  "pdbx_mutation": "E17C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 450
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9Z4X6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9Z4X6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptomyces coelicolor (strain ATCC BAA-471 / A3(2) / M145)",
+   "ncbi_taxonomy_id": 100226,
+   "rcsb_gene_name": [
+    {
+     "value": "SCO3230"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "CDA peptide synthetase I"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdaPSI"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SCO3230"
+       },
+       {
+        "type": "ORF",
+        "value": "SCE63.03c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

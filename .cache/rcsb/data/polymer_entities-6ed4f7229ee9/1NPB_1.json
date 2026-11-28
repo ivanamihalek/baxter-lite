@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "1NPB_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "fosfomycin-resistance protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 141
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q56415"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q56415"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Serratia marcescens",
+   "ncbi_taxonomy_id": 615,
+   "rcsb_gene_name": [
+    {
+     "value": "TN2921"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glutathione transferase FosA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fosA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "fos"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

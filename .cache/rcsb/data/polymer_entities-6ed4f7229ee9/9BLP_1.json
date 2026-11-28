@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "9BLP_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Surface anchored protein",
+  "pdbx_mutation": "T450S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 156
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B1R775"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B1R775"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium perfringens B str. ATCC 3626",
+   "ncbi_taxonomy_id": 451754,
+   "rcsb_gene_name": [
+    {
+     "value": "AC1_0147"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

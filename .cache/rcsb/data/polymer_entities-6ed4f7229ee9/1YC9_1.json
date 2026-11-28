@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "1YC9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "multidrug resistance protein",
+  "pdbx_mutation": "E92C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 442
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KS51"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KS51"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae",
+   "ncbi_taxonomy_id": 666,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Multidrug resistance protein, putative"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_1409"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

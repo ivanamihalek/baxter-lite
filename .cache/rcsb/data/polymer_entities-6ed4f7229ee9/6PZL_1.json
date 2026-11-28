@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "6PZL_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Hemolysin",
+  "pdbx_mutation": "Q125A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 242
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P16466"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P16466"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Proteus mirabilis",
+   "ncbi_taxonomy_id": 584,
+   "rcsb_gene_name": [
+    {
+     "value": "hpmA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hemolysin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hpmA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "rcsb_id": "3LCV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Sisomicin-gentamicin resistance methylase Sgm",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 281
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q7M0R2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q7M0R2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Micromonospora zionensis",
+   "ncbi_taxonomy_id": 1879,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "16S rRNA (guanine(1405)-N(7))-methyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sgm"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "3I48_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-hemolysin",
+  "pdbx_mutation": "F310A, P311A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 317
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A7LAI8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A7LAI8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus RN4220",
+   "ncbi_taxonomy_id": 561307,
+   "rcsb_gene_name": [
+    {
+     "value": "hlb"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-hemolysin"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8YSO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Nucleotidyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 334
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A345ILN6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A345ILN6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Deinococcus wulumuqiensis",
+   "ncbi_taxonomy_id": 980427,
+   "rcsb_gene_name": [
+    {
+     "value": "DVJ83_15700"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cyclic GMP-AMP synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "DVJ83_15700"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

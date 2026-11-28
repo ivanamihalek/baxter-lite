@@ -1,0 +1,157 @@
+{
+ "rcsb_id": "1BCP",
+ "struct": {
+  "title": "BINARY COMPLEX OF PERTUSSIS TOXIN AND ATP"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "TOXIN",
+  "text": "TOXIN, ADP-RIBOSYLTRANSFERASE, TRANSFERASE, WHOOPING COUGH"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.7
+  ],
+  "deposited_polymer_entity_instance_count": 12
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "ATP",
+     "name": "ADENOSINE-5'-TRIPHOSPHATE"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1",
+      "D1",
+      "E1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A3",
+      "B2",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1",
+      "C1",
+      "D1",
+      "E1"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A3",
+      "B2",
+      "C1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "hexameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "5"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 99
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PERTUSSIS TOXIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 110
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PERTUSSIS TOXIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 199
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PERTUSSIS TOXIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 199
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PERTUSSIS TOXIN"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 235
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "PERTUSSIS TOXIN"
+   }
+  }
+ ]
+}

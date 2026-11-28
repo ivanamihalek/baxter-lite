@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5ZL5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DFA-IIIase C387A mutant",
+  "pdbx_mutation": "C387A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 445
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "B8HDZ1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "B8HDZ1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Arthrobacter chlorophenolicus A6",
+   "ncbi_taxonomy_id": 452863,
+   "rcsb_gene_name": [
+    {
+     "value": "Achl_2895"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Inulin fructotransferase (DFA-I-forming)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Achl_2895"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "5HNM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D-alanyl-D-alanine carboxypeptidase",
+  "pdbx_mutation": "E175A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 197
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q47746"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q47746"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus faecalis (strain ATCC 700802 / V583)",
+   "ncbi_taxonomy_id": 226185,
+   "rcsb_gene_name": [
+    {
+     "value": "vanYB"
+    },
+    {
+     "value": "EF_2297"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "D-alanyl-D-alanine carboxypeptidase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vanYB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "EF_2297"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

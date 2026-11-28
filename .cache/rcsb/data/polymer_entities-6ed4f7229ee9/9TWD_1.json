@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9TWD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Endoribonuclease EndoA",
+  "pdbx_mutation": "T48A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 117
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P96622"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P96622"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis subsp. subtilis str. 168",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "ndoA"
+    },
+    {
+     "value": "mazF"
+    },
+    {
+     "value": "ydcE"
+    },
+    {
+     "value": "BSU04660"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Endoribonuclease EndoA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ndoA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mazF"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ydcE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU04660"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

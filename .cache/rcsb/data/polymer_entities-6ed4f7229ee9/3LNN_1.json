@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3LNN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Membrane fusion protein (MFP) heavy metal cation efflux ZneB (CzcB-like)",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 359
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q1LCD7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q1LCD7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Cupriavidus metallidurans",
+   "ncbi_taxonomy_id": 266264,
+   "rcsb_gene_name": [
+    {
+     "value": "Rmet_5330"
+    },
+    {
+     "value": "ZneB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Membrane fusion protein (MFP-RND) heavy metal cation tricomponent efflux HmxB (CzcB-like)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "zneB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rmet_5330"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "rcsb_id": "9T0W_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Histidinol-phosphate aminotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 393
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WML7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WML7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "hisC"
+    },
+    {
+     "value": "hisC1"
+    },
+    {
+     "value": "Rv1600"
+    },
+    {
+     "value": "MTCY336.04c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Histidinol-phosphate aminotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hisC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "hisC1"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1600"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY336.04c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

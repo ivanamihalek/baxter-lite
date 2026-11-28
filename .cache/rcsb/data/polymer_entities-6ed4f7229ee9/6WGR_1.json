@@ -1,0 +1,77 @@
+{
+ "rcsb_id": "6WGR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 260
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P00807"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P00807"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "blaZ"
+    },
+    {
+     "value": "SAP015A_001"
+    },
+    {
+     "value": "SUA_0014"
+    },
+    {
+     "value": "SUC_0012"
+    },
+    {
+     "value": "SUD_0013p2"
+    },
+    {
+     "value": "SUI_0012p2"
+    },
+    {
+     "value": "SUJ_0013p2"
+    },
+    {
+     "value": "SUK_0013p2"
+    },
+    {
+     "value": "SUP_0013"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaZ"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

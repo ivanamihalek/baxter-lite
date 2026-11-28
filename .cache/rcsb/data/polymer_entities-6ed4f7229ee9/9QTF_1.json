@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9QTF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Deubiquitinase and deneddylase ChlaDub2",
+  "pdbx_mutation": "C256A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 242
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "F8L4W9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F8L4W9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Simkania negevensis Z",
+   "ncbi_taxonomy_id": 331113,
+   "rcsb_gene_name": [
+    {
+     "value": "cdu2"
+    },
+    {
+     "value": "SNE_A10940"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DeSUMOylase CE1"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cdu2"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SNE_A10940"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

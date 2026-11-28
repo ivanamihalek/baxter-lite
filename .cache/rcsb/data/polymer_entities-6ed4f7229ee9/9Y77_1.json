@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "9Y77_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA-directed RNA polymerase subunit alpha",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 368
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WGZ1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGZ1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "rpoA"
+    },
+    {
+     "value": "Rv3457c"
+    },
+    {
+     "value": "MTCY13E12.10c"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA-directed RNA polymerase subunit alpha"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpoA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3457c"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY13E12.10c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

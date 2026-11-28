@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4I9J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "1-phosphatidylinositol phosphodiesterase",
+  "pdbx_mutation": "N254Y, H258Y"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 310
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P45723"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P45723"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus",
+   "ncbi_taxonomy_id": 426430,
+   "rcsb_gene_name": [
+    {
+     "value": "plc"
+    },
+    {
+     "value": "NWMN_0041"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "1-phosphatidylinositol phosphodiesterase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "plc"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "NWMN_0041"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

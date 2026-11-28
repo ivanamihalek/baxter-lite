@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9TZS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "YD repeat-containing protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 132
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABF7PFU7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABF7PFU7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Micromonospora maris AB-18-032",
+   "ncbi_taxonomy_id": 263358,
+   "rcsb_gene_name": [
+    {
+     "value": "VAB18032_16470"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "YD repeat-containing protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VAB18032_16470"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

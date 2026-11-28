@@ -1,0 +1,71 @@
+{
+ "rcsb_id": "1S14_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Topoisomerase IV subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 194
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P20083"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P20083"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "PARE"
+    },
+    {
+     "value": "NFXD"
+    },
+    {
+     "value": "B3030"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA topoisomerase 4 subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parE"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "nfxD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b3030"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW2998"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

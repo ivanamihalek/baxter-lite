@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3KM5_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Lysine specific cysteine protease",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 180
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P59915"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P59915"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Porphyromonas gingivalis",
+   "ncbi_taxonomy_id": 242619,
+   "rcsb_gene_name": [
+    {
+     "value": "kgp"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Hemagglutinin A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hagA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PG_1837"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

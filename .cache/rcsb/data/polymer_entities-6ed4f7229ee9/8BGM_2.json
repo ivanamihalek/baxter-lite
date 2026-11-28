@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8BGM_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Toxin",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 491
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A5P3XKL3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A5P3XKL3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Paraclostridium bifermentans",
+   "ncbi_taxonomy_id": 1490,
+   "rcsb_gene_name": [
+    {
+     "value": "D4A35_18125"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Protein OrfX3"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "orfX3"
+       },
+       {
+        "type": "ORF",
+        "value": "D4A35_18125"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

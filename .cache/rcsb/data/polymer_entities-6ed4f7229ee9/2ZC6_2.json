@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2ZC6_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Penicillin-binding protein 1A",
+  "pdbx_mutation": "R545Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 390
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q04707"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q04707"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae",
+   "ncbi_taxonomy_id": 1313,
+   "rcsb_gene_name": [
+    {
+     "value": "pbp1a"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Penicillin-binding protein 1A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ponA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_0369"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

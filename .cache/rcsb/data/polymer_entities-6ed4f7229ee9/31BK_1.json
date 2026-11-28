@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "31BK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "IgA protease",
+  "pdbx_mutation": "H539A, E540A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 560
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9AES2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9AES2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thomasclavelia ramosa",
+   "ncbi_taxonomy_id": 1547,
+   "rcsb_gene_name": [
+    {
+     "value": "iga"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "IgA protease"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "iga"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

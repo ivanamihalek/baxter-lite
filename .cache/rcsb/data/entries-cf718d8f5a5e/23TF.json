@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "23TF",
+ "struct": {
+  "title": "The cap structure of F-pyocin"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "STRUCTURAL PROTEIN",
+  "text": "F-pyocin, cap protein, cryo-EM structure, STRUCTURAL PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.66
+  ],
+  "deposited_polymer_entity_instance_count": 12
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A6",
+      "B6"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "dodecameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 164
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Phage tail protein"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 167
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Phage neck terminator protein gp12-like domain-containing protein"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9CTD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "3-oxoacid CoA-transferase, A subunit",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 217
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A6LM40"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A6LM40"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Thermosipho melanesiensis",
+   "ncbi_taxonomy_id": 46541,
+   "rcsb_gene_name": [
+    {
+     "value": "Tmel_1136"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "3-oxoacid CoA-transferase, A subunit"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Tmel_1136"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

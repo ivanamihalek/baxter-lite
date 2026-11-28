@@ -1,0 +1,207 @@
+{
+ "rcsb_id": "6N6V_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "F110A/M221A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 242
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9L4P2"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9L4P2"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii",
+   "ncbi_taxonomy_id": 470,
+   "rcsb_gene_name": [
+    {
+     "value": "ari-1"
+    },
+    {
+     "value": "bla(OXA-23)"
+    },
+    {
+     "value": "bla-OXA-23"
+    },
+    {
+     "value": "bla_1"
+    },
+    {
+     "value": "bla_2"
+    },
+    {
+     "value": "bla_3"
+    },
+    {
+     "value": "blaOXA"
+    },
+    {
+     "value": "blaOXA-23"
+    },
+    {
+     "value": "blaOXA23"
+    },
+    {
+     "value": "OXA-23"
+    },
+    {
+     "value": "oxa23"
+    },
+    {
+     "value": "A7M90_19440"
+    },
+    {
+     "value": "AB719_18095"
+    },
+    {
+     "value": "ABUW_0563"
+    },
+    {
+     "value": "AZE33_05050"
+    },
+    {
+     "value": "AZE33_05100"
+    },
+    {
+     "value": "AZE33_05150"
+    },
+    {
+     "value": "AZE33_05250"
+    },
+    {
+     "value": "C7G90_19950"
+    },
+    {
+     "value": "CAS83_19595"
+    },
+    {
+     "value": "CBE85_20255"
+    },
+    {
+     "value": "CBI29_04474"
+    },
+    {
+     "value": "CEJ63_03230"
+    },
+    {
+     "value": "DV997_16620"
+    },
+    {
+     "value": "DVA79_19285"
+    },
+    {
+     "value": "IX87_16825"
+    },
+    {
+     "value": "IX87_21860"
+    },
+    {
+     "value": "LV38_03424"
+    },
+    {
+     "value": "NG19_0098"
+    },
+    {
+     "value": "SAMEA104305208_04008"
+    },
+    {
+     "value": "SAMEA104305229_06308"
+    },
+    {
+     "value": "SAMEA104305235_03908"
+    },
+    {
+     "value": "SAMEA104305242_04084"
+    },
+    {
+     "value": "SAMEA104305268_03570"
+    },
+    {
+     "value": "SAMEA104305271_04290"
+    },
+    {
+     "value": "SAMEA104305299_06196"
+    },
+    {
+     "value": "SAMEA104305318_04148"
+    },
+    {
+     "value": "SAMEA104305320_04271"
+    },
+    {
+     "value": "SAMEA104305325_04185"
+    },
+    {
+     "value": "SAMEA104305341_03854"
+    },
+    {
+     "value": "SAMEA104305343_03919"
+    },
+    {
+     "value": "SAMEA104305351_03822"
+    },
+    {
+     "value": "SAMEA104305385_00775"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase OXA-23"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "OXA-23"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ari-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla-OXA-23"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla_3"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-23"
+       },
+       {
+        "type": "ORF",
+        "value": "ABUW_0563"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3V4E_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Galactoside O-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 202
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5HCZ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5HCZ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus",
+   "ncbi_taxonomy_id": 93062,
+   "rcsb_gene_name": [
+    {
+     "value": "SACOL2570"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Putative acetyltransferase SACOL2570"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL2570"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

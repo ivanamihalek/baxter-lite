@@ -1,0 +1,33 @@
+# VPR (virulence, pathogenicity, drug resistance) themes for pass A of scripts/01_find_candidates.py.
+#
+# Each theme becomes one full-text phrase query plus one annotation-name query (GO, InterPro, Pfam names
+# on the polymer entity). Add or remove phrases freely; no code change is needed.
+# `--theme` on the command line replaces this list for a single run.
+
+themes:
+  - antibiotic resistance
+  - drug resistance
+  - resistance mutation
+  - beta-lactamase
+  - carbapenemase
+  - penicillin-binding protein
+  - efflux pump
+  - multidrug resistance
+  - aminoglycoside
+  - chloramphenicol acetyltransferase
+  - vancomycin
+  - rifampicin
+  - gyrase
+  - topoisomerase IV
+  - fluoroquinolone
+  - trimethoprim
+  - isoniazid
+  - virulence factor
+  - toxin
+  - adhesin
+
+# Annotation types searched for the theme phrases (rcsb_polymer_entity_annotation.type).
+annotation_types: [GO, InterPro, Pfam]
+
+# Words that, in the title or keywords, bias a second query per theme towards entries describing a mutant.
+mutation_words: [mutant, mutants, mutation, mutations, variant, variants, substitution]

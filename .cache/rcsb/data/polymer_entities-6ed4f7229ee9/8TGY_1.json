@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "8TGY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multidrug resistance protein, SMR family",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 105
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0ABS1TD49"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0ABS1TD49"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridia bacterium",
+   "ncbi_taxonomy_id": 2044939,
+   "rcsb_gene_name": [
+    {
+     "value": "HMPREF1982_00479"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Quaternary ammonium compound efflux SMR transporter SugE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "sugE"
+       },
+       {
+        "type": "ORF",
+        "value": "JK636_16290"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

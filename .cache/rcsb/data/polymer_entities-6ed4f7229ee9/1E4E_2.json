@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "1E4E_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "VANCOMYCIN/TEICOPLANIN A-TYPE RESISTANCE PROTEIN VANA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 343
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P25051"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P25051"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "ENTEROCOCCUS FAECIUM",
+   "ncbi_taxonomy_id": 1352,
+   "rcsb_gene_name": [
+    {
+     "value": "VANA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Vancomycin/teicoplanin A-type resistance protein VanA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vanA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

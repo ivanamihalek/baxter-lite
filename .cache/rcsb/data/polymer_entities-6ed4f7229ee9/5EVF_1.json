@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5EVF_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Francisella virulence factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 105
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0Q625"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0Q625"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Francisella novicida",
+   "ncbi_taxonomy_id": 264,
+   "rcsb_gene_name": [
+    {
+     "value": "ACX55_1794"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "FTN_0802"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

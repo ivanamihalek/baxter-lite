@@ -1,0 +1,109 @@
+{
+ "rcsb_id": "8JI9_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Uncharacterized protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 127
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A081LSX6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A081LSX6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "hypothetical protein"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "hypothetical protein"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "orf64"
+       },
+       {
+        "type": "ORF",
+        "value": "B5L96_15465"
+       },
+       {
+        "type": "ORF",
+        "value": "BANRA_05295"
+       },
+       {
+        "type": "ORF",
+        "value": "BL124_00001475"
+       },
+       {
+        "type": "ORF",
+        "value": "DM078_28600"
+       },
+       {
+        "type": "ORF",
+        "value": "EAO17_28465"
+       },
+       {
+        "type": "ORF",
+        "value": "JMZ77_28125"
+       },
+       {
+        "type": "ORF",
+        "value": "LS45_23785"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13443_07268"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC9140_00051"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3499874_05231"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3499901_04724"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3649591_05445"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA3720909_05359"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

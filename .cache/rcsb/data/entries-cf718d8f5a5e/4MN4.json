@@ -1,0 +1,63 @@
+{
+ "rcsb_id": "4MN4",
+ "struct": {
+  "title": "Structural Basis for the MukB-topoisomerase IV Interaction"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "ISOMERASE/CELL CYCLE",
+  "text": "beta-pinwheel, chromosome partitioning, ISOMERASE-CELL CYCLE complex"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.3
+  ],
+  "deposited_polymer_entity_instance_count": 4
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B2"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "tetrameric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 163
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Chromosome partition protein MukB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 259
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "DNA topoisomerase 4 subunit A"
+   }
+  }
+ ]
+}

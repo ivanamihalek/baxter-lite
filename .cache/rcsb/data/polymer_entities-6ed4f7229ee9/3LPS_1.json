@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "3LPS_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Topoisomerase IV subunit B",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 408
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q5GYJ8"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q5GYJ8"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Xanthomonas oryzae pv. oryzae",
+   "ncbi_taxonomy_id": 291331,
+   "rcsb_gene_name": [
+    {
+     "value": "parE"
+    },
+    {
+     "value": "XOO2969"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA topoisomerase 4 subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "parE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "XOO2969"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

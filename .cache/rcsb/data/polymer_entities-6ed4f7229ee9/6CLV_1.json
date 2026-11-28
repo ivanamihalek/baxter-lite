@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6CLV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydropteroate synthase",
+  "pdbx_mutation": "F17L, E208K"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 291
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O05701"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O05701"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "folP"
+    },
+    {
+     "value": "dpsA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydropteroate synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "folP"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dpsA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

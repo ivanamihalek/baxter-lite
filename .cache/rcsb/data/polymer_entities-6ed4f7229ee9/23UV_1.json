@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "23UV_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Type 2 topoisomerase subunit B",
+  "pdbx_mutation": "E48A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 397
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O67137"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O67137"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Aquifex aeolicus VF5",
+   "ncbi_taxonomy_id": 224324,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrB"
+    },
+    {
+     "value": "aq_1026"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Type 2 topoisomerase subunit B"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "aq_1026"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

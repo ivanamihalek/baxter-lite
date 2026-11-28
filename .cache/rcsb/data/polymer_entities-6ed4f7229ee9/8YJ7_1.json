@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "8YJ7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Iron ABC transporter substrate-binding lipoprotein MtsA",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 279
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P0A4G4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0A4G4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pyogenes",
+   "ncbi_taxonomy_id": 1314,
+   "rcsb_gene_name": [
+    {
+     "value": "mtsA"
+    },
+    {
+     "value": "SPy_0453"
+    },
+    {
+     "value": "M5005_Spy0368"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Iron ABC transporter substrate-binding lipoprotein MtsA"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mtsA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SPy_0453"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "M5005_Spy0368"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

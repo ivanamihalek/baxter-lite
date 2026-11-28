@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4OQH_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Extended spectrum beta-lactamase TEM-63",
+  "pdbx_mutation": "R164S, A42G, N52A, I84V, R120G, M182T, L201A, T265M"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9AGJ5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9AGJ5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "blaTEM-63"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaTEM-63"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "rcsb_id": "25MD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PAAR motif protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 157
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A5K6CTG0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A5K6CTG0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Acinetobacter baumannii AB307-0294",
+   "ncbi_taxonomy_id": 557600,
+   "rcsb_gene_name": [
+    {
+     "value": "ABBFA_02488"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

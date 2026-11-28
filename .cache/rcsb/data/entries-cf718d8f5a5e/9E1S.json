@@ -1,0 +1,451 @@
+{
+ "rcsb_id": "9E1S",
+ "struct": {
+  "title": "Cryo-EM structure of the ribosome-tunnel occluding hibernation factor bound to the Mycobacterium tuberculosis C- 50S ribosomal subunit"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "RIBOSOME",
+  "text": "hibernating ribosome, Mycobacterium tuberculosis, nascent peptide exit tunnel, 50S, hibernation factor, TRANSLATION, RIBOSOME"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.39
+  ],
+  "deposited_polymer_entity_instance_count": 32
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G1",
+      "H1",
+      "I1",
+      "J1",
+      "K1",
+      "L1",
+      "M1",
+      "N1",
+      "O1",
+      "P1",
+      "Q1",
+      "R1",
+      "S1",
+      "T1",
+      "U1",
+      "V1",
+      "W1",
+      "X1",
+      "Y1",
+      "Z1",
+      "a1",
+      "b1",
+      "c1",
+      "d1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "32-meric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 24
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein bL37"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "14"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 152
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L9"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "9"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 280
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L2"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "8"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "RNA",
+    "rcsb_sample_sequence_length": 115
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "5S ribosomal RNA"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "7"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 37
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein bL36"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "6"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 64
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L35"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "5"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 47
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein bL34"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 57
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L32"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "32"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 105
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein uL24"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "31"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 78
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein bL28-c minus"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "30"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 54
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein bL33-c minus"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 62
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Ribosomal tunnel occlusion factor-RTOF"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "29"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 65
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L30"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "28"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 77
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L29"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "27"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 86
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L27"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "26"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 215
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L25"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "25"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 100
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L23"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "24"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 197
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L22"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "23"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 104
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Large ribosomal subunit protein bL21"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "22"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 129
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L20"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "21"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 113
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L19"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "20"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 122
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L18"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "RNA",
+    "rcsb_sample_sequence_length": 3138
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "23S ribosomal RNA"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "19"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 180
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L17"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "18"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 138
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L16"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "17"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 146
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L15"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "16"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 122
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Large ribosomal subunit protein uL14"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "15"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 195
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L13"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "13"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 179
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L6"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "12"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 187
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L5"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "11"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 223
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L4"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "10"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 217
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "50S ribosomal protein L3"
+   }
+  }
+ ]
+}

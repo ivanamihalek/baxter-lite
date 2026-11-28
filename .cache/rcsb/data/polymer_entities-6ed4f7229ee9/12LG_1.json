@@ -1,0 +1,72 @@
+{
+ "rcsb_id": "12LG_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Inosine-5'-monophosphate dehydrogenase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 422
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P65168"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P65168"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "guaB"
+    },
+    {
+     "value": "BQ2027_MB3445C"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "guaB"
+    },
+    {
+     "value": "BQ2027_MB3445C"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Inosine-5'-monophosphate dehydrogenase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "guaB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BQ2027_MB3445C"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

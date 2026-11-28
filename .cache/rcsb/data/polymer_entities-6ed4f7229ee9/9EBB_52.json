@@ -1,0 +1,109 @@
+{
+ "rcsb_id": "9EBB_52",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Small ribosomal subunit protein uS14",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 101
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "52",
+  "uniprot_ids": [
+   "A0A045JJ13"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A045JJ13"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Small ribosomal subunit protein uS14"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rpsN2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "rpsN"
+       },
+       {
+        "type": "ORF",
+        "value": "A4S10_02169"
+       },
+       {
+        "type": "ORF",
+        "value": "DKC2_2179"
+       },
+       {
+        "type": "ORF",
+        "value": "DSJ38_06635"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007661_00965"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007679_01350"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007681_01525"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007703_05178"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007720_04235"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS007741_02982"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027646_03506"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027659_03255"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS027661_02945"
+       },
+       {
+        "type": "ORF",
+        "value": "ERS094118_03358"
+       },
+       {
+        "type": "ORF",
+        "value": "J8J21_16825"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

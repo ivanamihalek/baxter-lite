@@ -1,0 +1,73 @@
+{
+ "rcsb_id": "4MUT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "D,D-dipeptidase/D,D-carboxypeptidase",
+  "pdbx_mutation": "D59S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 211
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9JN36"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9JN36"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Enterococcus gallinarum",
+   "ncbi_taxonomy_id": 1353,
+   "rcsb_gene_name": [
+    {
+     "value": "vanXYc"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional D-Ala-D-Ala dipeptidase and D-Ala-D-Ala carboxypeptidase VanXYC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "vanXYC"
+       },
+       {
+        "type": "ORF",
+        "value": "EGM181_06555"
+       },
+       {
+        "type": "ORF",
+        "value": "GTI89_02115"
+       },
+       {
+        "type": "ORF",
+        "value": "HZY99_04425"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC12360_01404"
+       },
+       {
+        "type": "ORF",
+        "value": "P7E30_05555"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

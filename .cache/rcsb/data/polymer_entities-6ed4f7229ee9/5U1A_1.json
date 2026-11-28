@@ -1,0 +1,119 @@
+{
+ "rcsb_id": "5U1A_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ferritin,MtrE protein chimera",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 182
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P52093",
+   "Q51006"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P52093"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q51006"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 210,
+   "rcsb_gene_name": [
+    {
+     "value": "AM498_04815"
+    },
+    {
+     "value": "HPY173_00920"
+    },
+    {
+     "value": "HPY207_01135"
+    },
+    {
+     "value": "OA23_03490"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Neisseria gonorrhoeae",
+   "ncbi_taxonomy_id": 485,
+   "rcsb_gene_name": [
+    {
+     "value": "mtrE"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Helicobacter pylori",
+   "ncbi_taxonomy_id": 210,
+   "rcsb_gene_name": [
+    {
+     "value": "AM498_04815"
+    },
+    {
+     "value": "HPY173_00920"
+    },
+    {
+     "value": "HPY207_01135"
+    },
+    {
+     "value": "OA23_03490"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bacterial non-heme ferritin"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ftnA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "pfr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HP_0653"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "MtrE protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mtrE"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

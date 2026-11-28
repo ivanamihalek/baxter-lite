@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6W5F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "BSU-2delta mutant",
+  "pdbx_mutation": "RLT deletion"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P54427"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P54427"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "ybxI"
+    },
+    {
+     "value": "ybdS"
+    },
+    {
+     "value": "BSU02090"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable beta-lactamase YbxI"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ybxI"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ybdS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU02090"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

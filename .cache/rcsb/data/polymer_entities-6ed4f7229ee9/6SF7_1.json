@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6SF7_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Serine protease SplF",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 205
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FFT4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FFT4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus USA300",
+   "ncbi_taxonomy_id": 367830,
+   "rcsb_gene_name": [
+    {
+     "value": "splF"
+    },
+    {
+     "value": "SAUSA300_1753"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Serine protease SplF"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "splF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAUSA300_1753"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

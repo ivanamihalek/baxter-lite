@@ -1,0 +1,61 @@
+{
+ "rcsb_id": "3IX9_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrofolate reductase",
+  "pdbx_mutation": "E54G, I63T, Q91S, L100V, E133A, A149T"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 190
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q54801"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q54801"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus pneumoniae",
+   "ncbi_taxonomy_id": 1313,
+   "rcsb_gene_name": [
+    {
+     "value": "dfr"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrofolate reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dhfR"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dfr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SP_1571"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

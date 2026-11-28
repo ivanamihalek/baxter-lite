@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "3MAE_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "2-oxoisovalerate dehydrogenase E2 component, dihydrolipoamide acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 256
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3GG64"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3GG64"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Listeria monocytogenes",
+   "ncbi_taxonomy_id": 265669,
+   "rcsb_gene_name": [
+    {
+     "value": "LMOf2365_1391"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "LMRG_00824"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9SVN_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Dihydrofolate reductase",
+  "pdbx_mutation": "I99L"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 169
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0AAW9D207"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0AAW9D207"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia thailandensis",
+   "ncbi_taxonomy_id": 57975,
+   "rcsb_gene_name": [
+    {
+     "value": "C7S16_1590"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Dihydrofolate reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "C7S16_1590"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

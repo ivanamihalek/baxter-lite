@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "5CEG_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Plasmid stabilization system",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 117
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "F7YBW7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "F7YBW7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mesorhizobium opportunistum (strain LMG 24607 / HAMBI 3007 / WSM2075)",
+   "ncbi_taxonomy_id": 536019,
+   "rcsb_gene_name": [
+    {
+     "value": "Mesop_5598"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Plasmid stabilization system"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Mesop_5598"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

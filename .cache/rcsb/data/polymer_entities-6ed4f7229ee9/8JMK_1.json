@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8JMK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "SpoOJ regulator (Soj)",
+  "pdbx_mutation": "D41A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O25759"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O25759"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Helicobacter pylori 26695",
+   "ncbi_taxonomy_id": 85962,
+   "rcsb_gene_name": [
+    {
+     "value": "HP_1139"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "SpoOJ regulator (Soj)"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "HP_1139"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "rcsb_id": "3DSN",
+ "struct": {
+  "title": "Crystal structure of the complex of the Caf1M chaperone with the mini-fiber of two Caf1 subunits (Caf1:Caf1), carrying the Thr7Phe mutation in the Gd donor strand"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "CHAPERONE",
+  "text": "CHAPERONE, FIMBRIAL SUBUNIT, FIMBRIAE, DONOR STRAND COMPLEMENTATION, PROTEIN-PROTEIN COMPLEX, BETA BARREL, Immunoglobulin domain, Periplasm, Plasmid, Capsule, Secreted"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.2
+  ],
+  "deposited_polymer_entity_instance_count": 6
+ },
+ "nonpolymer_entities": null,
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  },
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A2",
+      "B1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "trimeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 149
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "F1 capsule antigen"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 235
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Chaperone protein caf1M"
+   }
+  }
+ ]
+}

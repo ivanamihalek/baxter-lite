@@ -1,0 +1,65 @@
+{
+ "rcsb_id": "1XVU_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Crotonobetainyl-CoA:carnitine CoA-transferase",
+  "pdbx_mutation": "D169A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 408
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P31572"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P31572"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "caiB"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "L-carnitine CoA-transferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "caiB"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yaaN"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0038"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0037"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

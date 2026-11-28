@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9FW3_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Mycobactin import ATP-binding/permease protein IrtB",
+  "pdbx_mutation": "E493Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 586
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "G7CBF6"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "G7CBF6"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycolicibacterium thermoresistibile ATCC 19527",
+   "ncbi_taxonomy_id": 1078020,
+   "rcsb_gene_name": [
+    {
+     "value": "irtB"
+    },
+    {
+     "value": "KEK_01490"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Mycobactin import ATP-binding/permease protein IrtB"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "irtB"
+       },
+       {
+        "type": "ORF",
+        "value": "KEK_01490"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

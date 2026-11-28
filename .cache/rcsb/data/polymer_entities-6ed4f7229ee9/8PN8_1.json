@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "8PN8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Propionyl-CoA carboxylase beta chain",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 510
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C5AP75"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C5AP75"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Methylorubrum extorquens AM1",
+   "ncbi_taxonomy_id": 272630,
+   "rcsb_gene_name": [
+    {
+     "value": "pccB"
+    },
+    {
+     "value": "MexAM1_META1p0172"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Propionyl-CoA carboxylase beta chain"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pccB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "MexAM1_META1p0172"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "rcsb_id": "6HR9",
+ "struct": {
+  "title": "Nitrocefin acylation of both catalytic serines of the Y409 mutant of penicillin-binding protein 3 from P. aeruginosa"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "PENICILLIN-BINDING PROTEIN",
+  "text": "penicillin-binding protein, peptidoglycan, HYDROLASE"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   1.99
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "NEF",
+     "name": "Nitrocefin - open form"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 535
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Peptidoglycan D,D-transpeptidase FtsI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "rcsb_id": "20YY_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Multidrug efflux RND transporter periplasmic adaptor subunit MexJ",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 347
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "A0A643ENN9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A643ENN9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "mexJ"
+    },
+    {
+     "value": "F7R07_07310"
+    }
+   ]
+  }
+ ],
+ "uniprots": null
+}

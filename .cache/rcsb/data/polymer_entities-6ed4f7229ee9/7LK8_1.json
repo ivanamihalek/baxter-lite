@@ -1,0 +1,177 @@
+{
+ "rcsb_id": "7LK8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase",
+  "pdbx_mutation": "T215P"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 260
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9F663"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9F663"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella pneumoniae",
+   "ncbi_taxonomy_id": 573,
+   "rcsb_gene_name": [
+    {
+     "value": "KPC-2"
+    },
+    {
+     "value": "bla"
+    },
+    {
+     "value": "bla_1"
+    },
+    {
+     "value": "bla_4"
+    },
+    {
+     "value": "blaKPC"
+    },
+    {
+     "value": "blaKPC-2"
+    },
+    {
+     "value": "kpc2"
+    },
+    {
+     "value": "B4U25_43300"
+    },
+    {
+     "value": "BANRA_05566"
+    },
+    {
+     "value": "C2U49_28140"
+    },
+    {
+     "value": "C3F39_16210"
+    },
+    {
+     "value": "C3F39_28515"
+    },
+    {
+     "value": "C3F39_28975"
+    },
+    {
+     "value": "C4Y50_021815"
+    },
+    {
+     "value": "CK508_026140"
+    },
+    {
+     "value": "DM059_13800"
+    },
+    {
+     "value": "DM060_30440"
+    },
+    {
+     "value": "DM078_27040"
+    },
+    {
+     "value": "DN589_26110"
+    },
+    {
+     "value": "EAO17_31575"
+    },
+    {
+     "value": "FKC87_27985"
+    },
+    {
+     "value": "GF489_24625"
+    },
+    {
+     "value": "GS419_28405"
+    },
+    {
+     "value": "IPF_358"
+    },
+    {
+     "value": "KP64477d_00006"
+    },
+    {
+     "value": "KPC_069"
+    },
+    {
+     "value": "p628KPC_020"
+    },
+    {
+     "value": "pCRE79_15"
+    },
+    {
+     "value": "pCT-KPC_129"
+    },
+    {
+     "value": "pFOS18_014"
+    },
+    {
+     "value": "pkp469IL_0095"
+    },
+    {
+     "value": "pkp53il_00095"
+    },
+    {
+     "value": "SAMEA3649709_04840"
+    },
+    {
+     "value": "SAMEA3649772_05181"
+    },
+    {
+     "value": "UC330_005"
+    },
+    {
+     "value": "UC332_005"
+    },
+    {
+     "value": "UC334_005"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Carbapenem-hydrolyzing beta-lactamase KPC-2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "KPC-2"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "bla"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "KPC-1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "kpc1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4U0M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cyclic AMP-GMP synthase",
+  "pdbx_mutation": "D193N"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 427
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q9KVG7"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q9KVG7"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Vibrio cholerae El Tor N16961",
+   "ncbi_taxonomy_id": 243277,
+   "rcsb_gene_name": [
+    {
+     "value": "dncV"
+    },
+    {
+     "value": "VC_0179"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Cyclic GMP-AMP synthase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "dncV"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "VC_0179"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

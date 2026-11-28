@@ -1,0 +1,79 @@
+{
+ "rcsb_id": "9IXR_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-lactamase OXA-10",
+  "pdbx_mutation": "A124T"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 248
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q6QJ55"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q6QJ55"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "bla"
+    },
+    {
+     "value": "oxa10"
+    },
+    {
+     "value": "pse2"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "blaoxa-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "blaOXA-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "OXA-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa-10"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "oxa10"
+       },
+       {
+        "type": "ORF",
+        "value": "GUL26_37150"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

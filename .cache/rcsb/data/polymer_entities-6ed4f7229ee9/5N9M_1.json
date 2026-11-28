@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "5N9M_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Cobyric acid synthase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 243
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H2WZ38"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H2WZ38"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus COL",
+   "ncbi_taxonomy_id": 93062,
+   "rcsb_gene_name": [
+    {
+     "value": "SACOL1950"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Lipid II isoglutaminyl synthase (glutamine-hydrolyzing) subunit GatD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gatD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SACOL1950"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

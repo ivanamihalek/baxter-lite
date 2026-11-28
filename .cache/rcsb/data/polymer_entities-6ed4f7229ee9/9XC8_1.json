@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "9XC8_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Chloramphenicol O-acetyltransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 220
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "R9HWB4"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "R9HWB4"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacteroides uniformis dnLKV2",
+   "ncbi_taxonomy_id": 1235787,
+   "rcsb_gene_name": [
+    {
+     "value": "C801_01421"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Chloramphenicol O-acetyltransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORF",
+        "value": "C801_01421"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

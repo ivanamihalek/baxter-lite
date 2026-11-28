@@ -1,0 +1,80 @@
+{
+ "rcsb_id": "5WLY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "UDP-2,3-diacylglucosamine hydrolase",
+  "pdbx_mutation": "F141H, L142S, L146S, F147H, E14A, E15A, K161T, E162A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 248
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P43341"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P43341"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": [
+    {
+     "value": "lpxH"
+    },
+    {
+     "value": "AUQ13_20415"
+    },
+    {
+     "value": "BK337_17315"
+    },
+    {
+     "value": "BUE81_23120"
+    },
+    {
+     "value": "EC3234A_5c00260"
+    },
+    {
+     "value": "PGD_02789"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "UDP-2,3-diacylglucosamine hydrolase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lpxH"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "ybbF"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0524"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0513"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "25IO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable O-antigen/lipopolysaccharide transport integral membrane protein ABC transporter RfbD",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 280
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P72049"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P72049"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "rfbD"
+    },
+    {
+     "value": "Rv3783"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable O-antigen/lipopolysaccharide transport integral membrane protein ABC transporter RfbD"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rfbD"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3783"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

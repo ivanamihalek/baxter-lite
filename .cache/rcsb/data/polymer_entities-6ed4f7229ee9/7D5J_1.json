@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "7D5J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "PenA Beta-lactamase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 302
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "A0A0H3KN52"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "A0A0H3KN52"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Burkholderia multivorans (strain ATCC 17616 / 249)",
+   "ncbi_taxonomy_id": 395019,
+   "rcsb_gene_name": [
+    {
+     "value": "PenA1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ampC"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BMULJ_04828"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "rcsb_id": "8YRM_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Iota toxin component Ib",
+  "pdbx_mutation": "F454S"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 528
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q46221"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q46221"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Clostridium perfringens",
+   "ncbi_taxonomy_id": 1502,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Iota toxin component Ib"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

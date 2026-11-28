@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "25IO_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Probable O-antigen/lipopolysaccharide transport ATP-binding protein ABC transporter RfbE",
+  "pdbx_mutation": "E183Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 273
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "P72047"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P72047"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis H37Rv",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": [
+    {
+     "value": "rfbE"
+    },
+    {
+     "value": "Rv3781"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Probable O-antigen/lipopolysaccharide transport ATP-binding protein ABC transporter RfbE"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rfbE"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3781"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

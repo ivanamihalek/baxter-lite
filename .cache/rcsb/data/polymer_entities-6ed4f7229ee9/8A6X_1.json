@@ -1,0 +1,91 @@
+{
+ "rcsb_id": "8A6X_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Putative Sensory box protein,Sensor protein FixL",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 388
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P23222",
+   "Q88JB0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P23222"
+   },
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q88JB0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas putida KT2440",
+   "ncbi_taxonomy_id": 160488,
+   "rcsb_gene_name": [
+    {
+     "value": "PP_2739"
+    }
+   ]
+  },
+  {
+   "scientific_name": "Bradyrhizobium diazoefficiens USDA 110",
+   "ncbi_taxonomy_id": 224911,
+   "rcsb_gene_name": [
+    {
+     "value": "fixL"
+    },
+    {
+     "value": "bll2760"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensor protein FixL"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "fixL"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "bll2760"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Sensory box protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PP_2739"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "rcsb_id": "5HDQ_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ABC transporter substrate-binding protein",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 292
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "W8TNQ9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "W8TNQ9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "psaA"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "ABC superfamily ATP binding cassette transporter, binding protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "mntC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "psaA"
+       },
+       {
+        "type": "ORF",
+        "value": "ACR79_11260"
+       },
+       {
+        "type": "ORF",
+        "value": "AS572_02700"
+       },
+       {
+        "type": "ORF",
+        "value": "CNH36_03520"
+       },
+       {
+        "type": "ORF",
+        "value": "CV021_15465"
+       },
+       {
+        "type": "ORF",
+        "value": "DQU50_07775"
+       },
+       {
+        "type": "ORF",
+        "value": "EIG94_07355"
+       },
+       {
+        "type": "ORF",
+        "value": "EIH03_15120"
+       },
+       {
+        "type": "ORF",
+        "value": "EP54_03835"
+       },
+       {
+        "type": "ORF",
+        "value": "EQ90_11450"
+       },
+       {
+        "type": "ORF",
+        "value": "G0Z31_00845"
+       },
+       {
+        "type": "ORF",
+        "value": "G6Y24_16325"
+       },
+       {
+        "type": "ORF",
+        "value": "GAY54_11235"
+       },
+       {
+        "type": "ORF",
+        "value": "GF599_08000"
+       },
+       {
+        "type": "ORF",
+        "value": "GO814_04000"
+       },
+       {
+        "type": "ORF",
+        "value": "GO942_08990"
+       },
+       {
+        "type": "ORF",
+        "value": "GQX37_15300"
+       },
+       {
+        "type": "ORF",
+        "value": "GQX52_11395"
+       },
+       {
+        "type": "ORF",
+        "value": "GZ130_07840"
+       },
+       {
+        "type": "ORF",
+        "value": "HH313_000628"
+       },
+       {
+        "type": "ORF",
+        "value": "LB359_00540"
+       },
+       {
+        "type": "ORF",
+        "value": "M1K003_1051"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC10702_01091"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC13131_00945"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC6133_00744"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC7972_01293"
+       },
+       {
+        "type": "ORF",
+        "value": "NCTC8317_00618"
+       },
+       {
+        "type": "ORF",
+        "value": "QU38_10175"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029512_01306"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1029528_00732"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA1531725_01267"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078260_00947"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2078588_00685"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2080344_00921"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA2081063_00715"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4008575_00466"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA4552975_01188"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70146418_00845"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70153168_02393"
+       },
+       {
+        "type": "ORF",
+        "value": "SAMEA70245418_01636"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

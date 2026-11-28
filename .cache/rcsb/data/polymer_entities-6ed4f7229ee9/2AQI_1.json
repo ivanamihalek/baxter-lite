@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "2AQI_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Enoyl-[acyl-carrier-protein] reductase [NADH]",
+  "pdbx_mutation": "I47T"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 269
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WGR1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGR1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Enoyl-[acyl-carrier-protein] reductase [NADH]"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "inhA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv1484"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY277.05"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

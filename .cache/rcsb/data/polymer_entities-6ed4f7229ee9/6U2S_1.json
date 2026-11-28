@@ -1,0 +1,84 @@
+{
+ "rcsb_id": "6U2S_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bi-component leukocidin LukED subunit D",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 301
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q2FXB1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FXB1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "lukNF"
+    },
+    {
+     "value": "lukD"
+    },
+    {
+     "value": "BTN44_02870"
+    },
+    {
+     "value": "EP54_14125"
+    },
+    {
+     "value": "EQ90_10595"
+    },
+    {
+     "value": "ER624_13605"
+    },
+    {
+     "value": "HMPREF3211_01500"
+    },
+    {
+     "value": "NCTC10654_01892"
+    },
+    {
+     "value": "NCTC13131_06007"
+    },
+    {
+     "value": "RK64_09800"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Leucotoxin LukDv"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lukDv"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_01954"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

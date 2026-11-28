@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "4H0F_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Laminin-binding surface protein",
+  "pdbx_mutation": "delta(G123-L138)"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 264
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q8DZ80"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q8DZ80"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptococcus agalactiae",
+   "ncbi_taxonomy_id": 208435,
+   "rcsb_gene_name": [
+    {
+     "value": "lmb"
+    },
+    {
+     "value": "SAG1234"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Laminin-binding surface protein"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "lmb"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAG1234"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

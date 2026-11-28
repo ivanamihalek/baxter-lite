@@ -1,0 +1,44 @@
+{
+ "rcsb_id": "3BFD_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Class A beta-lactamase Sed1",
+  "pdbx_mutation": "G238C"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 263
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q93PQ0"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q93PQ0"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Citrobacter sedlakii",
+   "ncbi_taxonomy_id": 67826,
+   "rcsb_gene_name": [
+    {
+     "value": "bla-SED-1"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Beta-lactamase"
+    },
+    "gene": null
+   }
+  }
+ ]
+}

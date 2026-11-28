@@ -1,0 +1,1262 @@
+[
+  {
+    "pdb_id": "5F83",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/5F83",
+    "title": "Imipenem complex of the GES-5 C69G mutant",
+    "keywords": "antibiotic resistance, hydrolase, carbapenemase, imipenem, mutant, HYDROLASE-ANTIBIOTIC complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.38,
+    "organism": "Pseudomonas aeruginosa",
+    "taxon_id": 287,
+    "gene": "blaGES-5",
+    "protein_name": "beta-lactamase",
+    "uniprot": "Q0Z8S4",
+    "target_length": 268,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 268,
+        "description": "Beta-lactamase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "IM2"
+    ],
+    "ligand_ids": [
+      "IM2"
+    ],
+    "ligands_of_interest": [
+      "IM2"
+    ],
+    "known_mutation": true,
+    "mutation": "C69G",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase"
+    ],
+    "vpr_themes_confirmed": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase"
+    ],
+    "search_pass": "A",
+    "score": 8.5,
+    "reasons": [
+      "+3.50 VPR theme: antibiotic resistance, beta-lactamase, carbapenemase",
+      "+3.00 described mutation (pdbx_mutation): C69G",
+      "+1.00 ligand: IM2",
+      "+0.50 wwPDB ligand of interest: IM2",
+      "+0.50 resolution 1.38 A"
+    ],
+    "other_entries": []
+  },
+  {
+    "pdb_id": "6N6U",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/6N6U",
+    "title": "OXA-23 mutant F110A/M221A low pH form imipenem complex",
+    "keywords": "carbapenemase, antibiotic resistance, mutant, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.55,
+    "organism": "Acinetobacter baumannii",
+    "taxon_id": 470,
+    "gene": "OXA-23",
+    "protein_name": "Beta-lactamase OXA-23",
+    "uniprot": "Q9L4P2",
+    "target_length": 243,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 243,
+        "description": "Beta-lactamase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "ID1"
+    ],
+    "ligand_ids": [
+      "ID1"
+    ],
+    "ligands_of_interest": [
+      "ID1"
+    ],
+    "known_mutation": true,
+    "mutation": "F110A/M221A",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase",
+      "penicillin-binding protein"
+    ],
+    "vpr_themes_confirmed": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase"
+    ],
+    "search_pass": "A",
+    "score": 8.5,
+    "reasons": [
+      "+3.50 VPR theme: antibiotic resistance, beta-lactamase, carbapenemase",
+      "+3.00 described mutation (pdbx_mutation): F110A/M221A",
+      "+1.00 ligand: ID1",
+      "+0.50 wwPDB ligand of interest: ID1",
+      "+0.50 resolution 1.55 A"
+    ],
+    "other_entries": [
+      "6N6V",
+      "6N6T",
+      "4JF5",
+      "4JF6"
+    ]
+  },
+  {
+    "pdb_id": "8RWP",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/8RWP",
+    "title": "KPC-2 G89D Mutant in Complex with Avibactam",
+    "keywords": "Beta-Lactamase, Inhibitor, Antibiotic Resistance, ANTIMICROBIAL PROTEIN",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.19,
+    "organism": "Klebsiella pneumoniae",
+    "taxon_id": 573,
+    "gene": "KPC-2",
+    "protein_name": "Carbapenem-hydrolyzing beta-lactamase KPC-2",
+    "uniprot": "Q9F663",
+    "target_length": 290,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 290,
+        "description": "Carbapenem-hydrolyzing beta-lactamase KPC"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "GOL",
+      "A1H3M",
+      "SO4",
+      "NXL"
+    ],
+    "ligand_ids": [
+      "A1H3M",
+      "NXL"
+    ],
+    "ligands_of_interest": [
+      "A1H3M",
+      "NXL"
+    ],
+    "known_mutation": true,
+    "mutation": "G89D",
+    "mutation_source": "title",
+    "vpr_themes": [
+      "antibiotic resistance"
+    ],
+    "vpr_themes_confirmed": [
+      "antibiotic resistance"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: antibiotic resistance",
+      "+3.00 described mutation (title): G89D",
+      "+1.00 ligand: A1H3M, NXL",
+      "+0.50 wwPDB ligand of interest: A1H3M, NXL",
+      "+0.50 resolution 1.19 A"
+    ],
+    "other_entries": [
+      "8G2R",
+      "6XJ8",
+      "6Z21",
+      "2OV5",
+      "8RWQ",
+      "8RWO",
+      "6XD5",
+      "6Z25",
+      "6Z24",
+      "8G2T",
+      "6Z23",
+      "7LK8",
+      "6Z22"
+    ]
+  },
+  {
+    "pdb_id": "4EV4",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/4EV4",
+    "title": "Crystal structure of serratia fonticola carbapenemase SFC-1 E166A mutant with the acylenzyme intermediate of meropenem",
+    "keywords": "CARBAPENEMASE, HYDROLASE, ANTIBIOTIC RESISTANCE, BETA-LACTAMASE COMPLEX, HYDROLASE-Antibiotic complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.3,
+    "organism": "Serratia fonticola",
+    "taxon_id": 47917,
+    "gene": "BLASFC-1",
+    "protein_name": "beta-lactamase",
+    "uniprot": "Q6JP75",
+    "target_length": 283,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 283,
+        "description": "Carbapenem-hydrolizing beta-lactamase SFC-1"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "MER",
+      "EDO"
+    ],
+    "ligand_ids": [
+      "MER"
+    ],
+    "ligands_of_interest": [
+      "MER"
+    ],
+    "known_mutation": true,
+    "mutation": "E166A",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "carbapenemase"
+    ],
+    "vpr_themes_confirmed": [
+      "carbapenemase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: carbapenemase",
+      "+3.00 described mutation (pdbx_mutation): E166A",
+      "+1.00 ligand: MER",
+      "+0.50 wwPDB ligand of interest: MER",
+      "+0.50 resolution 1.30 A"
+    ],
+    "other_entries": []
+  },
+  {
+    "pdb_id": "6V7T",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/6V7T",
+    "title": "Crystal structure of CTX-M-14 E166A/D240G beta-lactamase in complex with ceftazidime",
+    "keywords": "drug resistance, protein evolution, conformational change, enzyme kinetics, enzyme catalysis, protein stability, protein-drug interaction, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.34,
+    "organism": "Escherichia coli",
+    "taxon_id": 562,
+    "gene": "blaCTX-M-14",
+    "protein_name": "Beta-lactamase",
+    "uniprot": "Q9L5C7",
+    "target_length": 264,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 264,
+        "description": "Beta-lactamase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "CAZ"
+    ],
+    "ligand_ids": [
+      "CAZ"
+    ],
+    "ligands_of_interest": [
+      "CAZ"
+    ],
+    "known_mutation": true,
+    "mutation": "E166A, D240G",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "drug resistance"
+    ],
+    "vpr_themes_confirmed": [
+      "drug resistance"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: drug resistance",
+      "+3.00 described mutation (pdbx_mutation): E166A, D240G",
+      "+1.00 ligand: CAZ",
+      "+0.50 wwPDB ligand of interest: CAZ",
+      "+0.50 resolution 1.34 A"
+    ],
+    "other_entries": [
+      "6V83",
+      "6V8V",
+      "6V6G",
+      "6V6P",
+      "8DON",
+      "8ELA",
+      "8ELB",
+      "8DOD",
+      "8DPQ"
+    ]
+  },
+  {
+    "pdb_id": "4OQ0",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/4OQ0",
+    "title": "Crystal structure of stabilized TEM-1 beta-lactamase variant v.13 carrying R164S/G238S mutation in complex with boron-based inhibitor EC25",
+    "keywords": "Beta-lactamase, hydrolase-hydrolase inhibitor complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.42,
+    "organism": "Escherichia coli",
+    "taxon_id": 562,
+    "gene": "bla-TEM-94",
+    "protein_name": "Beta-lactamase",
+    "uniprot": "Q8KMX3",
+    "target_length": 263,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 263,
+        "description": "TEM-94 ES-beta-lactamase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "2UL",
+      "EDO",
+      "PEG",
+      "CA"
+    ],
+    "ligand_ids": [
+      "2UL"
+    ],
+    "ligands_of_interest": [
+      "2UL"
+    ],
+    "known_mutation": true,
+    "mutation": "G238S, R164S, A42G, N52A, I84V, R120G, M182T, L201A, T265M",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "beta-lactamase"
+    ],
+    "vpr_themes_confirmed": [
+      "beta-lactamase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: beta-lactamase",
+      "+3.00 described mutation (pdbx_mutation): G238S, R164S, A42G, N52A, I84V, R120G, ~",
+      "+1.00 ligand: 2UL",
+      "+0.50 wwPDB ligand of interest: 2UL",
+      "+0.50 resolution 1.42 A"
+    ],
+    "other_entries": [
+      "4OPZ",
+      "4OQI",
+      "4OPR",
+      "4OPQ",
+      "4OP8"
+    ]
+  },
+  {
+    "pdb_id": "5FS5",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/5FS5",
+    "title": "Breaking down the wall: mutation of the tyrosine gate of the universal Escherichia coli fimbrial adhesin FimH",
+    "keywords": "CELL ADHESION, BACTERIAL ADHESIN, TYPE 1 FIMBRIAE, URINARY TRACT INFECTION, VARIABLE IMMUNOGLOBULIN FOLD",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.42,
+    "organism": "ESCHERICHIA COLI",
+    "taxon_id": 364106,
+    "gene": "fimH",
+    "protein_name": "Type 1 fimbrin D-mannose specific adhesin",
+    "uniprot": "P08191",
+    "target_length": 158,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 158,
+        "description": "FIMH"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "KGM",
+      "NA"
+    ],
+    "ligand_ids": [
+      "KGM"
+    ],
+    "ligands_of_interest": [
+      "KGM"
+    ],
+    "known_mutation": true,
+    "mutation": "YES",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "adhesin"
+    ],
+    "vpr_themes_confirmed": [
+      "adhesin"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: adhesin",
+      "+3.00 described mutation (pdbx_mutation): YES",
+      "+1.00 ligand: KGM",
+      "+0.50 wwPDB ligand of interest: KGM",
+      "+0.50 resolution 1.42 A"
+    ],
+    "other_entries": [
+      "7AYN",
+      "5FX3",
+      "5FWR",
+      "5MCA"
+    ]
+  },
+  {
+    "pdb_id": "39AJ",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/39AJ",
+    "title": "Crystal structure of the CFTR inhibitory factor Cif with the H269C mutation labelled with a fluorine probe",
+    "keywords": "Epoxide hydrolase, Virulence factor, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.47,
+    "organism": "Pseudomonas aeruginosa UCBPP-PA14",
+    "taxon_id": 208963,
+    "gene": "cif",
+    "protein_name": "CFTR inhibitory factor",
+    "uniprot": "A0A0H2ZD27",
+    "target_length": 295,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 295,
+        "description": "CFTR inhibitory factor"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 4,
+    "assembly": "A2 (dimeric)",
+    "nonpolymer_ids": [
+      "CA",
+      "W6Z"
+    ],
+    "ligand_ids": [
+      "W6Z"
+    ],
+    "ligands_of_interest": [
+      "W6Z"
+    ],
+    "known_mutation": true,
+    "mutation": "H269C",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "virulence factor"
+    ],
+    "vpr_themes_confirmed": [
+      "virulence factor"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: virulence factor",
+      "+3.00 described mutation (pdbx_mutation): H269C",
+      "+1.00 ligand: W6Z",
+      "+0.50 wwPDB ligand of interest: W6Z",
+      "+0.50 resolution 1.47 A"
+    ],
+    "other_entries": [
+      "39AH",
+      "39AF",
+      "39AG",
+      "38WT",
+      "38WE",
+      "38WY",
+      "38WW",
+      "5TNF",
+      "5TNG",
+      "5TND",
+      "5TNK",
+      "5TNS",
+      "5TNP",
+      "5TNH",
+      "4DMK",
+      "4DMH"
+    ]
+  },
+  {
+    "pdb_id": "3W0O",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/3W0O",
+    "title": "Crystal structure of a thermostable mutant of aminoglycoside phosphotransferase APH(4)-Ia, ternary complex with ADP and hygromycin B",
+    "keywords": "phosphotransferase, TRANSFERASE-ANTIBIOTIC complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.5,
+    "organism": "Escherichia coli",
+    "taxon_id": 562,
+    "gene": "hph",
+    "protein_name": "Hygromycin-B 4-O-kinase",
+    "uniprot": "P00557",
+    "target_length": 349,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 349,
+        "description": "Hygromycin-B 4-O-kinase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "ADP",
+      "HY0"
+    ],
+    "ligand_ids": [
+      "ADP",
+      "HY0"
+    ],
+    "ligands_of_interest": [
+      "ADP",
+      "HY0"
+    ],
+    "known_mutation": true,
+    "mutation": "D20G, A118V, S225P, Q226L, T246A",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "aminoglycoside"
+    ],
+    "vpr_themes_confirmed": [
+      "aminoglycoside"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: aminoglycoside",
+      "+3.00 described mutation (pdbx_mutation): D20G, A118V, S225P, Q226L, T246A",
+      "+1.00 ligand: ADP, HY0",
+      "+0.50 wwPDB ligand of interest: ADP, HY0",
+      "+0.50 resolution 1.50 A"
+    ],
+    "other_entries": [
+      "3W0Q",
+      "3W0N",
+      "3W0P",
+      "3W0R",
+      "3TYK",
+      "3W0M"
+    ]
+  },
+  {
+    "pdb_id": "6W5F",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/6W5F",
+    "title": "Class D beta-lactamase BSU-2 delta mutant",
+    "keywords": "antibiotic resistance, beta-lactamase, Gram-positive, class D, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.5,
+    "organism": "Bacillus subtilis",
+    "taxon_id": 224308,
+    "gene": "ybxI",
+    "protein_name": "Probable beta-lactamase YbxI",
+    "uniprot": "P54427",
+    "target_length": 264,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 264,
+        "description": "BSU-2delta mutant"
+      },
+      {
+        "entity_id": "2",
+        "type": "Protein",
+        "length": 264,
+        "description": "BSU-2delta mutant"
+      }
+    ],
+    "protein_entity_count": 2,
+    "chain_count": 4,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "PEG",
+      "MLI",
+      "EDO"
+    ],
+    "ligand_ids": [
+      "MLI"
+    ],
+    "ligands_of_interest": [],
+    "known_mutation": true,
+    "mutation": "RLT deletion",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "beta-lactamase",
+      "penicillin-binding protein"
+    ],
+    "vpr_themes_confirmed": [
+      "beta-lactamase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: beta-lactamase",
+      "+3.00 described mutation (pdbx_mutation): RLT deletion",
+      "+1.00 ligand: MLI",
+      "+0.50 protein partner (2 protein entities)",
+      "+0.50 resolution 1.50 A"
+    ],
+    "other_entries": []
+  },
+  {
+    "pdb_id": "9SSD",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/9SSD",
+    "title": "PENICILLIN-BINDING PROTEIN 1B (PBP-1B) in complex with Penicillin G - Streptococcus pneumoniae R6",
+    "keywords": "CELL WALL, PEPTIDOGLYCAN SYNTHESIS ENZYME, INFECTION, DRUG-BINDING PROTEIN, ANTIBIOTICS, TRANSFERASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.51,
+    "organism": "Streptococcus pneumoniae R6",
+    "taxon_id": 171101,
+    "gene": "pbp1b",
+    "protein_name": "Penicillin-binding protein 1B",
+    "uniprot": "O70038",
+    "target_length": 494,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 494,
+        "description": "Penicillin-binding protein 1B"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "PNM",
+      "CL"
+    ],
+    "ligand_ids": [
+      "PNM"
+    ],
+    "ligands_of_interest": [
+      "PNM"
+    ],
+    "known_mutation": true,
+    "mutation": "N656G, R686Q, R687Q",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "penicillin-binding protein"
+    ],
+    "vpr_themes_confirmed": [
+      "penicillin-binding protein"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: penicillin-binding protein",
+      "+3.00 described mutation (pdbx_mutation): N656G, R686Q, R687Q",
+      "+1.00 ligand: PNM",
+      "+0.50 wwPDB ligand of interest: PNM",
+      "+0.50 resolution 1.51 A"
+    ],
+    "other_entries": [
+      "9SSI",
+      "9SSG",
+      "9SG6",
+      "9SSE",
+      "9SSH",
+      "9SG8",
+      "9SSF",
+      "2FFF"
+    ]
+  },
+  {
+    "pdb_id": "5TW4",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/5TW4",
+    "title": "Crystal structure of S. aureus penicillin binding protein 4 (PBP4) mutant (E183A, F241R) in complex with ceftaroline",
+    "keywords": "Hydrolase, Penicillin binding protein, beta-lactam antibiotics, HYDROLASE - Antibiotic complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.57,
+    "organism": "Staphylococcus aureus (strain COL)",
+    "taxon_id": 93062,
+    "gene": "pbp4",
+    "protein_name": "Penicillin-binding protein 4",
+    "uniprot": "A0A0H2WY27",
+    "target_length": 359,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 359,
+        "description": "Penicillin-binding protein 4"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "GOL",
+      "NA",
+      "CL",
+      "ZN",
+      "AI8"
+    ],
+    "ligand_ids": [
+      "AI8"
+    ],
+    "ligands_of_interest": [
+      "AI8"
+    ],
+    "known_mutation": true,
+    "mutation": "E183A, F241R",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "penicillin-binding protein"
+    ],
+    "vpr_themes_confirmed": [
+      "penicillin-binding protein"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: penicillin-binding protein",
+      "+3.00 described mutation (pdbx_mutation): E183A, F241R",
+      "+1.00 ligand: AI8",
+      "+0.50 wwPDB ligand of interest: AI8",
+      "+0.50 resolution 1.57 A"
+    ],
+    "other_entries": [
+      "5TX9",
+      "5TY2",
+      "6C3K",
+      "7KCV",
+      "6DZ8"
+    ]
+  },
+  {
+    "pdb_id": "3F0U",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/3F0U",
+    "title": "Staphylococcus aureus F98Y mutant dihydrofolate reductase complexed with NADPH and 2,4-Diamino-5-[3-(3-methoxy-5-phenylphenyl)but-1-ynyl]-6-methylpyrimidine",
+    "keywords": "oxidoreductase",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.6,
+    "organism": "Staphylococcus aureus RF122",
+    "taxon_id": 273036,
+    "gene": "dfrB",
+    "protein_name": "Dihydrofolate reductase",
+    "uniprot": "A0A0M3KKX1",
+    "target_length": 157,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 157,
+        "description": "Trimethoprim-sensitive dihydrofolate reductase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "NDP",
+      "53R"
+    ],
+    "ligand_ids": [
+      "NDP",
+      "53R"
+    ],
+    "ligands_of_interest": [
+      "NDP",
+      "53R"
+    ],
+    "known_mutation": true,
+    "mutation": "F98Y",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "trimethoprim"
+    ],
+    "vpr_themes_confirmed": [
+      "trimethoprim"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: trimethoprim",
+      "+3.00 described mutation (pdbx_mutation): F98Y",
+      "+1.00 ligand: NDP, 53R",
+      "+0.50 wwPDB ligand of interest: NDP, 53R",
+      "+0.50 resolution 1.60 A"
+    ],
+    "other_entries": [
+      "3FQF",
+      "3FQV",
+      "3FQO",
+      "3F0V",
+      "3F0X",
+      "3FQ0",
+      "3FQZ",
+      "3F0B"
+    ]
+  },
+  {
+    "pdb_id": "6I0X",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/6I0X",
+    "title": "Porphyromonas gingivalis peptidylarginine deminase (PPAD) mutant G231N/E232T/N235D in complex with Cl-amidine.",
+    "keywords": "citrullination, odontopathogenic virulence factor, arginine demininase, periodontal disease, rheumatoid arthitis, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.6,
+    "organism": "Porphyromonas gingivalis (strain ATCC BAA-308 / W83)",
+    "taxon_id": 242619,
+    "gene": "PG_1424",
+    "protein_name": "Peptidylarginine deiminase",
+    "uniprot": "Q9RQJ2",
+    "target_length": 438,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 438,
+        "description": "Peptidylarginine deiminase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "NA",
+      "BFB",
+      "GOL"
+    ],
+    "ligand_ids": [
+      "BFB"
+    ],
+    "ligands_of_interest": [
+      "BFB"
+    ],
+    "known_mutation": true,
+    "mutation": "G231N, E232T, N235D",
+    "mutation_source": "title",
+    "vpr_themes": [
+      "virulence factor"
+    ],
+    "vpr_themes_confirmed": [
+      "virulence factor"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: virulence factor",
+      "+3.00 described mutation (title): G231N, E232T, N235D",
+      "+1.00 ligand: BFB",
+      "+0.50 wwPDB ligand of interest: BFB",
+      "+0.50 resolution 1.60 A"
+    ],
+    "other_entries": []
+  },
+  {
+    "pdb_id": "7RPG",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/7RPG",
+    "title": "X-ray crystal structure of OXA-24/40 K84D in complex with cefotaxime",
+    "keywords": "acyl-enzyme complex, carbapenemase, HYDROLASE, HYDROLASE-Inhibitor complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.62,
+    "organism": "Acinetobacter baumannii",
+    "taxon_id": 470,
+    "gene": "blaOXA-33",
+    "protein_name": "beta-lactamase",
+    "uniprot": "Q8RLA6",
+    "target_length": 245,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 245,
+        "description": "Beta-lactamase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "PEG",
+      "SO4",
+      "CEF"
+    ],
+    "ligand_ids": [
+      "CEF"
+    ],
+    "ligands_of_interest": [
+      "CEF"
+    ],
+    "known_mutation": true,
+    "mutation": "K84D",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "carbapenemase"
+    ],
+    "vpr_themes_confirmed": [
+      "carbapenemase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: carbapenemase",
+      "+3.00 described mutation (pdbx_mutation): K84D",
+      "+1.00 ligand: CEF",
+      "+0.50 wwPDB ligand of interest: CEF",
+      "+0.50 resolution 1.62 A"
+    ],
+    "other_entries": [
+      "7RP9",
+      "7RPD",
+      "7RPB",
+      "3PAE",
+      "3PAG",
+      "7RPA",
+      "7RP8",
+      "7RPC",
+      "8CUO",
+      "8CUM",
+      "7RPE",
+      "8CUL",
+      "3FV7",
+      "2JC7"
+    ]
+  },
+  {
+    "pdb_id": "23UY",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/23UY",
+    "title": "Crystal Structure of the D51A variant of the Aquifex aeolicus GyrB ATPase domain complexed with AMPPNP",
+    "keywords": "DNA gyrase, ATPase, GHKL ATPase, Aquifex aeolicus, thermophile, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.63,
+    "organism": "Aquifex aeolicus VF5",
+    "taxon_id": 224324,
+    "gene": "gyrB",
+    "protein_name": "Type 2 topoisomerase subunit B",
+    "uniprot": "O67137",
+    "target_length": 397,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 397,
+        "description": "Type 2 topoisomerase subunit B"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A2 (dimeric)",
+    "nonpolymer_ids": [
+      "MG",
+      "ANP",
+      "NA",
+      "MPD",
+      "ACT"
+    ],
+    "ligand_ids": [
+      "ANP"
+    ],
+    "ligands_of_interest": [
+      "ANP"
+    ],
+    "known_mutation": true,
+    "mutation": "D51A",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "gyrase"
+    ],
+    "vpr_themes_confirmed": [
+      "gyrase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: gyrase",
+      "+3.00 described mutation (pdbx_mutation): D51A",
+      "+1.00 ligand: ANP",
+      "+0.50 wwPDB ligand of interest: ANP",
+      "+0.50 resolution 1.63 A"
+    ],
+    "other_entries": [
+      "23UX",
+      "23UZ",
+      "23UV"
+    ]
+  },
+  {
+    "pdb_id": "4MUS",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/4MUS",
+    "title": "Crystal structure of vancomycin resistance D,D-dipeptidase/D,D-pentapeptidase VanXYc D59S mutant in complex with D-Ala-D-Ala phosphinate analog",
+    "keywords": "CENTER FOR STRUCTURAL GENOMICS OF INFECTIOUS DISEASES, CSGID, NATIONAL INSTITUTE OF ALLERGY AND INFECTIOUS DISEASES, NIAID, ALPHA+BETA PROTEIN, METALLOPEPTIDASE, HEDGEHOG/DD-PEPTIDASE FOLD, MEROPS M15B SUBFAMILY, ZN2+-DEPENDENT D, D-DIPEPTIDASE, D-PENTAPEPTIDASE, ANTIBIOTIC RESISTANCE, VANCOMYCIN RESISTANCE, HYDROLASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.675,
+    "organism": "Enterococcus gallinarum",
+    "taxon_id": 1353,
+    "gene": "vanXYC",
+    "protein_name": "Bifunctional D-Ala-D-Ala dipeptidase and D-Ala-D-Ala carboxypeptidase VanXYC",
+    "uniprot": "Q9JN36",
+    "target_length": 211,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 211,
+        "description": "D,D-dipeptidase/D,D-carboxypeptidase"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A2 (dimeric)",
+    "nonpolymer_ids": [
+      "CL",
+      "GOL",
+      "SO4",
+      "LY0",
+      "2D8",
+      "ZN"
+    ],
+    "ligand_ids": [
+      "LY0",
+      "2D8"
+    ],
+    "ligands_of_interest": [
+      "LY0",
+      "2D8"
+    ],
+    "known_mutation": true,
+    "mutation": "D59S",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "vancomycin"
+    ],
+    "vpr_themes_confirmed": [
+      "vancomycin"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: vancomycin",
+      "+3.00 described mutation (pdbx_mutation): D59S",
+      "+1.00 ligand: LY0, 2D8",
+      "+0.50 wwPDB ligand of interest: LY0, 2D8",
+      "+0.50 resolution 1.68 A"
+    ],
+    "other_entries": [
+      "4MUR",
+      "4OAK",
+      "4MUT"
+    ]
+  },
+  {
+    "pdb_id": "2BUE",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/2BUE",
+    "title": "Structure of AAC(6')-Ib in complex with Ribostamycin and Coenzyme A.",
+    "keywords": "GNAT, TRANSFERASE, AMINOGLYCOSIDE, FLUOROQUINOLONE, ACETYLTRANSFERASE, ANTIBIOTIC RESISTANCE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.7,
+    "organism": "ESCHERICHIA COLI",
+    "taxon_id": 562,
+    "gene": "AAC(6')-Ib",
+    "protein_name": "Aminoglycoside N(6')-acetyltransferase type 1",
+    "uniprot": "Q6SJ71",
+    "target_length": 202,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 202,
+        "description": "AAC(6')-IB"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "COA",
+      "RIO",
+      "CA"
+    ],
+    "ligand_ids": [
+      "COA",
+      "RIO"
+    ],
+    "ligands_of_interest": [
+      "COA",
+      "RIO"
+    ],
+    "known_mutation": true,
+    "mutation": "YES",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "fluoroquinolone"
+    ],
+    "vpr_themes_confirmed": [
+      "fluoroquinolone"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: fluoroquinolone",
+      "+3.00 described mutation (pdbx_mutation): YES",
+      "+1.00 ligand: COA, RIO",
+      "+0.50 wwPDB ligand of interest: COA, RIO",
+      "+0.50 resolution 1.70 A"
+    ],
+    "other_entries": [
+      "2VQY",
+      "1V0C"
+    ]
+  },
+  {
+    "pdb_id": "3TDW",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/3TDW",
+    "title": "The GDP complex of the aminoglycoside 2'-phosphotransfere-IIIa F108L mutant",
+    "keywords": "kinase, phosphoryl transfer, antibiotic resistance, TRANSFERASE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.7,
+    "organism": "Enterococcus gallinarum",
+    "taxon_id": 1353,
+    "gene": null,
+    "protein_name": "Gentamicin resistance protein",
+    "uniprot": "P96762",
+    "target_length": 306,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 306,
+        "description": "Gentamicin resistance protein"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "MG",
+      "GDP"
+    ],
+    "ligand_ids": [
+      "GDP"
+    ],
+    "ligands_of_interest": [
+      "GDP"
+    ],
+    "known_mutation": true,
+    "mutation": "F108L",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "aminoglycoside"
+    ],
+    "vpr_themes_confirmed": [
+      "aminoglycoside"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: aminoglycoside",
+      "+3.00 described mutation (pdbx_mutation): F108L",
+      "+1.00 ligand: GDP",
+      "+0.50 wwPDB ligand of interest: GDP",
+      "+0.50 resolution 1.70 A"
+    ],
+    "other_entries": [
+      "6CTZ",
+      "3TDV"
+    ]
+  },
+  {
+    "pdb_id": "4OQH",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/4OQH",
+    "title": "Crystal structure of stabilized TEM-1 beta-lactamase variant v.13 carrying R164S mutation in complex with boron-based inhibitor EC25",
+    "keywords": "Beta-lactamase, hydrolase-hydrolase inhibitor complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.7,
+    "organism": "Escherichia coli",
+    "taxon_id": 562,
+    "gene": "blaTEM-63",
+    "protein_name": "Beta-lactamase",
+    "uniprot": "Q9AGJ5",
+    "target_length": 263,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 263,
+        "description": "Extended spectrum beta-lactamase TEM-63"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 1,
+    "assembly": "A2 (dimeric)",
+    "nonpolymer_ids": [
+      "EDO",
+      "CA",
+      "2UL"
+    ],
+    "ligand_ids": [
+      "2UL"
+    ],
+    "ligands_of_interest": [
+      "2UL"
+    ],
+    "known_mutation": true,
+    "mutation": "R164S, A42G, N52A, I84V, R120G, M182T, L201A, T265M",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "beta-lactamase"
+    ],
+    "vpr_themes_confirmed": [
+      "beta-lactamase"
+    ],
+    "search_pass": "A",
+    "score": 8.0,
+    "reasons": [
+      "+3.00 VPR theme: beta-lactamase",
+      "+3.00 described mutation (pdbx_mutation): R164S, A42G, N52A, I84V, R120G, M182T, ~",
+      "+1.00 ligand: 2UL",
+      "+0.50 wwPDB ligand of interest: 2UL",
+      "+0.50 resolution 1.70 A"
+    ],
+    "other_entries": [
+      "4OP5",
+      "4OPY"
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+{
+ "rcsb_id": "3ILW_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "DNA gyrase subunit A",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 470
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WG47"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WG47"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Mycobacterium tuberculosis",
+   "ncbi_taxonomy_id": 1773,
+   "rcsb_gene_name": [
+    {
+     "value": "gyrA"
+    },
+    {
+     "value": "MT0006"
+    },
+    {
+     "value": "MTCY10H4.04"
+    },
+    {
+     "value": "Rv0006"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "DNA gyrase subunit A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "gyrA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv0006"
+       },
+       {
+        "type": "ORF",
+        "value": "MTCY10H4.04"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "rcsb_id": "7ZDT_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "ATP-binding/permease protein CydC",
+  "pdbx_mutation": "E500Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 573
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P23886"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P23886"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli K-12",
+   "ncbi_taxonomy_id": 83333,
+   "rcsb_gene_name": [
+    {
+     "value": "cydC"
+    },
+    {
+     "value": "mdrA"
+    },
+    {
+     "value": "mdrH"
+    },
+    {
+     "value": "surB"
+    },
+    {
+     "value": "b0886"
+    },
+    {
+     "value": "JW0869"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Glutathione/L-cysteine transport system ATP-binding/permease protein CydC"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cydC"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mdrA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "mdrH"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "surB"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "b0886"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "JW0869"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

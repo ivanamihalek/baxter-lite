@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "22LK_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Bifunctional cytochrome P450/NADPH--P450 reductase",
+  "pdbx_mutation": "F87A,L215W,H408W"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 455
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P14779"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P14779"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Priestia megaterium NBRC 15308 = ATCC 14581",
+   "ncbi_taxonomy_id": 1348623,
+   "rcsb_gene_name": [
+    {
+     "value": "cyp102A1"
+    },
+    {
+     "value": "cyp102"
+    },
+    {
+     "value": "BG04_163"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Bifunctional cytochrome P450/NADPH--P450 reductase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "cyp102A1"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "cyp102"
+       },
+       {
+        "type": "ORF",
+        "value": "BG04_163"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "9TI8_12",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ribosome-recycling factor",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 186
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "12",
+  "uniprot_ids": [
+   "Q2FZ21"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FZ21"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+   "ncbi_taxonomy_id": 93061,
+   "rcsb_gene_name": [
+    {
+     "value": "frr"
+    },
+    {
+     "value": "SAOUHSC_01236"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ribosome-recycling factor"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "frr"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_01236"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

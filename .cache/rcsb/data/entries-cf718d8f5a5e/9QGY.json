@@ -1,0 +1,174 @@
+{
+ "rcsb_id": "9QGY",
+ "struct": {
+  "title": "Structure of the YbjP lipoprotein bound to the MacAB-TolC tripartite efflux pump"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "MEMBRANE PROTEIN",
+  "text": "multi-drug efflux pump, MacAB-TolC, AcrABZ-TolC, type I secretion, lipoprotein, membrane protein assembly, MEMBRANE PROTEIN"
+ },
+ "exptl": [
+  {
+   "method": "ELECTRON MICROSCOPY"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.48
+  ],
+  "deposited_polymer_entity_instance_count": 14
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "CL",
+     "name": "CHLORIDE ION"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "Z41",
+     "name": "(2S)-3-hydroxypropane-1,2-diyl dihexadecanoate"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "Y"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A6",
+      "B3",
+      "C3",
+      "D2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A6"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "D2"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "B3",
+      "C3"
+     ]
+    },
+    {
+     "stoichiometry": [
+      "A6",
+      "B3"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "14-meric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "4"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 209
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Macrolide export ATP-binding/permease protein MacB"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "3"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 371
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Macrolide export protein MacA"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "2"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 153
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Uncharacterized lipoprotein YbjP"
+   }
+  },
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 471
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "Outer membrane protein TolC"
+   }
+  }
+ ]
+}

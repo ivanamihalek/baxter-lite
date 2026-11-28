@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "3ZXO_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "REDOX SENSOR HISTIDINE KINASE RESPONSE REGULATOR DEVS",
+  "pdbx_mutation": "YES"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 129
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P9WGK3"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P9WGK3"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "MYCOBACTERIUM TUBERCULOSIS",
+   "ncbi_taxonomy_id": 83332,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Oxygen sensor histidine kinase response regulator DevS/DosS"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "devS"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "dosS"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Rv3132c"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

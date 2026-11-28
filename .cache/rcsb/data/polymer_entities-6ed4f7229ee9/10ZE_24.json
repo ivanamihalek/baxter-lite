@@ -1,0 +1,57 @@
+{
+ "rcsb_id": "10ZE_24",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Large ribosomal subunit protein uL13",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 142
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "24",
+  "uniprot_ids": [
+   "P0AA12"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P0AA12"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Escherichia coli",
+   "ncbi_taxonomy_id": 562,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Large ribosomal subunit protein uL13"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "rplM"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Z4589"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "ECs4104"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "rcsb_id": "1A5N_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "UREASE (GAMMA SUBUNIT)",
+  "pdbx_mutation": "K217A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 100
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P18316"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P18316"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Klebsiella aerogenes",
+   "ncbi_taxonomy_id": 548,
+   "rcsb_gene_name": [
+    {
+     "value": "UREA"
+    },
+    {
+     "value": "UREB"
+    },
+    {
+     "value": "UREC"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Urease subunit gamma"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ureA"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

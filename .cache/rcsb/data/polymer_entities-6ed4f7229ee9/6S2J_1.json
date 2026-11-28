@@ -1,0 +1,67 @@
+{
+ "rcsb_id": "6S2J_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Ktr system potassium uptake protein A",
+  "pdbx_mutation": "R16K"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 222
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "O32080"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "O32080"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Bacillus subtilis (strain 168)",
+   "ncbi_taxonomy_id": 224308,
+   "rcsb_gene_name": [
+    {
+     "value": "ktrA"
+    },
+    {
+     "value": "yuaA"
+    },
+    {
+     "value": "BSU31090"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Ktr system potassium uptake protein A"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "ktrA"
+       },
+       {
+        "type": "SYNONYM",
+        "value": "yuaA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "BSU31090"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

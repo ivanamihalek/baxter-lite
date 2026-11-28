@@ -1,0 +1,31 @@
+{
+ "rcsb_id": "2P7Q_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Glyoxalase family protein",
+  "pdbx_mutation": "E126Q"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 133
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "Q71YW5"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q71YW5"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Listeria monocytogenes",
+   "ncbi_taxonomy_id": 169963,
+   "rcsb_gene_name": null
+  }
+ ],
+ "uniprots": null
+}

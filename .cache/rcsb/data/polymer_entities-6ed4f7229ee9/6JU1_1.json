@@ -1,0 +1,60 @@
+{
+ "rcsb_id": "6JU1_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "4-hydroxybenzoate 3-monooxygenase",
+  "pdbx_mutation": "Y385F"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 414
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "P20586"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "P20586"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Pseudomonas aeruginosa",
+   "ncbi_taxonomy_id": 287,
+   "rcsb_gene_name": [
+    {
+     "value": "pobA"
+    },
+    {
+     "value": "DT376_03235"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "p-hydroxybenzoate hydroxylase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "PRIMARY",
+        "value": "pobA"
+       },
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "PA0247"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

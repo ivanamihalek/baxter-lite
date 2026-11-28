@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "4PDY_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Aminoglycoside phosphotransferase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 351
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "C8WS74"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "C8WS74"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Alicyclobacillus acidocaldarius subsp. acidocaldarius",
+   "ncbi_taxonomy_id": 521098,
+   "rcsb_gene_name": [
+    {
+     "value": "Aaci_0449"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Aminoglycoside phosphotransferase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Aaci_0449"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "rcsb_id": "6U94",
+ "struct": {
+  "title": "Structure of RND efflux system, outer membrane lipoprotein, NodT family from Burkholderia mallei ATCC 23344"
+ },
+ "struct_keywords": {
+  "pdbx_keywords": "LIPID TRANSPORT",
+  "text": "outer membrane lipoprotein, NodT family, Structural Genomics, Seattle Structural Genomics Center for Infectious Disease, SSGCID, LIPID TRANSPORT"
+ },
+ "exptl": [
+  {
+   "method": "X-RAY DIFFRACTION"
+  }
+ ],
+ "rcsb_entry_info": {
+  "resolution_combined": [
+   2.35
+  ],
+  "deposited_polymer_entity_instance_count": 1
+ },
+ "nonpolymer_entities": [
+  {
+   "nonpolymer_comp": {
+    "chem_comp": {
+     "id": "GOL",
+     "name": "GLYCEROL"
+    }
+   },
+   "nonpolymer_entity_instances": [
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    },
+    {
+     "rcsb_nonpolymer_instance_validation_score": [
+      {
+       "is_subject_of_investigation": "N"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "assemblies": [
+  {
+   "rcsb_struct_symmetry": [
+    {
+     "stoichiometry": [
+      "A1"
+     ]
+    }
+   ],
+   "pdbx_struct_assembly": {
+    "oligomeric_details": "monomeric"
+   }
+  }
+ ],
+ "polymer_entities": [
+  {
+   "rcsb_polymer_entity_container_identifiers": {
+    "entity_id": "1"
+   },
+   "entity_poly": {
+    "rcsb_entity_polymer_type": "Protein",
+    "rcsb_sample_sequence_length": 600
+   },
+   "rcsb_polymer_entity": {
+    "pdbx_description": "RND efflux system, outer membrane lipoprotein, NodT family"
+   }
+  }
+ ]
+}

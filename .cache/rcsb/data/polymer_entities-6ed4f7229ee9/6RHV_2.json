@@ -1,0 +1,80 @@
+{
+ "rcsb_id": "6RHV_2",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Beta-channel forming cytolysin",
+  "pdbx_mutation": "K319A"
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 324
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "2",
+  "uniprot_ids": [
+   "Q2FWN9"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "Q2FWN9"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Staphylococcus aureus",
+   "ncbi_taxonomy_id": 1280,
+   "rcsb_gene_name": [
+    {
+     "value": "lukH"
+    },
+    {
+     "value": "BTN44_11630"
+    },
+    {
+     "value": "EP54_11065"
+    },
+    {
+     "value": "EQ90_09455"
+    },
+    {
+     "value": "HMPREF3211_02234"
+    },
+    {
+     "value": "NCTC10654_02180"
+    },
+    {
+     "value": "NCTC10702_03204"
+    },
+    {
+     "value": "NCTC13131_01351"
+    },
+    {
+     "value": "NCTC13196_01958"
+    },
+    {
+     "value": "RK64_10680"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Uncharacterized leukocidin-like protein 2"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "SAOUHSC_02243"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

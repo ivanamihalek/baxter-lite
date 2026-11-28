@@ -1,0 +1,53 @@
+{
+ "rcsb_id": "8I89_1",
+ "rcsb_polymer_entity": {
+  "pdbx_description": "Viomycin kinase",
+  "pdbx_mutation": null
+ },
+ "entity_poly": {
+  "rcsb_entity_polymer_type": "Protein",
+  "rcsb_sample_sequence_length": 286
+ },
+ "rcsb_polymer_entity_container_identifiers": {
+  "entity_id": "1",
+  "uniprot_ids": [
+   "D2B3F1"
+  ],
+  "reference_sequence_identifiers": [
+   {
+    "database_name": "UniProt",
+    "database_accession": "D2B3F1"
+   }
+  ]
+ },
+ "rcsb_entity_source_organism": [
+  {
+   "scientific_name": "Streptosporangium roseum",
+   "ncbi_taxonomy_id": 2001,
+   "rcsb_gene_name": [
+    {
+     "value": "Sros_4606"
+    }
+   ]
+  }
+ ],
+ "uniprots": [
+  {
+   "rcsb_uniprot_protein": {
+    "name": {
+     "value": "Viomycin kinase"
+    },
+    "gene": [
+     {
+      "name": [
+       {
+        "type": "ORDERED_LOCUS",
+        "value": "Sros_4606"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

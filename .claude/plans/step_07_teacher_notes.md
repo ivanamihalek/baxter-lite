@@ -151,6 +151,62 @@ other script having been run.
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+* **The role of the gene product cannot be answered from `kit.json`.** No block
+  holds a function description — step 1 keeps the title, keywords and VPR
+  themes, step 4 the protein name, and the UniProt cache under
+  `.cache/annotations/uniprot/` holds only active-site and binding-site
+  features. Task 2 of the answer key therefore gives what the kit does know and
+  sends the teacher to the *Function* section of the UniProt entry, with the
+  criteria a good answer must meet. Fixing this properly means having step 4
+  fetch `cc_function` into the `protein` block.
+* **Close homologues are named by class, not by accession.** `kit.json` holds
+  no search results, so the notes list the homologue classes to expect (other
+  strains, related species, other family members) plus the CDS records step 5
+  actually saw and rejected. Naming real hits would mean running a BLAST search
+  in this step, which the plan does not ask for.
+* **The VPR argument is a framing, not an assertion.** Two variants, chosen by
+  the DrugBank annotation of the ligand and the entry's VPR themes: one for a
+  drug-like ligand (resistance), one for anything else (activity or
+  specificity). Both end with the three links a complete student answer has to
+  make. For an invented mutation nothing stronger is honest.
+* **Three templates, not one.** `templates/teacher_notes.md.j2`,
+  `show_mutation.pml.j2` and `show_mutation.cxc.j2`. `--template` overrides
+  only the notes; the two viewer scripts have to stay valid program input.
+* **Exit code 3 for inconsistent blocks**, matching step 6. Four checks: the
+  candidate rank in `snv` against `mutation` and `protein`, the UniProt
+  position against the numbering map, the author number derived from the map
+  against `snv.numbering.author_residue`, and a map segment that is not a plain
+  run of author numbers. Each message names the script to re-run.
+* **`--force` guards the notes file, not a `kit.json` block,** since this step
+  writes no block. Hand edits to a reviewed document therefore survive a
+  pipeline re-run.
+* **The renderer runs outside the virtual environment.** A system-wide PyMOL is
+  a wrapper around the system Python and cannot import its own `pymol` module
+  while this project's venv is active; the subprocess gets a `PATH` without the
+  venv `bin` and no `VIRTUAL_ENV`/`PYTHONHOME`/`PYTHONPATH`. Without this,
+  `--render` failed on the development server even though `pymol` was on
+  `PATH`.
+* **ChimeraX could not be tested.** It is not installed on the development
+  server. The `.cxc` script follows the documented command syntax and is
+  checked by the tests for content, but has never been run. Noted under Known
+  limitations in the doc.
+* **Additions not in the plan:**
+  * a *Script runs* section built from `provenance`, so the teacher can see
+    which stages were re-run and with which options;
+  * an *entry is the mutant* pitfall, raised when the deposited entry already
+    carries the replacement (4EV4) — the student's image then shows the mutant,
+    not the wild type;
+  * a pitfall for a structure/UniProt conflict at the mutated site, read off
+    the step-4 `conflicts`;
+  * a `finalize` hook on the jinja2 environment, so `None` and `nan` can never
+    reach the page and floats always print with two decimals — this is what
+    makes the "no `None` on the page" test a property of the environment rather
+    than of each template line;
+  * `test_provenance_is_the_only_change_to_kit_json`, which pins the "writes no
+    block of its own" rule.
+* **Definition of done, item 1.** 1KZN, 3IOG and 4EV4 were generated and read
+  end to end, and all three images were rendered with PyMOL 3.1 from the
+  emitted `.pml` script; each shows the mutated residue at the ligand
+  interface. 4EV4 exercises the literature path and the mutant-entry pitfall,
+  3IOG and 1KZN the invented path; 3IOG and 1KZN have no `candidate` block, so
+  the hand-built-kit path is covered too.

@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q9F663.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\",\"primaryAccession\":\"Q9F663\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"AF297554\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"AAG13410.1\"},{\"key\":\"Status\",\"value\":\"ALT_SEQ\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI0000006845\"}}"
+}

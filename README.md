@@ -32,15 +32,21 @@ deliberately avoid naming any database, tool or website. The tasks are:
 ```
 kits/<KIT_ID>/
 ├── kit.json                  # machine-readable record of every pipeline step
+├── VALIDATION.md             # checklist of the whole-kit validation (scripts/09_make_kit.py)
 ├── work/                     # downloaded / intermediate files (structure, sequences, ...)
 ├── teacher/
 │   ├── teacher_notes.md      # how the kit was made + the full answer key
 │   ├── show_mutation.pml     # PyMOL script reproducing the expected visualisation
 │   └── show_mutation.cxc     # ChimeraX equivalent
 └── student/
-    ├── sequence.fasta        # the mutated CDS (neutral header, no hints)
+    ├── sequence.fasta        # the mutated CDS (header: the exercise code only, no hints)
     └── exercise_<lang>.pptx  # instructions slide deck, one slide per task
 ```
+
+`scripts/09_make_kit.py` files each kit by its validation verdict: a kit that
+passes stays in `kits/<KIT_ID>/`; one whose PDB residue numbering differs from
+the reference protein (UniProt) sequence is TENTATIVE and moves to
+`kits/tentative/<KIT_ID>/`; a failed kit moves to `kits/failed/<KIT_ID>/`.
 
 * **Teacher notes** (English only) cover the selected PDB entry, the organism,
   gene and protein identifiers, the ligand and the reason it was judged

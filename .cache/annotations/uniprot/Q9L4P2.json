@@ -1,0 +1,319 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q9L4P2.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q9L4P2",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 79,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 79,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Acyl-ester intermediate",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24012371"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30530607"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "source": "PDB",
+      "id": "6N6U"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4JF4"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "6N6V"
+     }
+    ]
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 79,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 79,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24012371"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30530607"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "source": "PDB",
+      "id": "6N6U"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4JF4"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "6N6V"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 82,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 82,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P13661"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 126,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 126,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P13661"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 217,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 217,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24012371"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30530607"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "source": "PDB",
+      "id": "6N6U"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4JF4"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "6N6V"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 219,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 219,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24012371"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30530607"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "source": "PDB",
+      "id": "6N6U"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4JF4"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "6N6V"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 259,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 259,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:35627"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24012371"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "30530607"
+     },
+     {
+      "evidenceCode": "ECO:0000312",
+      "source": "PDB",
+      "id": "6N6U"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4JF4"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "6N6V"
+     }
+    ],
+    "ligand": {
+     "name": "a beta-lactam",
+     "id": "ChEBI:CHEBI:35627"
+    }
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI00000B04D2"
+  }
+ }
+}

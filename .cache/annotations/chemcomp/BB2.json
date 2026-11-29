@@ -1,0 +1,302 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/BB2",
+ "body": {
+  "chem_comp": {
+   "formula": "C19 H35 N3 O5",
+   "formula_weight": 385.498,
+   "id": "BB2",
+   "name": "ACTINONIN",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2000-10-23T00:00:00.000+00:00",
+   "pdbx_modified_date": "2021-03-01T00:00:00.000+00:00",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "BB2",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "BB2",
+    "date": "2000-10-23T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "BB2",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "BB2",
+    "date": "2021-03-01T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "BB2",
+    "descriptor": "O=C(N1C(CO)CCC1)C(NC(=O)C(CC(=O)NO)CCCCC)C(C)C",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "CCCCC[C@H](CC(=O)NO)C(=O)N[C@@H](C(C)C)C(=O)N1CCC[C@H]1CO",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "CCCCC[CH](CC(=O)NO)C(=O)N[CH](C(C)C)C(=O)N1CCC[CH]1CO",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "CCCCC[C@H](CC(=O)NO)C(=O)N[C@@H](C(C)C)C(=O)N1CCC[C@H]1CO",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "CCCCCC(CC(=O)NO)C(=O)NC(C(C)C)C(=O)N1CCCC1CO",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "InChI=1S/C19H35N3O5/c1-4-5-6-8-14(11-16(24)21-27)18(25)20-17(13(2)3)19(26)22-10-7-9-15(22)12-23/h13-15,17,23,27H,4-12H2,1-3H3,(H,20,25)(H,21,24)/t14-,15+,17+/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "BB2",
+    "descriptor": "XJLATMLVMSFZBN-VYDXJSESSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "BB2",
+    "identifier": "(2R)-N~4~-hydroxy-N~1~-[(1S)-1-{[(2S)-2-(hydroxymethyl)pyrrolidin-1-yl]carbonyl}-2-methylpropyl]-2-pentylbutanediamide",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "BB2",
+    "identifier": "(2R)-N'-hydroxy-N-[(2S)-1-[(2S)-2-(hydroxymethyl)pyrrolidin-1-yl]-3-methyl-1-oxo-butan-2-yl]-2-pentyl-butanediamide",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "BB2",
+   "drugbank_id": "DB04310",
+   "rcsb_id": "BB2"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C19H35N3O5/c1-4-5-6-8-14(11-16(24)21-27)18(25)20-17(13(2)3)19(26)22-10-7-9-15(22)12-23/h13-15,17,23,27H,4-12H2,1-3H3,(H,20,25)(H,21,24)/t14-,15+,17+/m1/s1",
+   "InChIKey": "XJLATMLVMSFZBN-VYDXJSESSA-N",
+   "SMILES": "CCCCCC(CC(=O)NO)C(=O)NC(C(C)C)C(=O)N1CCCC1CO",
+   "SMILES_stereo": "CCCCC[C@H](CC(=O)NO)C(=O)N[C@@H](C(C)C)C(=O)N1CCC[C@H]1CO",
+   "comp_id": "BB2"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 62,
+   "atom_count_chiral": 3,
+   "atom_count_heavy": 27,
+   "bond_count": 62,
+   "bond_count_aromatic": 0,
+   "comp_id": "BB2",
+   "initial_deposition_date": "2000-10-23T00:00:00.000+00:00",
+   "initial_release_date": "2001-10-17T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2021-03-01T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "BB2",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB04310",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "BB2",
+    "ordinal": 2,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "443600",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "BB2",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL308333",
+    "resource_name": "ChEMBL"
+   },
+   {
+    "comp_id": "BB2",
+    "ordinal": 4,
+    "related_mapping_method": "matching ChEMBL ID in Pharos",
+    "resource_accession_code": "CHEMBL308333",
+    "resource_name": "Pharos"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "BB2",
+    "name": "ACTINONIN",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "BB2",
+    "name": "2-[(FORMYL-HYDROXY-AMINO)-METHYL]-HEPTANOIC ACID [1-(2-HYDROXYMETHYL-PYRROLIDINE-1-CARBONYL)-2-METHYL-PROPYL]-AMIDE",
+    "ordinal": 2,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "BB2",
+    "name": "(2R)-N~4~-hydroxy-N~1~-[(1S)-1-{[(2S)-2-(hydroxymethyl)pyrrolidin-1-yl]carbonyl}-2-methylpropyl]-2-pentylbutanediamide",
+    "ordinal": 3,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "BB2",
+    "name": "(2R)-N'-hydroxy-N-[(2S)-1-[(2S)-2-(hydroxymethyl)pyrrolidin-1-yl]-3-methyl-1-oxo-butan-2-yl]-2-pentyl-butanediamide",
+    "ordinal": 4,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "BB2",
+    "name": "2-[(Formyl-Hydroxy-Amino)-Methyl]-Heptanoic Acid [1-(2-Hydroxymethyl-Pyrrolidine-1-Carbonyl)-2-Methyl-Propyl]-Amide",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P68826",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q93LE9",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase 1",
+    "ordinal": 3,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q819U0",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase 2",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q819K2",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q82ZJ0",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 6,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P68771",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase, mitochondrial",
+    "ordinal": 7,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9HBH1",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 8,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9I7A8",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 9,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A6K3",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase 2",
+    "ordinal": 10,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "O31410",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "BB2",
+    "interaction_type": "target",
+    "name": "Peptide deformylase",
+    "ordinal": 11,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q8NX78",
+    "reference_database_name": "UniProt"
+   }
+  ],
+  "rcsb_id": "BB2"
+ }
+}

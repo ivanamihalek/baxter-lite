@@ -150,22 +150,30 @@ anything is written.
 ## The neutral header
 
 ```
->3IOG
+>BX-B4AF87
 ATGATGAAAGGTTGGATGAAGTGTGGATTGGCCGGCGCCGTGGTGCTGATGGCGAGTTTCTGGGGTGGCAGCGTG
 …
 ```
 
-The header is the kit id and nothing else. It names no organism, gene, protein,
-accession or strain, and does not say "mutant", "variant" or "mutation". Tasks
-1 and 2 of the exercise are to find the gene and the species from the sequence
-alone. A header naming either, or giving an accession, hands both over for
-free. A word like "mutant" tells the student what to look for before they have
-compared the sequence with anything. The tests check the header against the
-strict pattern `>` + kit id, and check that it contains none of the names and
-accessions present in the fixture's blocks.
+The header is the kit's exercise code and nothing else: `BX-` followed by the
+first six hex digits of `sha256("baxter-lite:<kit_id>")`
+(`kitstate.exercise_code`), the same code the student slides show on their
+title slide (step 8). It names no organism, gene, protein, accession or strain,
+and does not say "mutant", "variant" or "mutation". Tasks 1 and 2 of the
+exercise are to find the gene and the species from the sequence alone. A header
+naming either, or giving an accession, hands both over for free. A word like
+"mutant" tells the student what to look for before they have compared the
+sequence with anything.
 
-The kit id itself is a PDB id, and so is a lead to the structure (see Known
-limitations).
+The header is not the kit id, because the kit id is a PDB id: `>1KZN` typed
+into a structure database leads straight to the protein and the organism.
+(Kits built before this rule had the kit id in the header; re-run this script
+with `--force`, or `scripts/09_make_kit.py --force`, to rewrite it. The
+step-9 validation pass refuses a header that contains the PDB id.)
+
+The tests check the header against the strict pattern `>BX-` + six hex digits,
+check that it is the code of the kit, and check that it contains neither the
+kit id nor any of the names and accessions present in the fixture's blocks.
 
 ## The `snv` block
 
@@ -366,11 +374,6 @@ restriction site was created or destroyed.
 
 ## Known limitations
 
-* **The kit id is a PDB id.** The header gives no organism, gene or accession,
-  but `>1KZN` is a valid PDB id. A student who tries it in a structure database
-  lands on the structure and, from it, the protein and the organism. If kits
-  are handed out as they are, rename the header or the kit before
-  distribution.
 * The restriction-site list is fixed in the script. It covers common 6- and
   8-cutters, not 4-cutters, which occur too often to avoid.
 * The transition preference is a plausibility heuristic. It does not model

@@ -24,9 +24,9 @@ under `tests/`.
 | 4  | Protein sequence and residue numbering map  | `scripts/04_protein_sequence.py` | done |
 | 5  | Fetch and validate the reference CDS        | `scripts/05_fetch_cds.py`     | done   |
 | 6  | Design the single-nucleotide substitution   | `scripts/06_make_snv.py`      | done   |
-| 7  | Teacher notes and visualisation scripts     | `scripts/07_teacher_notes.py` | todo   |
-| 8  | Localised student slide deck                | `scripts/08_student_slides.py` | todo  |
-| 9  | Build a whole kit and validate it           | `scripts/09_make_kit.py`      | todo   |
+| 7  | Teacher notes and visualisation scripts     | `scripts/07_teacher_notes.py` | done   |
+| 8  | Localised student slide deck                | `scripts/08_student_slides.py` | done  |
+| 9  | Build a whole kit and validate it           | `scripts/09_make_kit.py`      | done   |
 
 Steps 1–8 can be implemented in any order once step 0 exists, because each one
 reads its input from a committed test fixture as well as from a real kit

@@ -1,0 +1,1150 @@
+{
+  "candidate": {
+    "source": "https://www.rcsb.org/structure/7LR9",
+    "pdb_id": "7LR9",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/7LR9",
+    "title": "Crystal structure of KPC-2 S70G/T215P mutant with hydrolyzed imipenem",
+    "keywords": "KPC, Carbapenemase, Beta-lactamase, Hydrolase, Antibiotic Resistance, Enzyme, Beta-lactam, antibiotics, HYDROLASE-ANTIBIOTIC complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.47,
+    "organism": "Klebsiella pneumoniae",
+    "taxon_id": 573,
+    "gene": "KPC-2",
+    "protein_name": "Carbapenem-hydrolyzing beta-lactamase KPC-2",
+    "uniprot": "Q9F663",
+    "target_length": 268,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 268,
+        "description": "Carbapenem-hydrolyzing beta-lactamase KPC"
+      }
+    ],
+    "protein_entity_count": 1,
+    "chain_count": 2,
+    "assembly": "A1 (monomeric)",
+    "nonpolymer_ids": [
+      "8YF"
+    ],
+    "ligand_ids": [
+      "8YF"
+    ],
+    "ligands_of_interest": [
+      "8YF"
+    ],
+    "known_mutation": true,
+    "mutation": "S70G, T215P",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase"
+    ],
+    "vpr_themes_confirmed": [
+      "antibiotic resistance",
+      "beta-lactamase",
+      "carbapenemase"
+    ],
+    "search_pass": "A",
+    "score": 8.5,
+    "reasons": [
+      "+3.50 VPR theme: antibiotic resistance, beta-lactamase, carbapenemase",
+      "+3.00 described mutation (pdbx_mutation): S70G, T215P",
+      "+1.00 ligand: 8YF",
+      "+0.50 wwPDB ligand of interest: 8YF",
+      "+0.50 resolution 1.47 A"
+    ],
+    "other_entries": [
+      "7LLB",
+      "7LNL",
+      "8RWR",
+      "8RWS",
+      "8RWP",
+      "8AKM",
+      "8G2T",
+      "8G2R",
+      "8AKJ",
+      "8AKL",
+      "8AKK",
+      "8AKI",
+      "6XD7",
+      "6Z25",
+      "6Z24",
+      "6Z23",
+      "7LLH",
+      "6XJ8",
+      "3E2L",
+      "3E2K",
+      "6D15",
+      "6Z21",
+      "6D18",
+      "7UTB",
+      "5UJ4",
+      "6D16",
+      "6MEY",
+      "7LK8",
+      "5UJ3",
+      "6D17",
+      "6D19",
+      "3RXX",
+      "6M7I",
+      "2OV5",
+      "6MLL",
+      "8RWQ",
+      "8RWO",
+      "6XD5",
+      "6Z22",
+      "6MNP",
+      "7E9A",
+      "7U8S",
+      "7U9B",
+      "7UA7",
+      "5UL8"
+    ]
+  },
+  "created_utc": "2026-11-29T10:44:54Z",
+  "kit_id": "7LR9",
+  "ligand": {
+    "source": "https://files.rcsb.org/download/7LR9.cif.gz",
+    "structure_file": "work/7LR9.cif.gz",
+    "assembly": "1",
+    "cutoff_angstrom": 4.5,
+    "target_chain": "A",
+    "target_entity": {
+      "entity_id": "1",
+      "label_asym_id": "A",
+      "description": "Carbapenem-hydrolyzing beta-lactamase KPC",
+      "length": 268,
+      "uniprot": "Q9F663"
+    },
+    "chosen": {
+      "id": "8YF",
+      "entity_type": "non-polymer",
+      "entity_id": "2",
+      "chain": "A",
+      "label_asym_id": "C",
+      "auth_seq_id": 301,
+      "auth_ins_code": null,
+      "name": "(2R)-2-[(2S,3R)-1,3-bis(oxidanyl)-1-oxidanylidene-butan-2-yl]-4-(2-methanimidamidoethylsulfanyl)-2,3-dihydro-1H-pyrrole -5-carboxylic acid",
+      "formula": "C12 H19 N3 O5 S",
+      "copies": 1,
+      "target_chain": "A",
+      "heavy_atoms": 21,
+      "contact_residues": 17,
+      "buried_fraction": 0.73,
+      "buried_area": 596.16,
+      "plausible": true,
+      "score": 11.98,
+      "reasons": [
+        "+2.10 21 heavy atoms",
+        "-1.50 mean B 23.52 A^2 vs structure mean 11.66 A^2",
+        "+2.00 deep pocket, buried 72.95%",
+        "+2.00 17 contacting residues",
+        "+2.38 buried area 596.16 A^2",
+        "+3.00 annotated as subject of investigation",
+        "+2.00 contacts UniProt active site, binding site residues (label_seq_id 48, 51, 83, 108, 110, 144, 213, 215)"
+      ],
+      "forced": false
+    },
+    "rejected": [
+      {
+        "id": "HOH",
+        "entity_type": "water",
+        "entity_id": null,
+        "chain": null,
+        "label_asym_id": null,
+        "auth_seq_id": null,
+        "auth_ins_code": null,
+        "name": "water",
+        "formula": null,
+        "copies": 323,
+        "target_chain": null,
+        "heavy_atoms": null,
+        "contact_residues": null,
+        "buried_fraction": null,
+        "buried_area": null,
+        "plausible": false,
+        "score": null,
+        "reasons": [
+          "solvent (water)"
+        ],
+        "reason": "solvent (water)"
+      }
+    ],
+    "interface": [
+      {
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "residue": "CYS",
+        "min_distance": 3.69,
+        "contacts": 4,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.0
+      },
+      {
+        "auth_seq_id": 70,
+        "auth_ins_code": null,
+        "label_seq_id": 48,
+        "residue": "GLY",
+        "min_distance": 2.81,
+        "contacts": 7,
+        "buried_area": 4.79,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.05
+      },
+      {
+        "auth_seq_id": 73,
+        "auth_ins_code": null,
+        "label_seq_id": 51,
+        "residue": "LYS",
+        "min_distance": 2.79,
+        "contacts": 6,
+        "buried_area": 5.7,
+        "hydrogen_bond": true,
+        "salt_bridge": true,
+        "rsa": 0.02
+      },
+      {
+        "auth_seq_id": 105,
+        "auth_ins_code": null,
+        "label_seq_id": 83,
+        "residue": "TRP",
+        "min_distance": 3.85,
+        "contacts": 11,
+        "buried_area": 42.3,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.59
+      },
+      {
+        "auth_seq_id": 130,
+        "auth_ins_code": null,
+        "label_seq_id": 108,
+        "residue": "SER",
+        "min_distance": 2.73,
+        "contacts": 12,
+        "buried_area": 20.11,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.13
+      },
+      {
+        "auth_seq_id": 132,
+        "auth_ins_code": null,
+        "label_seq_id": 110,
+        "residue": "ASN",
+        "min_distance": 3.08,
+        "contacts": 4,
+        "buried_area": 10.23,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.05
+      },
+      {
+        "auth_seq_id": 166,
+        "auth_ins_code": null,
+        "label_seq_id": 144,
+        "residue": "GLU",
+        "min_distance": 4.06,
+        "contacts": 1,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.04
+      },
+      {
+        "auth_seq_id": 167,
+        "auth_ins_code": null,
+        "label_seq_id": 145,
+        "residue": "LEU",
+        "min_distance": 4.41,
+        "contacts": 1,
+        "buried_area": 5.03,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.37
+      },
+      {
+        "auth_seq_id": 170,
+        "auth_ins_code": null,
+        "label_seq_id": 148,
+        "residue": "ASN",
+        "min_distance": 3.64,
+        "contacts": 6,
+        "buried_area": 13.82,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.13
+      },
+      {
+        "auth_seq_id": 216,
+        "auth_ins_code": null,
+        "label_seq_id": 194,
+        "residue": "THR",
+        "min_distance": 3.94,
+        "contacts": 4,
+        "buried_area": 32.26,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.3
+      },
+      {
+        "auth_seq_id": 220,
+        "auth_ins_code": null,
+        "label_seq_id": 198,
+        "residue": "ARG",
+        "min_distance": 4.14,
+        "contacts": 3,
+        "buried_area": 4.56,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.02
+      },
+      {
+        "auth_seq_id": 234,
+        "auth_ins_code": null,
+        "label_seq_id": 212,
+        "residue": "LYS",
+        "min_distance": 3.29,
+        "contacts": 2,
+        "buried_area": 0.0,
+        "hydrogen_bond": true,
+        "salt_bridge": true,
+        "rsa": 0.0
+      },
+      {
+        "auth_seq_id": 235,
+        "auth_ins_code": null,
+        "label_seq_id": 213,
+        "residue": "THR",
+        "min_distance": 2.48,
+        "contacts": 14,
+        "buried_area": 12.42,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.07
+      },
+      {
+        "auth_seq_id": 236,
+        "auth_ins_code": null,
+        "label_seq_id": 214,
+        "residue": "GLY",
+        "min_distance": 3.65,
+        "contacts": 10,
+        "buried_area": 1.26,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.01
+      },
+      {
+        "auth_seq_id": 237,
+        "auth_ins_code": null,
+        "label_seq_id": 215,
+        "residue": "THR",
+        "min_distance": 2.7,
+        "contacts": 24,
+        "buried_area": 45.73,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.37
+      },
+      {
+        "auth_seq_id": 238,
+        "auth_ins_code": null,
+        "label_seq_id": 216,
+        "residue": "CYS",
+        "min_distance": 4.18,
+        "contacts": 4,
+        "buried_area": 4.46,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.11
+      },
+      {
+        "auth_seq_id": 276,
+        "auth_ins_code": null,
+        "label_seq_id": 253,
+        "residue": "GLU",
+        "min_distance": 3.79,
+        "contacts": 3,
+        "buried_area": 16.88,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.24
+      }
+    ]
+  },
+  "mutation": {
+    "source": "https://www.rcsb.org/structure/7LR9",
+    "weights_file": "data/mutation_weights.yaml",
+    "weights_sha256": "ec5c2f81631413f4db1f71525c589138197da53f6df5dca8361cd834c4935fb7",
+    "structure_file": "work/7LR9.cif.gz",
+    "target_chain": "A",
+    "known_mutation": {
+      "mutation": "S70G",
+      "accession": "https://www.rcsb.org/structure/7LR9",
+      "origin": "candidate block (pdbx_mutation): S70G, T215P",
+      "note": "",
+      "reference": null,
+      "residue": {
+        "auth_seq_id": 70,
+        "auth_ins_code": null,
+        "label_seq_id": 48,
+        "name": "GLY"
+      },
+      "entry_is_mutant": true,
+      "at_interface": true
+    },
+    "forced": null,
+    "top": 10,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 70,
+          "auth_ins_code": null,
+          "label_seq_id": 48,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "G",
+          "name": "GLY",
+          "from_letter": "S",
+          "from_name": "SER",
+          "label": "S70G"
+        },
+        "score": 6.03,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.33,
+          "polarity_change": 1.05,
+          "charge_change": 0.0,
+          "hydrogen_bond_loss": 1.35,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.8,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 2.5
+        },
+        "literature": {
+          "accession": "https://www.rcsb.org/structure/7LR9",
+          "origin": "candidate block (pdbx_mutation): S70G, T215P",
+          "mutation": "S70G",
+          "note": "",
+          "reference": null,
+          "entry_is_mutant": true
+        },
+        "rationale": "Ser70 of chain A touches the ligand at 2.81 A with 7 atom contacts, is almost completely buried (relative solvent accessibility 0.05) and sits in a tightly packed environment (53 heavy atoms within 6.00 A of its side chain, 96.36% of a full shell). The entry itself carries the glycine of the published mutant at this position, so the environment described here is the mutant's. Replacing it by glycine loses the hydrogen bond the serine makes to the ligand, which glycine cannot replace, replaces a polar side chain by the apolar one of glycine, which cannot take over its part of the interface, and leaves no side chain at all and makes the backbone at the interface more flexible. This substitution is on record rather than invented: candidate block (pdbx_mutation): S70G, T215P."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 69,
+          "auth_ins_code": null,
+          "label_seq_id": 47,
+          "name": "CYS"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "C",
+          "from_name": "CYS",
+          "label": "C69R"
+        },
+        "score": 8.02,
+        "components": {
+          "steric_clash": 1.73,
+          "cavity_creation": 0.0,
+          "polarity_change": 1.89,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 2.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Cys69 of chain A touches the ligand at 3.69 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by arginine introduces a positive charge into a buried site, where there is no counter-charge to balance it, breaks the disulfide bridge to CYS 238 (chain A), which holds this part of the fold, and buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 236,
+          "auth_ins_code": null,
+          "label_seq_id": 214,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G236R"
+        },
+        "score": 7.94,
+        "components": {
+          "steric_clash": 3.4,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.15,
+          "charge_change": 2.39,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Gly236 of chain A touches the ligand at 3.65 A with 10 atom contacts, is almost completely buried (relative solvent accessibility 0.01) and sits in a tightly packed environment (58 heavy atoms within 6.00 A of its side chain, 100.00% of a full shell). Replacing it by arginine adds 113.30 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 69,
+          "auth_ins_code": null,
+          "label_seq_id": 47,
+          "name": "CYS"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "C",
+          "from_name": "CYS",
+          "label": "C69K"
+        },
+        "score": 7.9,
+        "components": {
+          "steric_clash": 1.61,
+          "cavity_creation": 0.0,
+          "polarity_change": 1.89,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 2.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Cys69 of chain A touches the ligand at 3.69 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by lysine introduces a positive charge into a buried site, where there is no counter-charge to balance it, breaks the disulfide bridge to CYS 238 (chain A), which holds this part of the fold, and buries the polar side chain of lysine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 236,
+          "auth_ins_code": null,
+          "label_seq_id": 214,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G236K"
+        },
+        "score": 7.79,
+        "components": {
+          "steric_clash": 3.25,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.15,
+          "charge_change": 2.39,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Gly236 of chain A touches the ligand at 3.65 A with 10 atom contacts, is almost completely buried (relative solvent accessibility 0.01) and sits in a tightly packed environment (58 heavy atoms within 6.00 A of its side chain, 100.00% of a full shell). Replacing it by lysine adds 108.50 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and buries the polar side chain of lysine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 69,
+          "auth_ins_code": null,
+          "label_seq_id": 47,
+          "name": "CYS"
+        },
+        "replacement": {
+          "letter": "H",
+          "name": "HIS",
+          "from_letter": "C",
+          "from_name": "CYS",
+          "label": "C69H"
+        },
+        "score": 7.21,
+        "components": {
+          "steric_clash": 1.19,
+          "cavity_creation": 0.0,
+          "polarity_change": 1.62,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 2.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Cys69 of chain A touches the ligand at 3.69 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by histidine introduces a positive charge into a buried site, where there is no counter-charge to balance it, breaks the disulfide bridge to CYS 238 (chain A), which holds this part of the fold, and buries the polar side chain of histidine against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 234,
+          "auth_ins_code": null,
+          "label_seq_id": 212,
+          "name": "LYS"
+        },
+        "replacement": {
+          "letter": "P",
+          "name": "PRO",
+          "from_letter": "K",
+          "from_name": "LYS",
+          "label": "K234P"
+        },
+        "score": 7.14,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.67,
+          "polarity_change": 1.44,
+          "charge_change": 1.35,
+          "hydrogen_bond_loss": 0.68,
+          "proline_introduction": 3.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Lys234 of chain A touches the ligand at 3.29 A with 2 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (48 heavy atoms within 6.00 A of its side chain, 87.27% of a full shell). Replacing it by proline introduces a proline in the middle of a strand, which strains the backbone and distorts the whole contact, replaces a polar side chain by the apolar one of proline, which cannot take over its part of the interface, and removes the charge that holds the salt bridge to the ligand."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 73,
+          "auth_ins_code": null,
+          "label_seq_id": 51,
+          "name": "LYS"
+        },
+        "replacement": {
+          "letter": "P",
+          "name": "PRO",
+          "from_letter": "K",
+          "from_name": "LYS",
+          "label": "K73P"
+        },
+        "score": 7.12,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.66,
+          "polarity_change": 1.43,
+          "charge_change": 1.35,
+          "hydrogen_bond_loss": 0.68,
+          "proline_introduction": 3.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Lys73 of chain A touches the ligand at 2.79 A with 6 atom contacts, is almost completely buried (relative solvent accessibility 0.02) and sits in a tightly packed environment (45 heavy atoms within 6.00 A of its side chain, 81.82% of a full shell). Replacing it by proline introduces a proline in the middle of a helix, which strains the backbone and distorts the whole contact, replaces a polar side chain by the apolar one of proline, which cannot take over its part of the interface, and removes the charge that holds the salt bridge to the ligand."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 69,
+          "auth_ins_code": null,
+          "label_seq_id": 47,
+          "name": "CYS"
+        },
+        "replacement": {
+          "letter": "E",
+          "name": "GLU",
+          "from_letter": "C",
+          "from_name": "CYS",
+          "label": "C69E"
+        },
+        "score": 7.09,
+        "components": {
+          "steric_clash": 0.8,
+          "cavity_creation": 0.0,
+          "polarity_change": 1.89,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 2.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Cys69 of chain A touches the ligand at 3.69 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by glutamate introduces a negative charge into a buried site, where there is no counter-charge to balance it, breaks the disulfide bridge to CYS 238 (chain A), which holds this part of the fold, and buries the polar side chain of glutamate against an apolar part of the ligand, where there is nothing to satisfy it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 238,
+          "auth_ins_code": null,
+          "label_seq_id": 216,
+          "name": "CYS"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "C",
+          "from_name": "CYS",
+          "label": "C238R"
+        },
+        "score": 7.09,
+        "components": {
+          "steric_clash": 1.66,
+          "cavity_creation": 0.0,
+          "polarity_change": 1.79,
+          "charge_change": 2.27,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 2.0,
+          "similar_replacement": 0.0,
+          "weak_contact": -0.63,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Cys238 of chain A touches the ligand at 4.18 A with 4 atom contacts, is largely buried (relative solvent accessibility 0.11) and sits in a tightly packed environment (47 heavy atoms within 6.00 A of its side chain, 85.45% of a full shell). Replacing it by arginine introduces a positive charge into a buried site, where there is no counter-charge to balance it, breaks the disulfide bridge to CYS 69 (chain A), which holds this part of the fold, and buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it. The score is reduced because the residue barely touches the ligand (4 atom contacts, closest approach 4.18 A)."
+      }
+    ]
+  },
+  "pdb_id": "7LR9",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/Q9F663/entry",
+    "accession": "Q9F663",
+    "requested_accession": "Q9F663",
+    "accession_source": "mmCIF _struct_ref",
+    "accession_note": null,
+    "entry_name": "BLKPC_KLEPN",
+    "reviewed": true,
+    "protein_name": "Carbapenem-hydrolyzing beta-lactamase KPC-2",
+    "organism": "Klebsiella pneumoniae",
+    "taxon_id": 573,
+    "gene_names": [
+      "KPC-2"
+    ],
+    "sequence_version": 2,
+    "uniprot_sequence": "MSLYRRLVLLSCLSWPLAGFSATALTNLVAEPFAKLEQDFGGSIGVYAMDTGSGATVSYRAEERFPLCSSFKGFLAAAVLARSQQQAGLLDTPIRYGKNALVPWSPISEKYLTTGMTVAELSAAAVQYSDNAAANLLLKELGGPAGLTAFMRSIGDTTFRLDRWELELNSAIPGDARDTSSPRAVTESLQKLTLGSALAAPQRQQFVDWLKGNTTGNHRIRAAVPADWAVGDKTGTCGVYGTANDYAVVWPTGRAPIVLAVYTRAPNKDDKHSEAVIAAAARLALEGLGVNGQ",
+    "structure_file": "work/7LR9.cif.gz",
+    "chain": "A",
+    "entity_id": "1",
+    "label_asym_id": "A",
+    "entity_description": "Carbapenem-hydrolyzing beta-lactamase KPC",
+    "structure_source": {
+      "organism": "Klebsiella pneumoniae",
+      "taxon_id": 573,
+      "strain": null,
+      "gene": "bla, kpc, kpc1"
+    },
+    "seqres_sequence": "ATALTNLVAEPFAKLEQDFGGSIGVYAMDTGSGATVSYRAEERFPLCGSFKGFLAAAVLARSQQQAGLLDTPIRYGKNALVPWSPISEKYLTTGMTVAELSAAAVQYSDNAAANLLLKELGGPAGLTAFMRSIGDTTFRLDRWELELNSAIPGDARDTSSPRAVTESLQKLTLGSALAAPQRQQFVDWLKGNPTGNHRIRAAVPADWAVGDKTGTCGVYGTANDYAVVWPTGRAPIVLAVYTRAPNKDDKHSEAVIAAAARLALEGLG",
+    "alignment": {
+      "method": "Bio.Align.PairwiseAligner, global, BLOSUM62",
+      "open_gap_score": -10.0,
+      "extend_gap_score": -0.5,
+      "end_gap_score": 0.0,
+      "aligned_columns": 268,
+      "identical": 266,
+      "identity": 0.9925,
+      "seqres_coverage": 1.0,
+      "uniprot_coverage": 0.9147,
+      "internal_gaps": 0,
+      "internal_gap_residues": 0,
+      "trimmed_terminal_pairs": {
+        "n_terminal": 0,
+        "c_terminal": 0,
+        "annotated_tag": 0
+      },
+      "score": 1358.0
+    },
+    "min_identity": 0.95,
+    "crosscheck": [],
+    "conflicts": [
+      {
+        "class": "not_in_construct",
+        "position": "N-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": null,
+        "author": null,
+        "uniprot": [
+          1,
+          21
+        ],
+        "structure_residues": null,
+        "uniprot_residues": "MSLYRRLVLLSCLSWPLAGFS",
+        "description": "N-terminal not in construct: UniProt 1-21 (21 residues) is not part of the deposited construct"
+      },
+      {
+        "class": "unresolved",
+        "position": "N-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          1,
+          4
+        ],
+        "author": [
+          "22",
+          "25"
+        ],
+        "uniprot": [
+          22,
+          25
+        ],
+        "structure_residues": "ATAL",
+        "uniprot_residues": "ATAL",
+        "description": "unresolved N-terminal residues: label_seq_id 1-4, author 22-25, UniProt 22-25 (4 residues) have no coordinates"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          48,
+          48
+        ],
+        "author": [
+          "70",
+          "70"
+        ],
+        "uniprot": [
+          69,
+          69
+        ],
+        "structure_residues": "G",
+        "uniprot_residues": "S",
+        "description": "engineered mutation: UniProt Ser69 is Gly70 in the structure (author numbering, label_seq_id 48)"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          193,
+          193
+        ],
+        "author": [
+          "215",
+          "215"
+        ],
+        "uniprot": [
+          214,
+          214
+        ],
+        "structure_residues": "P",
+        "uniprot_residues": "T",
+        "description": "engineered mutation: UniProt Thr214 is Pro215 in the structure (author numbering, label_seq_id 193)"
+      },
+      {
+        "class": "not_in_construct",
+        "position": "C-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": null,
+        "author": null,
+        "uniprot": [
+          290,
+          293
+        ],
+        "structure_residues": null,
+        "uniprot_residues": "VNGQ",
+        "description": "C-terminal not in construct: UniProt 290-293 (4 residues) is not part of the deposited construct"
+      }
+    ],
+    "mapping": [
+      {
+        "label_seq_id": [
+          1,
+          36
+        ],
+        "author": [
+          "22",
+          "57"
+        ],
+        "uniprot": [
+          22,
+          57
+        ]
+      },
+      {
+        "label_seq_id": [
+          37,
+          230
+        ],
+        "author": [
+          "59",
+          "252"
+        ],
+        "uniprot": [
+          58,
+          251
+        ]
+      },
+      {
+        "label_seq_id": [
+          231,
+          268
+        ],
+        "author": [
+          "254",
+          "291"
+        ],
+        "uniprot": [
+          252,
+          289
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "rank": 1,
+        "label": "S70G",
+        "auth_seq_id": 70,
+        "auth_ins_code": null,
+        "label_seq_id": 48,
+        "uniprot_position": 69,
+        "structure_residue": "GLY",
+        "uniprot_residue": "SER",
+        "replacement": "GLY",
+        "p_notation": "p.Ser69Gly",
+        "note": "the structure carries the engineered glycine; the natural CDS encodes serine"
+      },
+      {
+        "rank": 2,
+        "label": "C69R",
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "uniprot_position": 68,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "ARG",
+        "p_notation": "p.Cys68Arg",
+        "note": null
+      },
+      {
+        "rank": 3,
+        "label": "G236R",
+        "auth_seq_id": 236,
+        "auth_ins_code": null,
+        "label_seq_id": 214,
+        "uniprot_position": 235,
+        "structure_residue": "GLY",
+        "uniprot_residue": "GLY",
+        "replacement": "ARG",
+        "p_notation": "p.Gly235Arg",
+        "note": null
+      },
+      {
+        "rank": 4,
+        "label": "C69K",
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "uniprot_position": 68,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "LYS",
+        "p_notation": "p.Cys68Lys",
+        "note": null
+      },
+      {
+        "rank": 5,
+        "label": "G236K",
+        "auth_seq_id": 236,
+        "auth_ins_code": null,
+        "label_seq_id": 214,
+        "uniprot_position": 235,
+        "structure_residue": "GLY",
+        "uniprot_residue": "GLY",
+        "replacement": "LYS",
+        "p_notation": "p.Gly235Lys",
+        "note": null
+      },
+      {
+        "rank": 6,
+        "label": "C69H",
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "uniprot_position": 68,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "HIS",
+        "p_notation": "p.Cys68His",
+        "note": null
+      },
+      {
+        "rank": 7,
+        "label": "K234P",
+        "auth_seq_id": 234,
+        "auth_ins_code": null,
+        "label_seq_id": 212,
+        "uniprot_position": 233,
+        "structure_residue": "LYS",
+        "uniprot_residue": "LYS",
+        "replacement": "PRO",
+        "p_notation": "p.Lys233Pro",
+        "note": null
+      },
+      {
+        "rank": 8,
+        "label": "K73P",
+        "auth_seq_id": 73,
+        "auth_ins_code": null,
+        "label_seq_id": 51,
+        "uniprot_position": 72,
+        "structure_residue": "LYS",
+        "uniprot_residue": "LYS",
+        "replacement": "PRO",
+        "p_notation": "p.Lys72Pro",
+        "note": null
+      },
+      {
+        "rank": 9,
+        "label": "C69E",
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "uniprot_position": 68,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "GLU",
+        "p_notation": "p.Cys68Glu",
+        "note": null
+      },
+      {
+        "rank": 10,
+        "label": "C238R",
+        "auth_seq_id": 238,
+        "auth_ins_code": null,
+        "label_seq_id": 216,
+        "uniprot_position": 237,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "ARG",
+        "p_notation": "p.Cys237Arg",
+        "note": null
+      }
+    ],
+    "fasta": {
+      "uniprot": "work/protein_uniprot.fasta",
+      "seqres": "work/protein_seqres.fasta"
+    }
+  },
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:54Z",
+      "args": {
+        "kit_id": "7LR9",
+        "root": "kits",
+        "pdb": "7LR9",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/09_make_kit.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:54Z",
+      "args": {
+        "pdb": null,
+        "from_candidates": "candidates.json",
+        "top": 8,
+        "lang": [
+          "all"
+        ],
+        "root": "kits",
+        "force": false,
+        "keep_going": false,
+        "validate_only": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/02_pick_ligand.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:54Z",
+      "args": {
+        "kit_dir": "kits/7LR9",
+        "ligand": null,
+        "chain": null,
+        "cutoff": 4.5,
+        "assembly": null,
+        "list": false,
+        "force": false,
+        "no_annotations": false,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:54Z",
+      "args": {
+        "kit_dir": "kits/7LR9",
+        "residue": null,
+        "to": null,
+        "top": 10,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": false,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/04_protein_sequence.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:54Z",
+      "args": {
+        "kit_dir": "kits/7LR9",
+        "uniprot": null,
+        "min_identity": 0.95,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": false,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1
+}

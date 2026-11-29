@@ -1,0 +1,11 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P0AGG8.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "P0AGG8",
+  "features": [],
+  "extraAttributes": {
+   "uniParcId": "UPI0000137030"
+  }
+ }
+}

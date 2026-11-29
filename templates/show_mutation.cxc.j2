@@ -1,0 +1,31 @@
+{#- ChimeraX script of one Baxter-lite kit. Residue numbers are PDB author numbers. -#}
+{% set lig_spec = ("#1/" ~ ligand_site.chain ~ ":" ~ ligand_site.number ~ " & :" ~ ligand_site.id) if ligand_site.number is not none else ("#1/" ~ ligand_site.chain) %}
+# Baxter-lite kit {{ kit_id }}: {{ numbering.p_notation_author }} ({{ snv.p_notation }} in UniProt numbering)
+# next to ligand {{ ligand_site.id }} of PDB entry {{ pdb_id }}.
+# Residue numbers are PDB author numbers, as ChimeraX reads them from the entry.
+# Run with:  chimerax {{ files.cxc | replace("teacher/", "") }}
+close session
+open {{ pdb_id }}
+delete solvent
+hide #1 atoms
+cartoon #1 & protein
+color #1 & protein lightgray target c
+transparency #1 & protein 50 target c
+set bgColor white
+graphics silhouettes true
+lighting soft
+
+name lig {{ lig_spec }}
+name mut #1/{{ site.chain }}:{{ site.author }} & protein
+
+show lig atoms
+style lig stick
+color lig & C forestgreen
+show mut atoms
+style mut stick
+color mut & C magenta
+
+hbonds mut restrict lig reveal true color orange radius 0.08 name polar_contacts
+label mut residues text "{{ site.label }}" height 1.0 color black
+
+view lig | mut

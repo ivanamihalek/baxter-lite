@@ -1,0 +1,221 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/IM2",
+ "body": {
+  "chem_comp": {
+   "formula": "C12 H19 N3 O4 S",
+   "formula_weight": 301.362,
+   "id": "IM2",
+   "name": "(5R)-5-[(1S,2R)-1-formyl-2-hydroxypropyl]-3-[(2-{[(E)-iminomethyl]amino}ethyl)sulfanyl]-4,5-dihydro-1H-pyrrole-2-carbox\nylic acid",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "1999-07-13T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "IM2",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "IM2",
+    "date": "1999-07-13T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "IM2",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify name",
+    "comp_id": "IM2",
+    "date": "2011-07-12T00:00:00.000+00:00",
+    "ordinal": 3
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "IM2",
+    "date": "2011-11-16T00:00:00.000+00:00",
+    "ordinal": 4
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "IM2",
+    "date": "2020-06-05T00:00:00.000+00:00",
+    "ordinal": 5
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "IM2",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 6
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "IM2",
+    "descriptor": "O=C(O)C1=C(SCCNC=[N@H])CC(N1)C(C=O)C(O)C",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "InChI=1S/C12H19N3O4S/c1-7(17)8(5-16)9-4-10(11(15-9)12(18)19)20-3-2-14-6-13/h5-9,15,17H,2-4H2,1H3,(H2,13,14)(H,18,19)/t7-,8-,9-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "UACUABDJLSUFFC-IWSPIJDZSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "C[C@@H](O)[C@@H](C=O)[C@H]1CC(=C(N1)C(O)=O)SCCNC=N",
+    "program": "CACTVS",
+    "program_version": "3.370",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "C[CH](O)[CH](C=O)[CH]1CC(=C(N1)C(O)=O)SCCNC=N",
+    "program": "CACTVS",
+    "program_version": "3.370",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "[H]/N=C/NCCSC1=C(N[C@H](C1)[C@H](C=O)[C@@H](C)O)C(=O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "IM2",
+    "descriptor": "CC(C(C=O)C1CC(=C(N1)C(=O)O)SCCNC=N)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "IM2",
+    "identifier": "(5R)-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-3-[(2-{[(E)-iminomethyl]amino}ethyl)sulfanyl]-4,5-dihydro-1H-pyrrole-2-carboxylic acid",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "IM2",
+    "identifier": "(2R)-4-(2-methanimidamidoethylsulfanyl)-2-[(2S,3R)-3-oxidanyl-1-oxidanylidene-butan-2-yl]-2,3-dihydro-1H-pyrrole-5-carboxylic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C7",
+    "modified_residue_id": "CYS",
+    "modified_residue_id_linking_atom": "SG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "CYS"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C7",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "IM2",
+   "rcsb_id": "IM2"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C12H19N3O4S/c1-7(17)8(5-16)9-4-10(11(15-9)12(18)19)20-3-2-14-6-13/h5-9,15,17H,2-4H2,1H3,(H2,13,14)(H,18,19)/t7-,8-,9-/m1/s1",
+   "InChIKey": "UACUABDJLSUFFC-IWSPIJDZSA-N",
+   "SMILES": "CC(C(C=O)C1CC(=C(N1)C(=O)O)SCCNC=N)O",
+   "SMILES_stereo": "[H]/N=C/NCCSC1=C(N[C@H](C1)[C@H](C=O)[C@@H](C)O)C(=O)O",
+   "comp_id": "IM2"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 39,
+   "atom_count_chiral": 3,
+   "atom_count_heavy": 20,
+   "bond_count": 39,
+   "bond_count_aromatic": 0,
+   "comp_id": "IM2",
+   "initial_deposition_date": "1999-07-13T00:00:00.000+00:00",
+   "initial_release_date": "1999-09-02T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "IM2",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "5288621",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "IM2",
+    "name": "(5R)-5-[(1S,2R)-1-formyl-2-hydroxypropyl]-3-[(2-{[(E)-iminomethyl]amino}ethyl)sulfanyl]-4,5-dihydro-1H-pyrrole-2-carbox\nylic acid",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "IM2",
+    "name": "IMIPENEM, open form",
+    "ordinal": 2,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "IM2",
+    "name": "N-FORMIMIDOYL-THIENAMYCINE, open form",
+    "ordinal": 3,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "IM2",
+    "name": "(5R)-5-[(2S,3R)-3-hydroxy-1-oxobutan-2-yl]-3-[(2-{[(E)-iminomethyl]amino}ethyl)sulfanyl]-4,5-dihydro-1H-pyrrole-2-carboxylic acid",
+    "ordinal": 4,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "IM2",
+    "name": "(2R)-4-(2-methanimidamidoethylsulfanyl)-2-[(2S,3R)-3-oxidanyl-1-oxidanylidene-butan-2-yl]-2,3-dihydro-1H-pyrrole-5-carboxylic acid",
+    "ordinal": 5,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "IM2"
+ }
+}

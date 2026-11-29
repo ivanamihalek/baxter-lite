@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/E6Z0R3.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\",\"primaryAccession\":\"E6Z0R3\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"FN645515\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"CBI82701.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI0001F4D345\"}}"
+}

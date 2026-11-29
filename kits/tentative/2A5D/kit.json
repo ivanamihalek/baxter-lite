@@ -1,0 +1,1494 @@
+{
+  "candidate": {
+    "source": "https://www.rcsb.org/structure/2A5D",
+    "pdb_id": "2A5D",
+    "entity_id": "2",
+    "url": "https://www.rcsb.org/structure/2A5D",
+    "title": "Structural basis for the activation of cholera toxin by human ARF6-GTP",
+    "keywords": "PROTEIN TRANSPORT/TRANSFERASE, PROTEIN TRANSPORT-TRANSFERASE complex",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.8,
+    "organism": "Vibrio cholerae",
+    "taxon_id": 666,
+    "gene": "ctxA",
+    "protein_name": "Cholera enterotoxin subunit A",
+    "uniprot": "P01555",
+    "target_length": 193,
+    "polymer_entities": [
+      {
+        "entity_id": "1",
+        "type": "Protein",
+        "length": 175,
+        "description": "ADP-ribosylation factor 6"
+      },
+      {
+        "entity_id": "2",
+        "type": "Protein",
+        "length": 193,
+        "description": "Cholera enterotoxin, A chain"
+      }
+    ],
+    "protein_entity_count": 2,
+    "chain_count": 2,
+    "assembly": "A1, B1 (dimeric)",
+    "nonpolymer_ids": [
+      "MG",
+      "GTP",
+      "NA",
+      "GOL"
+    ],
+    "ligand_ids": [
+      "GTP"
+    ],
+    "ligands_of_interest": [
+      "GTP"
+    ],
+    "known_mutation": true,
+    "mutation": "E110D, E112D, C187S",
+    "mutation_source": "pdbx_mutation",
+    "vpr_themes": [
+      "toxin"
+    ],
+    "vpr_themes_confirmed": [
+      "toxin"
+    ],
+    "search_pass": "A",
+    "score": 8.5,
+    "reasons": [
+      "+3.00 VPR theme: toxin",
+      "+3.00 described mutation (pdbx_mutation): E110D, E112D, C187S",
+      "+1.00 ligand: GTP",
+      "+0.50 wwPDB ligand of interest: GTP",
+      "+0.50 protein partner (2 protein entities)",
+      "+0.50 resolution 1.80 A"
+    ],
+    "other_entries": [
+      "1S5D",
+      "2A5F",
+      "2A5G",
+      "8OXS",
+      "8Q6I",
+      "1S5F",
+      "1S5B",
+      "1S5C",
+      "1S5E",
+      "8QRE",
+      "1XTC"
+    ]
+  },
+  "cds": {
+    "source": "https://www.ebi.ac.uk/ena/browser/view/CAA41590.1",
+    "database": "ENA",
+    "resolution": "UniProt EMBL cross-reference -> ENA browser API",
+    "accessions": {
+      "protein_id": "CAA41590.1",
+      "nucleotide": "X58785.1",
+      "location": "X58785.1:204..980"
+    },
+    "protein_id": "CAA41590.1",
+    "uniprot_accession": "P01555",
+    "organism": "Vibrio cholerae",
+    "strain": "classical strain 569B",
+    "taxon_id": 666,
+    "gene": null,
+    "product": "cholera toxin A protein (CTA)",
+    "length_nt": 777,
+    "codon_table": 11,
+    "record_transl_table": 11,
+    "sequence": "ATGGTAAAGATAATATTTGTGTTTTTTATTTTCTTATCATCATTTTCATATGCAAATGATGATAAGTTATATCGGGCAGATTCTAGACCTCCTGATGAAATAAAGCAGTCAGGTGGTCTTATGCCAAGAGGACAGAGTGAGTACTTTGACCGAGGTACTCAAATGAATATCAACCTTTATGATCATGCAAGAGGAACTCAGACGGGATTTGTTAGGCACGATGATGGATATGTTTCCACCTCAATTAGTTTGAGAAGTGCCCACTTAGTGGGTCAAACTATATTGTCTGGTCATTCTACTTATTATATATATGTTATAGCCACTGCACCCAACATGTTTAACGTTAATGATGTATTAGGGGCATACAGTCCTCATCCAGATGAACAAGAAGTTTCTGCTTTAGGTGGGATTCCATACTCCCAAATATATGGATGGTATCGAGTTCATTTTGGGGTGCTTGATGAACAATTACATCGTAATAGGGGCTACAGAGATAGATATTACAGTAACTTAGATATTGCTCCAGCAGCAGATGGTTATGGATTGGCAGGTTTCCCTCCGGAGCATAGAGCTTGGAGGGAAGAGCCGTGGATTCATCATGCACCGCCGGGTTGTGGGAATGCTCCAAGATCATCGATGAGTAATACTTGCGATGAAAAAACCCAAAGTCTAGGTGTAAAATTCCTTGACGAATACCAATCTAAAGTTAAAAGACAAATATTTTCAGGCTATCAATCTGATATTGATACACATAATAGAATTAAGGATGAATTATGA",
+    "translation_check": {
+      "passed": true,
+      "codon_table": 11,
+      "length_divisible_by_three": true,
+      "start_codon": "ATG",
+      "stop_codon": "TGA",
+      "internal_stops": [],
+      "uniprot_accession": "P01555",
+      "uniprot_length": 258,
+      "translation_length": 258,
+      "translation_identical": true,
+      "codon_offset": 0,
+      "tolerances": []
+    },
+    "strain_matches_structure": false,
+    "structure_strain": "ATCC 39315 / El Tor Inaba N16961",
+    "structure_strain_source": "UniProt organism",
+    "notes": [
+      "strain mismatch: the CDS is from strain classical strain 569B, the structure from ATCC 39315 / El Tor Inaba N16961 (UniProt organism); strain differences may show up as further sequence differences"
+    ],
+    "candidates": [
+      {
+        "database": "ENA",
+        "protein_id": "CAA24995.1",
+        "nucleotide_accession": "X00171.1",
+        "location": "X00171.1:516..1292",
+        "organism": "Vibrio cholerae",
+        "strain": null,
+        "strain_matches_structure": null,
+        "outcome": "rejected",
+        "reason": "the translation differs from UniProt P01555 at 1 of the compared positions: 213 M->I (codon ATC) [UniProt numbering, UniProt->translation]"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "CAA41590.1",
+        "nucleotide_accession": "X58785.1",
+        "location": "X58785.1:204..980",
+        "organism": "Vibrio cholerae",
+        "strain": "classical strain 569B",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "BAA06290.1",
+        "nucleotide_accession": "D30053.1",
+        "location": "D30053.1:110..886",
+        "organism": "Vibrio cholerae O139",
+        "strain": "1854",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "CAA41592.1",
+        "nucleotide_accession": "X58786.1",
+        "location": "X58786.1:169..945",
+        "organism": "Vibrio cholerae",
+        "strain": "eltor 2125",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "AAA27514.1",
+        "nucleotide_accession": "K02679.1",
+        "location": "K02679.1:142..777",
+        "organism": "Vibrio cholerae",
+        "strain": null,
+        "strain_matches_structure": null,
+        "outcome": "rejected",
+        "reason": "the record marks the CDS K02679.1:142..777 as partial"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "AAD51359.1",
+        "nucleotide_accession": "AF175708.1",
+        "location": "AF175708.1:1872..2648",
+        "organism": "Vibrio cholerae",
+        "strain": "KNIH002",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "AAF94614.1",
+        "nucleotide_accession": "AE003852.1",
+        "location": "complement(AE003852.1:1567338..1568114)",
+        "organism": "Vibrio cholerae O1 biovar El Tor str. N16961",
+        "strain": "N16961",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "AAA27572.1",
+        "nucleotide_accession": "K01170.1",
+        "location": "K01170.1:1..141",
+        "organism": "Vibrio cholerae",
+        "strain": null,
+        "strain_matches_structure": null,
+        "outcome": "rejected",
+        "reason": "the translation differs from UniProt P01555 at 44 of the compared positions (first 5 shown): 2 V->S (codon AGT), 3 K->N (codon AAT), 4 I->T (codon ACT), 5 I->C (codon TGC), 6 F->D (codon GAT) [UniProt numbering, UniProt->translation]; the translation has 46 aa, UniProt P01555 258 aa"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "BAA06288.1",
+        "nucleotide_accession": "D30052.1",
+        "location": "D30052.1:113..889",
+        "organism": "Vibrio cholerae O37",
+        "strain": "S7",
+        "strain_matches_structure": false,
+        "outcome": "rejected",
+        "reason": "the translation differs from UniProt P01555 at 1 of the compared positions: 46 S->N (codon AAT) [UniProt numbering, UniProt->translation]"
+      }
+    ],
+    "fasta": "work/reference_cds.fasta"
+  },
+  "created_utc": "2026-11-29T10:44:56Z",
+  "kit_id": "2A5D",
+  "ligand": {
+    "source": "https://files.rcsb.org/download/2A5D.cif.gz",
+    "structure_file": "work/2A5D.cif.gz",
+    "assembly": "1",
+    "cutoff_angstrom": 4.5,
+    "target_chain": "B",
+    "target_entity": {
+      "entity_id": "2",
+      "label_asym_id": "B",
+      "description": "Cholera enterotoxin, A chain",
+      "length": 193,
+      "uniprot": "P01555"
+    },
+    "chosen": {
+      "id": "NA",
+      "entity_type": "metal",
+      "entity_id": "5",
+      "chain": "B",
+      "label_asym_id": "E",
+      "auth_seq_id": 326,
+      "auth_ins_code": null,
+      "name": "SODIUM ION",
+      "formula": "Na 1",
+      "copies": 1,
+      "target_chain": "B",
+      "heavy_atoms": 1,
+      "contact_residues": 6,
+      "buried_fraction": 0.99,
+      "buried_area": 100.98,
+      "plausible": true,
+      "score": 5.3,
+      "reasons": [
+        "+2.00 metal site: 5 protein coordination partners (ASN 1 O, LEU 153 O, THR 90 O, THR 90 OG1, TYR 150 O)",
+        "+0.00 on the additive list, kept because it is protein-coordinated",
+        "+2.00 deep pocket, buried 98.96%",
+        "+0.90 6 contacting residues",
+        "+0.40 buried area 100.98 A^2"
+      ],
+      "forced": false
+    },
+    "rejected": [
+      {
+        "id": "1",
+        "entity_type": "polymer",
+        "entity_id": "1",
+        "chain": "A",
+        "label_asym_id": "A",
+        "auth_seq_id": null,
+        "auth_ins_code": null,
+        "name": "ADP-ribosylation factor 6",
+        "formula": null,
+        "copies": 1,
+        "target_chain": "B",
+        "heavy_atoms": 1294,
+        "contact_residues": 26,
+        "buried_fraction": null,
+        "buried_area": 1907.43,
+        "plausible": true,
+        "score": 4.77,
+        "reasons": [
+          "+4.77 substantial interface 1907.43 A^2"
+        ],
+        "reason": "outscored by NA B:326 (4.77 vs 5.30)"
+      },
+      {
+        "id": "GOL",
+        "entity_type": "non-polymer",
+        "entity_id": "6",
+        "chain": "B",
+        "label_asym_id": "F",
+        "auth_seq_id": 1496,
+        "auth_ins_code": null,
+        "name": "GLYCEROL",
+        "formula": "C3 H8 O3",
+        "copies": 1,
+        "target_chain": "B",
+        "heavy_atoms": 6,
+        "contact_residues": 7,
+        "buried_fraction": 0.92,
+        "buried_area": 219.83,
+        "plausible": false,
+        "score": -2.57,
+        "reasons": [
+          "-4.00 buffer, salt or cryoprotectant component",
+          "-1.50 6 heavy atoms",
+          "-1.00 occupancy 0.60",
+          "+2.00 deep pocket, buried 91.79%",
+          "+1.05 7 contacting residues",
+          "+0.88 buried area 219.83 A^2"
+        ],
+        "reason": "buffer, salt or cryoprotectant component; 6 heavy atoms; occupancy 0.60"
+      },
+      {
+        "id": "GTP",
+        "entity_type": "non-polymer",
+        "entity_id": "4",
+        "chain": "A",
+        "label_asym_id": "D",
+        "auth_seq_id": 1230,
+        "auth_ins_code": null,
+        "name": "GUANOSINE-5'-TRIPHOSPHATE",
+        "formula": "C10 H16 N5 O14 P3",
+        "copies": 1,
+        "target_chain": null,
+        "heavy_atoms": 32,
+        "contact_residues": null,
+        "buried_fraction": null,
+        "buried_area": null,
+        "plausible": false,
+        "score": null,
+        "reasons": [
+          "no contact with the target chain (B) within 4.50 A"
+        ],
+        "reason": "no contact with the target chain (B) within 4.50 A"
+      },
+      {
+        "id": "HOH",
+        "entity_type": "water",
+        "entity_id": null,
+        "chain": null,
+        "label_asym_id": null,
+        "auth_seq_id": null,
+        "auth_ins_code": null,
+        "name": "water",
+        "formula": null,
+        "copies": 291,
+        "target_chain": null,
+        "heavy_atoms": null,
+        "contact_residues": null,
+        "buried_fraction": null,
+        "buried_area": null,
+        "plausible": false,
+        "score": null,
+        "reasons": [
+          "solvent (water)"
+        ],
+        "reason": "solvent (water)"
+      },
+      {
+        "id": "MG",
+        "entity_type": "metal",
+        "entity_id": "3",
+        "chain": "A",
+        "label_asym_id": "C",
+        "auth_seq_id": 1231,
+        "auth_ins_code": null,
+        "name": "MAGNESIUM ION",
+        "formula": "Mg 2",
+        "copies": 1,
+        "target_chain": null,
+        "heavy_atoms": 1,
+        "contact_residues": null,
+        "buried_fraction": null,
+        "buried_area": null,
+        "plausible": false,
+        "score": null,
+        "reasons": [
+          "no contact with the target chain (B) within 4.50 A"
+        ],
+        "reason": "no contact with the target chain (B) within 4.50 A"
+      }
+    ],
+    "interface": [
+      {
+        "auth_seq_id": 1,
+        "auth_ins_code": null,
+        "label_seq_id": 2,
+        "residue": "ASN",
+        "min_distance": 2.43,
+        "contacts": 3,
+        "buried_area": 2.23,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.48
+      },
+      {
+        "auth_seq_id": 90,
+        "auth_ins_code": null,
+        "label_seq_id": 91,
+        "residue": "THR",
+        "min_distance": 2.28,
+        "contacts": 6,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.04
+      },
+      {
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 92,
+        "residue": "ALA",
+        "min_distance": 4.37,
+        "contacts": 1,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.0
+      },
+      {
+        "auth_seq_id": 150,
+        "auth_ins_code": null,
+        "label_seq_id": 151,
+        "residue": "TYR",
+        "min_distance": 2.51,
+        "contacts": 4,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.0
+      },
+      {
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "residue": "LEU",
+        "min_distance": 2.43,
+        "contacts": 5,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.0
+      },
+      {
+        "auth_seq_id": 154,
+        "auth_ins_code": null,
+        "label_seq_id": 155,
+        "residue": "ASP",
+        "min_distance": 4.28,
+        "contacts": 2,
+        "buried_area": 0.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.36
+      }
+    ]
+  },
+  "mutation": {
+    "source": "computed",
+    "weights_file": "data/mutation_weights.yaml",
+    "weights_sha256": "ec5c2f81631413f4db1f71525c589138197da53f6df5dca8361cd834c4935fb7",
+    "structure_file": "work/2A5D.cif.gz",
+    "target_chain": "B",
+    "known_mutation": null,
+    "forced": null,
+    "top": 10,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 91,
+          "auth_ins_code": null,
+          "label_seq_id": 92,
+          "name": "ALA"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "A",
+          "from_name": "ALA",
+          "label": "A91R"
+        },
+        "score": 6.37,
+        "components": {
+          "steric_clash": 2.27,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": -1.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Ala91 of chain B touches the ligand at 4.37 A with 1 atom contact, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by arginine buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and adds 84.80 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside. The score is reduced because the residue barely touches the ligand (1 atom contact, closest approach 4.37 A)."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 91,
+          "auth_ins_code": null,
+          "label_seq_id": 92,
+          "name": "ALA"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "A",
+          "from_name": "ALA",
+          "label": "A91K"
+        },
+        "score": 6.24,
+        "components": {
+          "steric_clash": 2.14,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": -1.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Ala91 of chain B touches the ligand at 4.37 A with 1 atom contact, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by lysine buries the polar side chain of lysine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and adds 80.00 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside. The score is reduced because the residue barely touches the ligand (1 atom contact, closest approach 4.37 A)."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 153,
+          "auth_ins_code": null,
+          "label_seq_id": 154,
+          "name": "LEU"
+        },
+        "replacement": {
+          "letter": "D",
+          "name": "ASP",
+          "from_letter": "L",
+          "from_name": "LEU",
+          "label": "L153D"
+        },
+        "score": 5.77,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.67,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Leu153 of chain B touches the ligand at 2.43 A with 5 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (42 heavy atoms within 6.00 A of its side chain, 76.36% of a full shell). Replacing it by aspartate buries the polar side chain of aspartate against an apolar part of the ligand, where there is nothing to satisfy it, introduces a negative charge into a buried site, where there is no counter-charge to balance it, and takes 55.60 A^3 of side-chain volume out of a buried site, leaving a cavity and losing the contact surface the leucine makes with the ligand."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 91,
+          "auth_ins_code": null,
+          "label_seq_id": 92,
+          "name": "ALA"
+        },
+        "replacement": {
+          "letter": "H",
+          "name": "HIS",
+          "from_letter": "A",
+          "from_name": "ALA",
+          "label": "A91H"
+        },
+        "score": 5.56,
+        "components": {
+          "steric_clash": 1.73,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.43,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": -1.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Ala91 of chain B touches the ligand at 4.37 A with 1 atom contact, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by histidine buries the polar side chain of histidine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and adds 64.60 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside. The score is reduced because the residue barely touches the ligand (1 atom contact, closest approach 4.37 A)."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 153,
+          "auth_ins_code": null,
+          "label_seq_id": 154,
+          "name": "LEU"
+        },
+        "replacement": {
+          "letter": "E",
+          "name": "GLU",
+          "from_letter": "L",
+          "from_name": "LEU",
+          "label": "L153E"
+        },
+        "score": 5.44,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.34,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Leu153 of chain B touches the ligand at 2.43 A with 5 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (42 heavy atoms within 6.00 A of its side chain, 76.36% of a full shell). Replacing it by glutamate buries the polar side chain of glutamate against an apolar part of the ligand, where there is nothing to satisfy it, introduces a negative charge into a buried site, where there is no counter-charge to balance it, and takes 28.30 A^3 of side-chain volume out of a buried site, leaving a cavity and losing the contact surface the leucine makes with the ligand."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 91,
+          "auth_ins_code": null,
+          "label_seq_id": 92,
+          "name": "ALA"
+        },
+        "replacement": {
+          "letter": "E",
+          "name": "GLU",
+          "from_letter": "A",
+          "from_name": "ALA",
+          "label": "A91E"
+        },
+        "score": 5.43,
+        "components": {
+          "steric_clash": 1.33,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": -1.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Ala91 of chain B touches the ligand at 4.37 A with 1 atom contact, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (49 heavy atoms within 6.00 A of its side chain, 89.09% of a full shell). Replacing it by glutamate buries the polar side chain of glutamate against an apolar part of the ligand, where there is nothing to satisfy it, introduces a negative charge into a buried site, where there is no counter-charge to balance it, and adds 49.80 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside. The score is reduced because the residue barely touches the ligand (1 atom contact, closest approach 4.37 A)."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 153,
+          "auth_ins_code": null,
+          "label_seq_id": 154,
+          "name": "LEU"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "L",
+          "from_name": "LEU",
+          "label": "L153R"
+        },
+        "score": 5.25,
+        "components": {
+          "steric_clash": 0.15,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Leu153 of chain B touches the ligand at 2.43 A with 5 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (42 heavy atoms within 6.00 A of its side chain, 76.36% of a full shell). Replacing it by arginine buries the polar side chain of arginine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and adds 6.70 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 153,
+          "auth_ins_code": null,
+          "label_seq_id": 154,
+          "name": "LEU"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "L",
+          "from_name": "LEU",
+          "label": "L153K"
+        },
+        "score": 5.14,
+        "components": {
+          "steric_clash": 0.04,
+          "cavity_creation": 0.0,
+          "polarity_change": 2.7,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Leu153 of chain B touches the ligand at 2.43 A with 5 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (42 heavy atoms within 6.00 A of its side chain, 76.36% of a full shell). Replacing it by lysine buries the polar side chain of lysine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and adds 1.90 A^3 of side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand or the surrounding main chain aside."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 153,
+          "auth_ins_code": null,
+          "label_seq_id": 154,
+          "name": "LEU"
+        },
+        "replacement": {
+          "letter": "H",
+          "name": "HIS",
+          "from_letter": "L",
+          "from_name": "LEU",
+          "label": "L153H"
+        },
+        "score": 4.99,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.16,
+          "polarity_change": 2.43,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Leu153 of chain B touches the ligand at 2.43 A with 5 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a tightly packed environment (42 heavy atoms within 6.00 A of its side chain, 76.36% of a full shell). Replacing it by histidine buries the polar side chain of histidine against an apolar part of the ligand, where there is nothing to satisfy it, introduces a positive charge into a buried site, where there is no counter-charge to balance it, and takes 13.50 A^3 of side-chain volume out of a buried site, leaving a cavity and losing the contact surface the leucine makes with the ligand."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 150,
+          "auth_ins_code": null,
+          "label_seq_id": 151,
+          "name": "TYR"
+        },
+        "replacement": {
+          "letter": "D",
+          "name": "ASP",
+          "from_letter": "Y",
+          "from_name": "TYR",
+          "label": "Y150D"
+        },
+        "score": 4.74,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 0.99,
+          "polarity_change": 1.35,
+          "charge_change": 2.4,
+          "hydrogen_bond_loss": 0.0,
+          "proline_introduction": 0.0,
+          "glycine_introduction": 0.0,
+          "cysteine_introduction": 0.0,
+          "disulfide_broken": 0.0,
+          "similar_replacement": 0.0,
+          "weak_contact": 0.0,
+          "poorly_ordered": 0.0,
+          "known_vpr": 0.0
+        },
+        "literature": null,
+        "rationale": "Tyr150 of chain B touches the ligand at 2.51 A with 4 atom contacts, is almost completely buried (relative solvent accessibility 0.00) and sits in a moderately packed environment (36 heavy atoms within 6.00 A of its side chain, 65.45% of a full shell). Replacing it by aspartate introduces a negative charge into a buried site, where there is no counter-charge to balance it, buries the polar side chain of aspartate against an apolar part of the ligand, where there is nothing to satisfy it, and takes 82.50 A^3 of side-chain volume out of a buried site, leaving a cavity and losing the contact surface the tyrosine makes with the ligand."
+      }
+    ]
+  },
+  "pdb_id": "2A5D",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/P01555/entry",
+    "accession": "P01555",
+    "requested_accession": "P01555",
+    "accession_source": "mmCIF _struct_ref",
+    "accession_note": null,
+    "entry_name": "CHTA_VIBCH",
+    "reviewed": true,
+    "protein_name": "Cholera enterotoxin subunit A",
+    "organism": "Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961)",
+    "taxon_id": 243277,
+    "gene_names": [
+      "ctxA"
+    ],
+    "sequence_version": 1,
+    "uniprot_sequence": "MVKIIFVFFIFLSSFSYANDDKLYRADSRPPDEIKQSGGLMPRGQSEYFDRGTQMNINLYDHARGTQTGFVRHDDGYVSTSISLRSAHLVGQTILSGHSTYYIYVIATAPNMFNVNDVLGAYSPHPDEQEVSALGGIPYSQIYGWYRVHFGVLDEQLHRNRGYRDRYYSNLDIAPAADGYGLAGFPPEHRAWREEPWIHHAPPGCGNAPRSSMSNTCDEKTQSLGVKFLDEYQSKVKRQIFSGYQSDIDTHNRIKDEL",
+    "structure_file": "work/2A5D.cif.gz",
+    "chain": "B",
+    "entity_id": "2",
+    "label_asym_id": "B",
+    "entity_description": "Cholera enterotoxin, A chain",
+    "structure_source": {
+      "organism": "Vibrio cholerae",
+      "taxon_id": 666,
+      "strain": null,
+      "gene": "ctxA, toxA"
+    },
+    "seqres_sequence": "SNDDKLYRADSRPPDEIKQSGGLMPRGQSEYFDRGTQMNINLYDHARGTQTGFVRHDDGYVSTSISLRSAHLVGQTILSGHSTYYIYVIATAPNMFNVNDVLGAYSPHPDDQDVSALGGIPYSQIYGWYRVHFGVLDEQLHRNRGYRDRYYSNLDIAPAADGYGLAGFPPEHRAWREEPWIHHAPPGSGNAPR",
+    "alignment": {
+      "method": "Bio.Align.PairwiseAligner, global, BLOSUM62",
+      "open_gap_score": -10.0,
+      "extend_gap_score": -0.5,
+      "end_gap_score": 0.0,
+      "aligned_columns": 192,
+      "identical": 189,
+      "identity": 0.9844,
+      "seqres_coverage": 0.9948,
+      "uniprot_coverage": 0.7442,
+      "internal_gaps": 0,
+      "internal_gap_residues": 0,
+      "trimmed_terminal_pairs": {
+        "n_terminal": 0,
+        "c_terminal": 0,
+        "annotated_tag": 1
+      },
+      "score": 1045.0
+    },
+    "min_identity": 0.95,
+    "crosscheck": [],
+    "conflicts": [
+      {
+        "class": "not_in_construct",
+        "position": "N-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": null,
+        "author": null,
+        "uniprot": [
+          1,
+          18
+        ],
+        "structure_residues": null,
+        "uniprot_residues": "MVKIIFVFFIFLSSFSYA",
+        "description": "N-terminal not in construct: UniProt 1-18 (18 residues) is not part of the deposited construct"
+      },
+      {
+        "class": "cloning_artefact",
+        "position": "N-terminal",
+        "annotated": true,
+        "details": "cloning artifact",
+        "label_seq_id": [
+          1,
+          1
+        ],
+        "author": [
+          "0",
+          "0"
+        ],
+        "uniprot": null,
+        "structure_residues": "S",
+        "uniprot_residues": null,
+        "description": "N-terminal cloning artefact: SEQRES S (label_seq_id 1, author 0) is not in UniProt P01555"
+      },
+      {
+        "class": "unresolved",
+        "position": "N-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          1,
+          1
+        ],
+        "author": [
+          "0",
+          "0"
+        ],
+        "uniprot": null,
+        "structure_residues": "S",
+        "uniprot_residues": null,
+        "description": "unresolved N-terminal residues: label_seq_id 1, author 0, UniProt - (1 residues) have no coordinates"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          111,
+          111
+        ],
+        "author": [
+          "110",
+          "110"
+        ],
+        "uniprot": [
+          128,
+          128
+        ],
+        "structure_residues": "D",
+        "uniprot_residues": "E",
+        "description": "engineered mutation: UniProt Glu128 is Asp110 in the structure (author numbering, label_seq_id 111)"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          113,
+          113
+        ],
+        "author": [
+          "112",
+          "112"
+        ],
+        "uniprot": [
+          130,
+          130
+        ],
+        "structure_residues": "D",
+        "uniprot_residues": "E",
+        "description": "engineered mutation: UniProt Glu130 is Asp112 in the structure (author numbering, label_seq_id 113)"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          188,
+          188
+        ],
+        "author": [
+          "187",
+          "187"
+        ],
+        "uniprot": [
+          205,
+          205
+        ],
+        "structure_residues": "S",
+        "uniprot_residues": "C",
+        "description": "engineered mutation: UniProt Cys205 is Ser187 in the structure (author numbering, label_seq_id 188)"
+      },
+      {
+        "class": "unresolved",
+        "position": "C-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          189,
+          193
+        ],
+        "author": [
+          "188",
+          "192"
+        ],
+        "uniprot": [
+          206,
+          210
+        ],
+        "structure_residues": "GNAPR",
+        "uniprot_residues": "GNAPR",
+        "description": "unresolved C-terminal residues: label_seq_id 189-193, author 188-192, UniProt 206-210 (5 residues) have no coordinates"
+      },
+      {
+        "class": "not_in_construct",
+        "position": "C-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": null,
+        "author": null,
+        "uniprot": [
+          211,
+          258
+        ],
+        "structure_residues": null,
+        "uniprot_residues": "SSMSNTCDEKTQSLGVKFLDEYQSKVKRQIFSGYQSDIDTHNRIKDEL",
+        "description": "C-terminal not in construct: UniProt 211-258 (48 residues) is not part of the deposited construct"
+      }
+    ],
+    "mapping": [
+      {
+        "label_seq_id": [
+          1,
+          1
+        ],
+        "author": [
+          "0",
+          "0"
+        ],
+        "uniprot": null
+      },
+      {
+        "label_seq_id": [
+          2,
+          193
+        ],
+        "author": [
+          "1",
+          "192"
+        ],
+        "uniprot": [
+          19,
+          210
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "rank": 1,
+        "label": "A91R",
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 92,
+        "uniprot_position": 109,
+        "structure_residue": "ALA",
+        "uniprot_residue": "ALA",
+        "replacement": "ARG",
+        "p_notation": "p.Ala109Arg",
+        "note": null
+      },
+      {
+        "rank": 2,
+        "label": "A91K",
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 92,
+        "uniprot_position": 109,
+        "structure_residue": "ALA",
+        "uniprot_residue": "ALA",
+        "replacement": "LYS",
+        "p_notation": "p.Ala109Lys",
+        "note": null
+      },
+      {
+        "rank": 3,
+        "label": "L153D",
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "uniprot_position": 171,
+        "structure_residue": "LEU",
+        "uniprot_residue": "LEU",
+        "replacement": "ASP",
+        "p_notation": "p.Leu171Asp",
+        "note": null
+      },
+      {
+        "rank": 4,
+        "label": "A91H",
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 92,
+        "uniprot_position": 109,
+        "structure_residue": "ALA",
+        "uniprot_residue": "ALA",
+        "replacement": "HIS",
+        "p_notation": "p.Ala109His",
+        "note": null
+      },
+      {
+        "rank": 5,
+        "label": "L153E",
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "uniprot_position": 171,
+        "structure_residue": "LEU",
+        "uniprot_residue": "LEU",
+        "replacement": "GLU",
+        "p_notation": "p.Leu171Glu",
+        "note": null
+      },
+      {
+        "rank": 6,
+        "label": "A91E",
+        "auth_seq_id": 91,
+        "auth_ins_code": null,
+        "label_seq_id": 92,
+        "uniprot_position": 109,
+        "structure_residue": "ALA",
+        "uniprot_residue": "ALA",
+        "replacement": "GLU",
+        "p_notation": "p.Ala109Glu",
+        "note": null
+      },
+      {
+        "rank": 7,
+        "label": "L153R",
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "uniprot_position": 171,
+        "structure_residue": "LEU",
+        "uniprot_residue": "LEU",
+        "replacement": "ARG",
+        "p_notation": "p.Leu171Arg",
+        "note": null
+      },
+      {
+        "rank": 8,
+        "label": "L153K",
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "uniprot_position": 171,
+        "structure_residue": "LEU",
+        "uniprot_residue": "LEU",
+        "replacement": "LYS",
+        "p_notation": "p.Leu171Lys",
+        "note": null
+      },
+      {
+        "rank": 9,
+        "label": "L153H",
+        "auth_seq_id": 153,
+        "auth_ins_code": null,
+        "label_seq_id": 154,
+        "uniprot_position": 171,
+        "structure_residue": "LEU",
+        "uniprot_residue": "LEU",
+        "replacement": "HIS",
+        "p_notation": "p.Leu171His",
+        "note": null
+      },
+      {
+        "rank": 10,
+        "label": "Y150D",
+        "auth_seq_id": 150,
+        "auth_ins_code": null,
+        "label_seq_id": 151,
+        "uniprot_position": 168,
+        "structure_residue": "TYR",
+        "uniprot_residue": "TYR",
+        "replacement": "ASP",
+        "p_notation": "p.Tyr168Asp",
+        "note": null
+      }
+    ],
+    "fasta": {
+      "uniprot": "work/protein_uniprot.fasta",
+      "seqres": "work/protein_seqres.fasta"
+    }
+  },
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:56Z",
+      "args": {
+        "kit_id": "2A5D",
+        "root": "kits",
+        "pdb": "2A5D",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/09_make_kit.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:56Z",
+      "args": {
+        "pdb": null,
+        "from_candidates": "candidates.json",
+        "top": 8,
+        "lang": [
+          "all"
+        ],
+        "root": "kits",
+        "force": false,
+        "keep_going": false,
+        "validate_only": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/02_pick_ligand.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "ligand": null,
+        "chain": null,
+        "cutoff": 4.5,
+        "assembly": null,
+        "list": false,
+        "force": false,
+        "no_annotations": false,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "residue": null,
+        "to": null,
+        "top": 10,
+        "weights": "/home/ivana/academia/teaching/baxter-lite/data/mutation_weights.yaml",
+        "explain": false,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/04_protein_sequence.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "uniprot": null,
+        "min_identity": 0.95,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/05_fetch_cds.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "cds": null,
+        "accession": null,
+        "table": 11,
+        "prefer_strain": null,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/07_teacher_notes.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "render": false,
+        "template": "/home/ivana/academia/teaching/baxter-lite/templates/teacher_notes.md.j2",
+        "output": null,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/08_student_slides.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:44:57Z",
+      "args": {
+        "kit_dir": "kits/2A5D",
+        "lang": [
+          "en",
+          "es",
+          "zh",
+          "ja",
+          "hr"
+        ],
+        "mode": "practice",
+        "template": null,
+        "font": null,
+        "output": null,
+        "check": false,
+        "force": false,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1,
+  "snv": {
+    "source": "computed",
+    "candidate_rank": 6,
+    "candidate_label": "A91E",
+    "picked": false,
+    "uniprot_accession": "P01555",
+    "uniprot_position": 109,
+    "cds_source": "https://www.ebi.ac.uk/ena/browser/view/CAA41590.1",
+    "codon_table": 11,
+    "codon_offset": 0,
+    "codon_number": 109,
+    "codon_position": 2,
+    "cds_position": 326,
+    "ref_base": "C",
+    "alt_base": "A",
+    "codon_ref": "GCA",
+    "codon_alt": "GAA",
+    "c_notation": "c.326C>A",
+    "p_notation": "p.Ala109Glu",
+    "p_numbering": "UniProt P01555",
+    "numbering": {
+      "chain": "B",
+      "author_residue": "91",
+      "label_seq_id": 92,
+      "uniprot_position": 109,
+      "cds_codon": 109,
+      "p_notation_uniprot": "p.Ala109Glu",
+      "p_notation_author": "p.Ala91Glu",
+      "author_equals_uniprot": false,
+      "author_scheme": "sequential",
+      "author_minus_uniprot": [
+        -18
+      ],
+      "insertion_codes": [],
+      "skipped_author_numbers": [],
+      "note": "Ala91 of chain B in the structure (PDB author numbering) is Ala109 in UniProt P01555 and codon 109 of the CDS. A student who translates the CDS from its start codon counts 109; the structure file, and usually the literature, say 91. The author numbering is UniProt shifted by -18."
+    },
+    "substitution_type": "transversion",
+    "restriction_sites": {
+      "enzymes_checked": [
+        "BamHI",
+        "BglII",
+        "ClaI",
+        "EcoRI",
+        "EcoRV",
+        "HindIII",
+        "KpnI",
+        "NcoI",
+        "NdeI",
+        "NheI",
+        "NotI",
+        "PstI",
+        "SacI",
+        "SalI",
+        "SmaI",
+        "SpeI",
+        "XbaI",
+        "XhoI"
+      ],
+      "created": [],
+      "destroyed": []
+    },
+    "skipped_candidates": [
+      {
+        "rank": 1,
+        "label": "A91R",
+        "reason": "needs 2 nucleotide changes (GCA Ala -> Arg)"
+      },
+      {
+        "rank": 2,
+        "label": "A91K",
+        "reason": "needs 2 nucleotide changes (GCA Ala -> Lys)"
+      },
+      {
+        "rank": 3,
+        "label": "L153D",
+        "reason": "needs 3 nucleotide changes (TTA Leu -> Asp)"
+      },
+      {
+        "rank": 4,
+        "label": "A91H",
+        "reason": "needs 3 nucleotide changes (GCA Ala -> His)"
+      },
+      {
+        "rank": 5,
+        "label": "L153E",
+        "reason": "needs 2 nucleotide changes (TTA Leu -> Glu)"
+      }
+    ],
+    "discarded_alternatives": [
+      {
+        "c_notation": "c.325G>A",
+        "cds_position": 325,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "A",
+        "codon_alt": "ACA",
+        "amino_acid": "Thr",
+        "type": "transition",
+        "reason": "gives Thr, not Glu"
+      },
+      {
+        "c_notation": "c.325G>C",
+        "cds_position": 325,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "C",
+        "codon_alt": "CCA",
+        "amino_acid": "Pro",
+        "type": "transversion",
+        "reason": "gives Pro, not Glu"
+      },
+      {
+        "c_notation": "c.325G>T",
+        "cds_position": 325,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "T",
+        "codon_alt": "TCA",
+        "amino_acid": "Ser",
+        "type": "transversion",
+        "reason": "gives Ser, not Glu"
+      },
+      {
+        "c_notation": "c.326C>G",
+        "cds_position": 326,
+        "codon_position": 2,
+        "ref_base": "C",
+        "alt_base": "G",
+        "codon_alt": "GGA",
+        "amino_acid": "Gly",
+        "type": "transversion",
+        "reason": "gives Gly, not Glu"
+      },
+      {
+        "c_notation": "c.326C>T",
+        "cds_position": 326,
+        "codon_position": 2,
+        "ref_base": "C",
+        "alt_base": "T",
+        "codon_alt": "GTA",
+        "amino_acid": "Val",
+        "type": "transition",
+        "reason": "gives Val, not Glu"
+      },
+      {
+        "c_notation": "c.327A>C",
+        "cds_position": 327,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "C",
+        "codon_alt": "GCC",
+        "amino_acid": "Ala",
+        "type": "transversion",
+        "reason": "synonymous (GCC still encodes Ala)"
+      },
+      {
+        "c_notation": "c.327A>G",
+        "cds_position": 327,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "G",
+        "codon_alt": "GCG",
+        "amino_acid": "Ala",
+        "type": "transition",
+        "reason": "synonymous (GCG still encodes Ala)"
+      },
+      {
+        "c_notation": "c.327A>T",
+        "cds_position": 327,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "T",
+        "codon_alt": "GCT",
+        "amino_acid": "Ala",
+        "type": "transversion",
+        "reason": "synonymous (GCT still encodes Ala)"
+      }
+    ],
+    "verification": {
+      "nucleotide_differences": 1,
+      "residue_differences": 1,
+      "internal_stops": [],
+      "translation_length": 258
+    },
+    "student_fasta": "student/sequence.fasta",
+    "student_plain": null,
+    "wrap": 60
+  }
+}

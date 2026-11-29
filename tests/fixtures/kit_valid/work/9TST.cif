@@ -1,0 +1,109 @@
+# Synthetic structure for tests/test_09_make_kit.py, written by
+# tests/fixtures/make_kit_valid.py: one CA atom per residue of chain A (author numbers
+# 11-29) and one atom of the ligand FXL 101.
+data_9TST
+_entry.id 9TST
+
+_cell.entry_id 9TST
+_cell.length_a 1
+_cell.length_b 1
+_cell.length_c 1
+_cell.angle_alpha 90
+_cell.angle_beta 90
+_cell.angle_gamma 90
+
+_symmetry.entry_id 9TST
+_symmetry.space_group_name_H-M ''
+
+loop_
+_entity.id
+_entity.type
+A polymer
+FXL! non-polymer
+
+loop_
+_entity_poly.entity_id
+_entity_poly.type
+_entity_poly.pdbx_strand_id
+_entity_poly.pdbx_seq_one_letter_code
+A polypeptide(L) A ?
+
+
+
+loop_
+_chem_comp.id
+_chem_comp.type
+ALA .
+ARG .
+ASN .
+ASP .
+FXL .
+GLN .
+GLU .
+GLY .
+HIS .
+ILE .
+LEU .
+LYS .
+MET .
+PHE .
+PRO .
+SER .
+THR .
+TRP .
+TYR .
+VAL .
+
+loop_
+_struct_asym.id
+_struct_asym.entity_id
+Axp A
+Ax1 FXL!
+
+
+
+loop_
+_atom_type.symbol
+C
+
+
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1 C CA . MET Axp A . ? 0 0 0 1 20 ? 11 A 1
+ATOM 2 C CA . LYS Axp A . ? 3.8 0 0 1 20 ? 12 A 1
+ATOM 3 C CA . TRP Axp A . ? 7.6 0 0 1 20 ? 13 A 1
+ATOM 4 C CA . GLY Axp A . ? 11.4 0 0 1 20 ? 14 A 1
+ATOM 5 C CA . LEU Axp A . ? 15.2 0 0 1 20 ? 15 A 1
+ATOM 6 C CA . SER Axp A . ? 19 0 0 1 20 ? 16 A 1
+ATOM 7 C CA . GLU Axp A . ? 22.8 0 0 1 20 ? 17 A 1
+ATOM 8 C CA . PHE Axp A . ? 26.6 0 0 1 20 ? 18 A 1
+ATOM 9 C CA . HIS Axp A . ? 30.4 0 0 1 20 ? 19 A 1
+ATOM 10 C CA . ASP Axp A . ? 34.2 0 0 1 20 ? 20 A 1
+ATOM 11 C CA . PRO Axp A . ? 38 0 0 1 20 ? 21 A 1
+ATOM 12 C CA . THR Axp A . ? 41.8 0 0 1 20 ? 22 A 1
+ATOM 13 C CA . ILE Axp A . ? 45.6 0 0 1 20 ? 23 A 1
+ATOM 14 C CA . ALA Axp A . ? 49.4 0 0 1 20 ? 24 A 1
+ATOM 15 C CA . TYR Axp A . ? 53.2 0 0 1 20 ? 25 A 1
+ATOM 16 C CA . ARG Axp A . ? 57 0 0 1 20 ? 26 A 1
+ATOM 17 C CA . VAL Axp A . ? 60.8 0 0 1 20 ? 27 A 1
+ATOM 18 C CA . ASN Axp A . ? 64.6 0 0 1 20 ? 28 A 1
+ATOM 19 C CA . GLN Axp A . ? 68.4 0 0 1 20 ? 29 A 1
+HETATM 20 C C1 . FXL Ax1 FXL! . ? 15.2 0 0 1 20 ? 101 A 1

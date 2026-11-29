@@ -1,0 +1,58 @@
+# Student slide deck, English. This is the reference file: every other i18n/<lang>.yaml must have exactly these
+# keys. Placeholders in braces ({code}, {file}, {pdb}) are filled in by scripts/08_student_slides.py and must appear
+# in the same keys in every language. Never name a database, tool or website here (data/forbidden_terms.yaml); the
+# one exception is task4.statement_practice, which is used only in practice mode and is exempt from the check.
+
+meta:
+  language_name: English
+
+title:
+  heading: One sequence, one change
+  subtitle: A bacterial bioinformatics exercise
+  code: "Exercise code: {code}"
+  sequence: "You receive one nucleotide sequence, on the next slide and in the file {file}. Everything else you find yourself."
+
+instructions:
+  title: Instructions
+  bullet1: Answer in this presentation. After each task slide, add your own slides with your answers.
+  bullet2: Show rather than write. Take screenshots of what you found and annotate them with arrows, circles and short labels. Avoid slides full of bullet points.
+  bullet3: On every answer slide, show where and how you found the answer — the resource, what you gave it, what it returned.
+  bullet4: Use any search engine or AI assistant to find suitable resources on the web and to learn how to use them. An AI assistant is never a source, though. Cite the resource in which you found the answer yourself.
+  sequence_label: "Your sequence (also in the file {file}):"
+
+task1:
+  title: Task 1 — Which gene, which species?
+  statement: Identify the gene this sequence comes from and the bacterial species it belongs to.
+  bullet1: Which known sequences are most similar to yours, and how similar are they?
+  bullet2: Do the best matches agree on one gene and one species?
+  bullet3: How sure are you, and what would make you surer?
+  answer: "On your slides: an annotated screenshot of the best matches, with the gene and the species marked."
+
+task2:
+  title: Task 2 — What does the protein do?
+  statement: Describe the role of the gene product in the bacterium.
+  bullet1: Which reaction or process is the protein part of?
+  bullet2: Where in the cell does it work, and with which partners?
+  bullet3: Why does the bacterium need it?
+  answer: "On your slides: annotated screenshots of the sources that describe what the protein does."
+
+task3:
+  title: Task 3 — Find the change
+  statement: Find where your sequence differs from the reference sequence, and work out the change at the protein level.
+  bullet1: Which reference sequence did you compare against, and why that one?
+  bullet2: At which nucleotide position is the difference, and in which codon?
+  bullet3: Which amino acid is replaced, by which one, and at what position?
+  answer: "On your slides: the alignment around the difference, annotated, and the change written like this example: c.100A>G and p.Lys34Glu (position in the coding sequence, position in the protein)."
+
+task4:
+  title: Task 4 — Show it and explain it
+  statement: >-
+    Find a structure of the protein. Make an image that shows where the change sits relative to the bound partner.
+    Propose how the change could increase virulence, pathogenicity or drug resistance.
+  statement_practice: >-
+    Consider a structure with the PDB identifier {pdb}. Make an image that shows where the change sits relative to the
+    bound partner. Propose how the change could increase virulence, pathogenicity or drug resistance.
+  bullet1: What is bound to the protein in the structure, and what does it do?
+  bullet2: How close is the changed residue to the bound partner, and which contacts does it make?
+  bullet3: How could the new residue alter those contacts, and what would that mean for the bacterium?
+  answer: "On your slides: an image of the structure with the changed residue and the bound partner clearly marked, and your proposal in one or two sentences."

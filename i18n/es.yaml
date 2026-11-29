@@ -1,0 +1,55 @@
+# Student slide deck, Spanish. Same keys and placeholders as i18n/en.yaml.
+
+meta:
+  language_name: Español
+
+title:
+  heading: Una secuencia, un cambio
+  subtitle: Ejercicio de bioinformática bacteriana
+  code: "Código del ejercicio: {code}"
+  sequence: "Recibes una sola secuencia de nucleótidos, en la diapositiva siguiente y en el archivo {file}. Todo lo demás lo encuentras tú."
+
+instructions:
+  title: Instrucciones
+  bullet1: Responde en esta misma presentación. Después de cada diapositiva de tarea, añade tus propias diapositivas con tus respuestas.
+  bullet2: Muestra en lugar de escribir. Haz capturas de pantalla de lo que encuentres y anótalas con flechas, círculos y etiquetas breves. Evita las diapositivas llenas de viñetas.
+  bullet3: En cada diapositiva de respuesta, muestra dónde y cómo encontraste la respuesta — el recurso, lo que le diste y lo que te devolvió.
+  bullet4: Puedes usar cualquier buscador o asistente de IA para encontrar recursos adecuados en la web y aprender a usarlos. Pero un asistente de IA nunca es una fuente. Cita el recurso en el que tú mismo encontraste la respuesta.
+  sequence_label: "Tu secuencia (también en el archivo {file}):"
+
+task1:
+  title: Tarea 1 — ¿Qué gen y qué especie?
+  statement: Identifica de qué gen procede esta secuencia y a qué especie bacteriana pertenece.
+  bullet1: ¿Qué secuencias conocidas se parecen más a la tuya, y cuánto se parecen?
+  bullet2: ¿Coinciden los mejores resultados en un mismo gen y una misma especie?
+  bullet3: ¿Hasta qué punto estás seguro, y qué te haría estarlo más?
+  answer: "En tus diapositivas: una captura anotada de los mejores resultados, con el gen y la especie señalados."
+
+task2:
+  title: Tarea 2 — ¿Qué hace la proteína?
+  statement: Describe la función del producto del gen en la bacteria.
+  bullet1: ¿En qué reacción o proceso participa la proteína?
+  bullet2: ¿En qué parte de la célula actúa, y con qué otras moléculas?
+  bullet3: ¿Para qué la necesita la bacteria?
+  answer: "En tus diapositivas: capturas anotadas de las fuentes que describen qué hace la proteína."
+
+task3:
+  title: Tarea 3 — Encuentra el cambio
+  statement: Localiza dónde difiere tu secuencia de la secuencia de referencia y deduce qué cambio produce en la proteína.
+  bullet1: ¿Con qué secuencia de referencia la has comparado, y por qué con esa?
+  bullet2: ¿En qué posición de nucleótido está la diferencia, y en qué codón?
+  bullet3: ¿Qué aminoácido se sustituye, por cuál y en qué posición?
+  answer: "En tus diapositivas: el alineamiento alrededor de la diferencia, anotado, y el cambio escrito como en este ejemplo: c.100A>G y p.Lys34Glu (posición en la secuencia codificante, posición en la proteína)."
+
+task4:
+  title: Tarea 4 — Muéstralo y explícalo
+  statement: >-
+    Busca una estructura de la proteína. Prepara una imagen que muestre dónde está el cambio respecto a la molécula
+    unida. Propón cómo podría aumentar la virulencia, la patogenicidad o la resistencia a fármacos.
+  statement_practice: >-
+    Trabaja con la estructura de identificador PDB {pdb}. Prepara una imagen que muestre dónde está el cambio respecto
+    a la molécula unida. Propón cómo podría aumentar la virulencia, la patogenicidad o la resistencia a fármacos.
+  bullet1: ¿Qué está unido a la proteína en la estructura, y qué función tiene?
+  bullet2: ¿A qué distancia está el residuo cambiado de la molécula unida, y qué contactos forma?
+  bullet3: ¿Cómo podría el nuevo residuo alterar esos contactos, y qué supondría para la bacteria?
+  answer: "En tus diapositivas: una imagen de la estructura con el residuo cambiado y la molécula unida bien señalados, y tu propuesta en una o dos frases."

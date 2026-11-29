@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-28T10:00:00Z",
+  "kit_id": "1ABC",
+  "pdb_id": "1ABC",
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {
+        "kit_id": "1ABC",
+        "root": "kits",
+        "pdb": "1ABC",
+        "force": false,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1
+}

@@ -145,6 +145,77 @@ other script having been run.
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+* **The title slide shows an exercise code, not the kit id.** The kit id is a
+  PDB id. Printing it would give away the structure, and with it tasks 1, 2
+  and 4. That conflicts with the leak rule ("no accession in any deck"). The
+  slide shows `BX-` + six hex digits of `sha256("baxter-lite:<kit_id>")`
+  instead. The code is stable, is printed on stdout next to the kit id, and the
+  doc shows how to recompute it. The kit id and the PDB id are also added to the
+  blacklist for each kit.
+* **The FASTA header still leaks the kit id.** This is outside this step. Step 6
+  writes `>1KZN` as the student file's header, and its doc already lists this
+  as a known limitation. Fixing it belongs in step 6: the header could carry
+  the exercise code instead.
+* **`snv.student_fasta` is the one field read outside the reserved keys.** It
+  defaults to `student/sequence.fasta` when there is no `snv` block (the step-0
+  fixture). The file must lie under `student/`, and its name must not contain
+  the PDB id.
+* **The blacklist is wider than listed in the plan.** It also covers RefSeq,
+  DDBJ, Swiss-Prot/TrEMBL, Pfam, DrugBank, PubMed, Chimera, Mol*, MAFFT,
+  Jalview, EMBOSS, spelled-out names, transliterations (ブラスト, 蛋白质数据银行,
+  …), and URL-shaped text via regular expressions (`patterns`). Terms match on
+  Latin-letter boundaries, so `ENA` does not fire inside `žena` but does inside
+  `用ENA`.
+* **The check also runs while building.** Each deck is saved to memory,
+  reopened, and checked before it is written. A failing deck is never written,
+  and the exit code is 1.
+* **The default deck is 16:9**, built on the python-pptx default layouts with
+  the placeholders moved to fit. A `--template` keeps its own geometry. Its
+  existing slides are dropped, and its layouts are picked by placeholder type,
+  not by index.
+* **`--lang` defaults to `en`** when building. With `--check` it defaults to
+  every deck present.
+* **`--force` guards the deck files**, since the step writes no block (as in
+  step 7). Provenance is appended only when a deck was written.
+* **Definition of done, item 1: not fully met.**
+  * There is no LibreOffice or PowerPoint on the development server, so the
+    decks have not been opened in a presentation program. As a substitute, all
+    15 decks (1KZN, 3IOG, 4EV4 × five languages) open with python-pptx and pass
+    `--check`. Every placeholder's text was measured against the Noto Sans /
+    Noto Sans CJK metrics: nothing overflows. After the revision below, the
+    fullest box (the Spanish and Japanese instructions) is at about 90%.
+  * No native-speaker check was available for any language. The `es` and `hr`
+    texts were written with care for idiom (tú form for Spanish, formal *vi*
+    for Croatian). `zh` and `ja` are flagged as needing review. The status
+    table is in the doc.
+* **Additions:**
+  * a placeholder-consistency check in the loader (`{code}`/`{file}` must sit
+    in the same keys as in `en.yaml`);
+  * tests for term boundaries, `--check` on a deck seeded in its speaker notes,
+    `--font`, `--template`, `--force`, a sequence file named after the entry,
+    and provenance being the only change to `kit.json`.
+* **Revision of 2026-11-29, at the teacher's request** (replaces the slide list
+  under "What to implement"):
+  * The slide order is title, **Instructions**, Tasks 1–4. "What to hand in" is
+    gone. The students hand in nothing separately: they answer in the deck
+    itself, adding their own slides after each task slide.
+  * The instructions slide shows the CDS itself, below the instructions, in a
+    monospaced box sized to fit (14 pt down to 6 pt). The FASTA header is not
+    shown.
+  * The instructions discourage bullet points and ask for annotated
+    screenshots, and for every answer to show where and how it was found.
+  * AI use: search engines and AI assistants may be used to find resources and
+    learn to use them, but an AI assistant may not be cited as the source of an
+    answer.
+  * Task-specific requirements moved to the task slides, as a new `taskN.answer`
+    line ("On your slides: …"): the `c.`/`p.` notation for Task 3, the marked
+    structure image for Task 4.
+  * **`--mode practice|exam`, default `practice`.** In practice mode Task 4
+    reads "Consider a structure with the PDB identifier <id>. …"
+    (`task4.statement_practice`). This contradicts the original rule that no
+    deck names a database: in practice mode that one statement is exempt from
+    the blacklist and nothing else is. The mode is recorded in the core property
+    `category`; `--check` reads it from there, and rebuilding a deck in the
+    other mode needs `--force`.
+  * `kit.json` reads gain nothing new; `pdb_id` was already read, for the
+    blacklist.

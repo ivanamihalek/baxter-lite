@@ -4,6 +4,7 @@ This module is the only code that knows the layout of `kit.json`; see `doc/kit_s
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -70,6 +71,12 @@ def pdb_id_from_kit_id(kit_id: str) -> str:
     """Return the PDB id a kit id is built from."""
     match = _KIT_ID_RE.fullmatch(normalise_kit_id(kit_id))
     return match.group("pdb")
+
+
+def exercise_code(kit_id: str) -> str:
+    """An opaque, stable code standing in for the kit id wherever a student sees it; the kit id is a PDB id."""
+    digest = hashlib.sha256(f"baxter-lite:{kit_id}".encode("utf-8")).hexdigest()
+    return f"BX-{digest[:6].upper()}"
 
 
 def kit_dir_for(kit_id: str, root: Path) -> Path:

@@ -32,7 +32,7 @@ SCRIPT = REPO / "scripts" / "06_make_snv.py"
 KIT = REPO / "tests" / "fixtures" / "kit_ready"
 REFERENCE = "ATGAAATGGGGACTGAGCGAATTCCATGATCCGACCATCGCGTATCGTGTGAACCAGTAA"
 PROTEIN = "MKWGLSEFHDPTIAYRVNQ"
-HEADER_RE = re.compile(r">[1-9][A-Z0-9]{3}(-[b-z])?")
+HEADER_RE = re.compile(r">BX-[0-9A-F]{6}")
 
 
 def load_script() -> ModuleType:
@@ -214,6 +214,14 @@ def test_author_scheme_of_a_family_numbering() -> None:
     assert scheme["skipped_author_numbers"] == [[58, 58], [253, 253]]
 
 
+def test_author_scheme_skips_runs_not_in_uniprot() -> None:
+    # An expression tag (author -13 to 0) has no UniProt position; step 4 writes `"uniprot": null` for it.
+    mapping = [{"author": ["-13", "0"], "uniprot": None}, {"author": ["1", "250"], "uniprot": [25, 274]}]
+    scheme = ms.author_scheme(mapping)
+    assert scheme["author_scheme"] == "sequential"
+    assert scheme["author_minus_uniprot"] == [-24]
+
+
 def test_author_scheme_without_mapping_is_unknown(kit: Path) -> None:
     protein = copy.deepcopy(kitstate.load(kit)["protein"])
     del protein["mapping"]
@@ -231,8 +239,9 @@ def test_header_is_neutral(kit: Path) -> None:
     assert run(kit) == 0
     header = fasta_lines(kit)[0]
     assert HEADER_RE.fullmatch(header)
-    assert header == ">9TST"
     state = kitstate.load(kit)
+    assert header == f">{kitstate.exercise_code(state['kit_id'])}"
+    assert state["kit_id"].lower() not in header.lower()
     protein, cds = state["protein"], state["cds"]
     giveaways = [protein["organism"], protein["accession"], protein["entry_name"], protein["protein_name"],
                  *protein["gene_names"], cds["organism"], cds["strain"], cds["gene"], cds["product"],

@@ -1,0 +1,29 @@
+# Baxter-lite kit 3IOG: p.His196Pro (p.His174Pro in UniProt numbering)
+# next to ligand SDF of PDB entry 3IOG.
+# Residue numbers are PDB author numbers, as ChimeraX reads them from the entry.
+# Run with:  chimerax show_mutation.cxc
+close session
+open 3IOG
+delete solvent
+hide #1 atoms
+cartoon #1 & protein
+color #1 & protein lightgray target c
+transparency #1 & protein 50 target c
+set bgColor white
+graphics silhouettes true
+lighting soft
+
+name lig #1/A:311 & :SDF
+name mut #1/A:196 & protein
+
+show lig atoms
+style lig stick
+color lig & C forestgreen
+show mut atoms
+style mut stick
+color mut & C magenta
+
+hbonds mut restrict lig reveal true color orange radius 0.08 name polar_contacts
+label mut residues text "His196Pro" height 1.0 color black
+
+view lig | mut

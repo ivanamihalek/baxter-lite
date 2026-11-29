@@ -8,7 +8,8 @@ the ranked candidates in order and takes the first one that a single base change
 among the base changes that reach it, a transition is preferred over a transversion, and one that leaves the common
 restriction sites alone over one that creates or destroys a site. The mutated CDS is re-translated and checked to
 differ from the reference protein at exactly the intended residue, then written to student/sequence.fasta under a
-neutral header (the kit id only). The result goes to the `snv` block of kit.json. See doc/06_make_snv.md.
+neutral header (the exercise code only, never the kit id, which is a PDB id). The result goes to the `snv` block of
+kit.json. See doc/06_make_snv.md.
 """
 
 import argparse
@@ -409,6 +410,8 @@ def author_scheme(mapping: Sequence[Mapping[str, Any]]) -> Dict[str, Any]:
     skipped: List[List[int]] = []
     previous: Optional[Tuple[int, int]] = None
     for segment in mapping:
+        if segment.get("uniprot") is None:
+            continue
         first_text, last_text = str(segment["author"][0]), str(segment["author"][1])
         (first, first_ins), (last, last_ins) = split_author(first_text), split_author(last_text)
         uniprot_first, uniprot_last = int(segment["uniprot"][0]), int(segment["uniprot"][1])
@@ -482,8 +485,8 @@ def wrap_lines(sequence: str, width: int) -> List[str]:
 
 
 def fasta_text(kit_id: str, sequence: str, width: int) -> str:
-    """The student FASTA: a neutral header naming the kit id and nothing else, then the wrapped sequence."""
-    lines = [f">{kit_id}", *wrap_lines(sequence, width)]
+    """The student FASTA: a neutral header holding the kit's exercise code and nothing else, then the sequence."""
+    lines = [f">{kitstate.exercise_code(kit_id)}", *wrap_lines(sequence, width)]
     return "\n".join(lines) + "\n"
 
 

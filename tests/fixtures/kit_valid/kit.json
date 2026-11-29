@@ -1,0 +1,747 @@
+{
+  "candidate": {
+    "source": "https://www.rcsb.org/structure/9TST",
+    "pdb_id": "9TST",
+    "entity_id": "1",
+    "url": "https://www.rcsb.org/structure/9TST",
+    "title": "Crystal structure of fixturin from Fixturella testensis in complex with fixturol",
+    "keywords": "HYDROLASE, ANTIBIOTIC RESISTANCE",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 1.8,
+    "organism": "Fixturella testensis",
+    "taxon_id": 999999,
+    "gene": "fixA",
+    "protein_name": "Fixturin",
+    "uniprot": "Q9FIX0",
+    "known_mutation": false,
+    "mutation": null,
+    "mutation_source": null,
+    "vpr_themes": [
+      "antibiotic resistance"
+    ],
+    "vpr_themes_confirmed": [
+      "antibiotic resistance"
+    ],
+    "search_pass": "A",
+    "score": 6.5,
+    "reasons": [
+      "+3.50 VPR theme: antibiotic resistance",
+      "+1.00 ligand: FXL",
+      "+2.00 resolution 1.80 A"
+    ],
+    "other_entries": [
+      "9TSU"
+    ]
+  },
+  "cds": {
+    "source": "https://www.ebi.ac.uk/ena/browser/view/FIX00001.1",
+    "database": "ENA",
+    "resolution": "UniProt EMBL cross-reference -> ENA browser API",
+    "accessions": {
+      "protein_id": "FIX00001.1",
+      "nucleotide": "FX000001.1",
+      "location": "FX000001.1:101..160"
+    },
+    "protein_id": "FIX00001.1",
+    "uniprot_accession": "Q9FIX0",
+    "organism": "Fixturella testensis",
+    "strain": "FX1",
+    "taxon_id": 999999,
+    "gene": "fixA",
+    "product": "fixturin",
+    "length_nt": 60,
+    "codon_table": 11,
+    "record_transl_table": 11,
+    "sequence": "ATGAAATGGGGACTGAGCGAATTCCATGATCCGACCATCGCGTATCGTGTGAACCAGTAA",
+    "translation_check": {
+      "passed": true,
+      "codon_table": 11,
+      "length_divisible_by_three": true,
+      "start_codon": "ATG",
+      "stop_codon": "TAA",
+      "internal_stops": [],
+      "uniprot_accession": "Q9FIX0",
+      "uniprot_length": 19,
+      "translation_length": 19,
+      "translation_identical": true,
+      "codon_offset": 0,
+      "tolerances": []
+    },
+    "strain_matches_structure": false,
+    "structure_strain": "FX2",
+    "structure_strain_source": "mmCIF _entity_src_gen",
+    "notes": [
+      "the CDS comes from strain FX1, the structure from strain FX2"
+    ],
+    "candidates": [
+      {
+        "database": "ENA",
+        "protein_id": "FIX00001.1",
+        "nucleotide_accession": "FX000001.1",
+        "location": "FX000001.1:101..160",
+        "organism": "Fixturella testensis",
+        "strain": "FX1",
+        "strain_matches_structure": false,
+        "outcome": "valid"
+      },
+      {
+        "database": "ENA",
+        "protein_id": "FIX00002.1",
+        "nucleotide_accession": "FX000002.1",
+        "location": "FX000002.1:1..60",
+        "organism": "Fixturella testensis",
+        "strain": "FX3",
+        "strain_matches_structure": false,
+        "outcome": "rejected",
+        "reason": "the record marks the CDS FX000002.1:1..60 as partial"
+      }
+    ],
+    "fasta": "work/reference_cds.fasta"
+  },
+  "created_utc": "2026-11-29T10:00:00Z",
+  "kit_id": "9TST",
+  "ligand": {
+    "source": "https://files.rcsb.org/download/9TST.cif.gz",
+    "structure_file": "work/9TST.cif",
+    "assembly": "1",
+    "cutoff_angstrom": 4.5,
+    "target_chain": "A",
+    "target_entity": {
+      "entity_id": "1",
+      "label_asym_id": "A",
+      "description": "Fixturin",
+      "length": 19,
+      "uniprot": "Q9FIX0"
+    },
+    "chosen": {
+      "id": "FXL",
+      "entity_type": "non-polymer",
+      "entity_id": "2",
+      "chain": "A",
+      "label_asym_id": "B",
+      "auth_seq_id": 101,
+      "auth_ins_code": null,
+      "name": "fixturol",
+      "formula": "C10 H12 N2 O3",
+      "copies": 1,
+      "target_chain": "A",
+      "heavy_atoms": 15,
+      "contact_residues": 5,
+      "buried_fraction": 0.81,
+      "buried_area": 300.0,
+      "plausible": true,
+      "score": 7.5,
+      "reasons": [
+        "+1.50 15 heavy atoms",
+        "+2.00 deep pocket, buried 81.00%",
+        "+1.50 DrugBank DB99999"
+      ],
+      "forced": false
+    },
+    "rejected": [
+      {
+        "id": "GOL",
+        "entity_type": "non-polymer",
+        "entity_id": "2",
+        "chain": "A",
+        "label_asym_id": "B",
+        "auth_seq_id": 102,
+        "auth_ins_code": null,
+        "name": "GLYCEROL",
+        "formula": "C3 H8 O3",
+        "copies": 1,
+        "target_chain": "A",
+        "heavy_atoms": 6,
+        "contact_residues": 3,
+        "buried_fraction": 0.4,
+        "buried_area": 300.0,
+        "plausible": false,
+        "score": -4.5,
+        "reasons": [
+          "-4.00 buffer, salt or cryoprotectant component",
+          "-1.50 6 heavy atoms"
+        ],
+        "reason": "buffer, salt or cryoprotectant component; 6 heavy atoms"
+      },
+      {
+        "id": "HOH",
+        "entity_type": "water",
+        "chain": null,
+        "auth_seq_id": null,
+        "name": "water",
+        "reason": "solvent (water)"
+      }
+    ],
+    "interface": [
+      {
+        "auth_seq_id": 13,
+        "auth_ins_code": null,
+        "label_seq_id": 3,
+        "residue": "TRP",
+        "min_distance": 3.6,
+        "contacts": 6,
+        "buried_area": 20.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.1
+      },
+      {
+        "auth_seq_id": 14,
+        "auth_ins_code": null,
+        "label_seq_id": 4,
+        "residue": "GLY",
+        "min_distance": 3.3,
+        "contacts": 4,
+        "buried_area": 20.0,
+        "hydrogen_bond": true,
+        "salt_bridge": false,
+        "rsa": 0.05
+      },
+      {
+        "auth_seq_id": 17,
+        "auth_ins_code": null,
+        "label_seq_id": 7,
+        "residue": "GLU",
+        "min_distance": 2.8,
+        "contacts": 5,
+        "buried_area": 20.0,
+        "hydrogen_bond": true,
+        "salt_bridge": true,
+        "rsa": 0.2
+      },
+      {
+        "auth_seq_id": 19,
+        "auth_ins_code": null,
+        "label_seq_id": 9,
+        "residue": "HIS",
+        "min_distance": 3.9,
+        "contacts": 2,
+        "buried_area": 20.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.3
+      },
+      {
+        "auth_seq_id": 20,
+        "auth_ins_code": null,
+        "label_seq_id": 10,
+        "residue": "ASP",
+        "min_distance": 4.2,
+        "contacts": 1,
+        "buried_area": 20.0,
+        "hydrogen_bond": false,
+        "salt_bridge": false,
+        "rsa": 0.45
+      }
+    ]
+  },
+  "mutation": {
+    "source": "computed",
+    "target_chain": "A",
+    "known_mutation": null,
+    "forced": null,
+    "top": 5,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 13,
+          "auth_ins_code": null,
+          "label_seq_id": 3,
+          "name": "TRP"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "W",
+          "from_name": "TRP",
+          "label": "W13K"
+        },
+        "score": 5.0,
+        "components": {
+          "steric_clash": 0.0,
+          "cavity_creation": 1.2,
+          "charge_change": 1.35,
+          "polarity_change": 1.4
+        },
+        "literature": null,
+        "rationale": "Trp13 of chain A touches the ligand at 3.60 A with 6 atom contacts and is almost completely buried (relative solvent accessibility 0.10). Replacing it by lysine introduces a positive charge into a buried site, where there is no counter-charge to balance it."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 14,
+          "auth_ins_code": null,
+          "label_seq_id": 4,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G14R"
+        },
+        "score": 4.0,
+        "components": {
+          "steric_clash": 2.5,
+          "cavity_creation": 0.0,
+          "charge_change": 1.35,
+          "hydrogen_bond_loss": 0.0
+        },
+        "literature": null,
+        "rationale": "Gly14 of chain A touches the ligand at 3.30 A with 4 atom contacts and is almost completely buried (relative solvent accessibility 0.05). Replacing it by arginine adds side-chain volume to a shell that has no room for it, so the larger side chain cannot be fitted without pushing the ligand aside."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 17,
+          "auth_ins_code": null,
+          "label_seq_id": 7,
+          "name": "GLU"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "E",
+          "from_name": "GLU",
+          "label": "E17K"
+        },
+        "score": 3.0,
+        "components": {
+          "steric_clash": 0.0,
+          "charge_change": 2.7,
+          "hydrogen_bond_loss": 0.3
+        },
+        "literature": null,
+        "rationale": "Glu17 of chain A makes a salt bridge to the ligand at 2.80 A. Replacing it by lysine reverses the charge of the side chain and turns the salt bridge into a repulsion."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 19,
+          "auth_ins_code": null,
+          "label_seq_id": 9,
+          "name": "HIS"
+        },
+        "replacement": {
+          "letter": "W",
+          "name": "TRP",
+          "from_letter": "H",
+          "from_name": "HIS",
+          "label": "H19W"
+        },
+        "score": 2.0,
+        "components": {
+          "steric_clash": 1.5,
+          "polarity_change": 0.5
+        },
+        "literature": null,
+        "rationale": "His19 of chain A touches the ligand at 3.90 A with 2 atom contacts. Replacing it by tryptophan adds a bulky aromatic side chain at the rim of the pocket."
+      },
+      {
+        "residue": {
+          "auth_seq_id": 20,
+          "auth_ins_code": null,
+          "label_seq_id": 10,
+          "name": "ASP"
+        },
+        "replacement": {
+          "letter": "V",
+          "name": "VAL",
+          "from_letter": "D",
+          "from_name": "ASP",
+          "label": "D20V"
+        },
+        "score": 1.0,
+        "components": {
+          "charge_change": 1.35,
+          "weak_contact": -0.35
+        },
+        "literature": null,
+        "rationale": "Asp20 of chain A barely touches the ligand (1 atom contact, closest approach 4.20 A). Replacing it by valine removes the charge of the aspartate side chain."
+      }
+    ],
+    "weights_file": "data/mutation_weights.yaml",
+    "structure_file": "work/9TST.cif"
+  },
+  "pdb_id": "9TST",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/Q9FIX0/entry",
+    "accession": "Q9FIX0",
+    "entry_name": "FIXA_FIXTU",
+    "reviewed": false,
+    "protein_name": "Fixturin",
+    "organism": "Fixturella testensis",
+    "taxon_id": 999999,
+    "gene_names": [
+      "fixA"
+    ],
+    "sequence_version": 1,
+    "uniprot_sequence": "MKWGLSEFHDPTIAYRVNQ",
+    "chain": "A",
+    "entity_id": "1",
+    "mapping": [
+      {
+        "label_seq_id": [
+          1,
+          19
+        ],
+        "author": [
+          "11",
+          "29"
+        ],
+        "uniprot": [
+          1,
+          19
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "rank": 1,
+        "label": "W13K",
+        "auth_seq_id": 13,
+        "auth_ins_code": null,
+        "label_seq_id": 3,
+        "uniprot_position": 3,
+        "structure_residue": "TRP",
+        "uniprot_residue": "TRP",
+        "replacement": "LYS",
+        "p_notation": "p.Trp3Lys",
+        "note": null
+      },
+      {
+        "rank": 2,
+        "label": "G14R",
+        "auth_seq_id": 14,
+        "auth_ins_code": null,
+        "label_seq_id": 4,
+        "uniprot_position": 4,
+        "structure_residue": "GLY",
+        "uniprot_residue": "GLY",
+        "replacement": "ARG",
+        "p_notation": "p.Gly4Arg",
+        "note": null
+      },
+      {
+        "rank": 3,
+        "label": "E17K",
+        "auth_seq_id": 17,
+        "auth_ins_code": null,
+        "label_seq_id": 7,
+        "uniprot_position": 7,
+        "structure_residue": "GLU",
+        "uniprot_residue": "GLU",
+        "replacement": "LYS",
+        "p_notation": "p.Glu7Lys",
+        "note": null
+      },
+      {
+        "rank": 4,
+        "label": "H19W",
+        "auth_seq_id": 19,
+        "auth_ins_code": null,
+        "label_seq_id": 9,
+        "uniprot_position": 9,
+        "structure_residue": "HIS",
+        "uniprot_residue": "HIS",
+        "replacement": "TRP",
+        "p_notation": "p.His9Trp",
+        "note": null
+      },
+      {
+        "rank": 5,
+        "label": "D20V",
+        "auth_seq_id": 20,
+        "auth_ins_code": null,
+        "label_seq_id": 10,
+        "uniprot_position": 10,
+        "structure_residue": "ASP",
+        "uniprot_residue": "ASP",
+        "replacement": "VAL",
+        "p_notation": "p.Asp10Val",
+        "note": null
+      }
+    ],
+    "requested_accession": "Q9FIX0",
+    "accession_source": "mmCIF _struct_ref",
+    "accession_note": null,
+    "structure_file": "work/9TST.cif",
+    "label_asym_id": "A",
+    "entity_description": "Fixturin",
+    "structure_source": {
+      "organism": "Fixturella testensis",
+      "taxon_id": 999999,
+      "strain": "FX2",
+      "gene": "fixA"
+    },
+    "seqres_sequence": "MKWGLSEFHDPTIAYRVNQ",
+    "alignment": {
+      "method": "Bio.Align.PairwiseAligner, global, BLOSUM62",
+      "aligned_columns": 19,
+      "identical": 19,
+      "identity": 1.0,
+      "seqres_coverage": 1.0,
+      "uniprot_coverage": 1.0,
+      "internal_gaps": 0
+    },
+    "min_identity": 0.95,
+    "crosscheck": [],
+    "conflicts": [
+      {
+        "class": "sequence_variant",
+        "position": "internal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          12,
+          12
+        ],
+        "author": [
+          "22",
+          "22"
+        ],
+        "uniprot": [
+          12,
+          12
+        ],
+        "structure_residues": "S",
+        "uniprot_residues": "T",
+        "description": "sequence variant: UniProt Thr12 is Ser22 in the structure (author numbering, label_seq_id 12)"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "script": "hand-written fixture (tests/fixtures/kit_complete)",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:00:00Z",
+      "args": {}
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:05:00Z",
+      "args": {
+        "kit_dir": "kits/9TST",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:39:08Z",
+      "args": {
+        "kit_dir": "tests/fixtures/kit_valid",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/07_teacher_notes.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:39:09Z",
+      "args": {
+        "kit_dir": "tests/fixtures/kit_valid",
+        "render": false,
+        "template": "templates/teacher_notes.md.j2",
+        "output": null,
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/08_student_slides.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:39:09Z",
+      "args": {
+        "kit_dir": "tests/fixtures/kit_valid",
+        "lang": [
+          "en",
+          "es"
+        ],
+        "mode": "practice",
+        "template": null,
+        "font": null,
+        "output": null,
+        "check": false,
+        "force": false,
+        "verbose": false
+      }
+    }
+  ],
+  "schema_version": 1,
+  "snv": {
+    "source": "computed",
+    "candidate_rank": 2,
+    "candidate_label": "G14R",
+    "picked": false,
+    "uniprot_accession": "Q9FIX0",
+    "uniprot_position": 4,
+    "cds_source": "https://www.ebi.ac.uk/ena/browser/view/FIX00001.1",
+    "codon_table": 11,
+    "codon_offset": 0,
+    "codon_number": 4,
+    "codon_position": 1,
+    "cds_position": 10,
+    "ref_base": "G",
+    "alt_base": "A",
+    "codon_ref": "GGA",
+    "codon_alt": "AGA",
+    "c_notation": "c.10G>A",
+    "p_notation": "p.Gly4Arg",
+    "p_numbering": "UniProt Q9FIX0",
+    "numbering": {
+      "chain": "A",
+      "author_residue": "14",
+      "label_seq_id": 4,
+      "uniprot_position": 4,
+      "cds_codon": 4,
+      "p_notation_uniprot": "p.Gly4Arg",
+      "p_notation_author": "p.Gly14Arg",
+      "author_equals_uniprot": false,
+      "author_scheme": "sequential",
+      "author_minus_uniprot": [
+        10
+      ],
+      "insertion_codes": [],
+      "skipped_author_numbers": [],
+      "note": "Gly14 of chain A in the structure (PDB author numbering) is Gly4 in UniProt Q9FIX0 and codon 4 of the CDS. A student who translates the CDS from its start codon counts 4; the structure file, and usually the literature, say 14. The author numbering is UniProt shifted by +10."
+    },
+    "substitution_type": "transition",
+    "restriction_sites": {
+      "enzymes_checked": [
+        "BamHI",
+        "BglII",
+        "ClaI",
+        "EcoRI",
+        "EcoRV",
+        "HindIII",
+        "KpnI",
+        "NcoI",
+        "NdeI",
+        "NheI",
+        "NotI",
+        "PstI",
+        "SacI",
+        "SalI",
+        "SmaI",
+        "SpeI",
+        "XbaI",
+        "XhoI"
+      ],
+      "created": [],
+      "destroyed": []
+    },
+    "skipped_candidates": [
+      {
+        "rank": 1,
+        "label": "W13K",
+        "reason": "needs 2 nucleotide changes (TGG Trp -> Lys)"
+      }
+    ],
+    "discarded_alternatives": [
+      {
+        "c_notation": "c.10G>C",
+        "cds_position": 10,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "C",
+        "codon_alt": "CGA",
+        "amino_acid": "Arg",
+        "type": "transversion",
+        "reason": "transversion; the transition c.10G>A also gives Arg"
+      },
+      {
+        "c_notation": "c.10G>T",
+        "cds_position": 10,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "T",
+        "codon_alt": "TGA",
+        "amino_acid": "Ter",
+        "type": "transversion",
+        "reason": "creates an internal stop codon (TGA)"
+      },
+      {
+        "c_notation": "c.11G>A",
+        "cds_position": 11,
+        "codon_position": 2,
+        "ref_base": "G",
+        "alt_base": "A",
+        "codon_alt": "GAA",
+        "amino_acid": "Glu",
+        "type": "transition",
+        "reason": "gives Glu, not Arg"
+      },
+      {
+        "c_notation": "c.11G>C",
+        "cds_position": 11,
+        "codon_position": 2,
+        "ref_base": "G",
+        "alt_base": "C",
+        "codon_alt": "GCA",
+        "amino_acid": "Ala",
+        "type": "transversion",
+        "reason": "gives Ala, not Arg"
+      },
+      {
+        "c_notation": "c.11G>T",
+        "cds_position": 11,
+        "codon_position": 2,
+        "ref_base": "G",
+        "alt_base": "T",
+        "codon_alt": "GTA",
+        "amino_acid": "Val",
+        "type": "transversion",
+        "reason": "gives Val, not Arg"
+      },
+      {
+        "c_notation": "c.12A>C",
+        "cds_position": 12,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "C",
+        "codon_alt": "GGC",
+        "amino_acid": "Gly",
+        "type": "transversion",
+        "reason": "synonymous (GGC still encodes Gly)"
+      },
+      {
+        "c_notation": "c.12A>G",
+        "cds_position": 12,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "G",
+        "codon_alt": "GGG",
+        "amino_acid": "Gly",
+        "type": "transition",
+        "reason": "synonymous (GGG still encodes Gly)"
+      },
+      {
+        "c_notation": "c.12A>T",
+        "cds_position": 12,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "T",
+        "codon_alt": "GGT",
+        "amino_acid": "Gly",
+        "type": "transversion",
+        "reason": "synonymous (GGT still encodes Gly)"
+      }
+    ],
+    "verification": {
+      "nucleotide_differences": 1,
+      "residue_differences": 1,
+      "internal_stops": [],
+      "translation_length": 19
+    },
+    "student_fasta": "student/sequence.fasta",
+    "student_plain": null,
+    "wrap": 60
+  }
+}

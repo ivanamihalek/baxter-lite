@@ -1,0 +1,114 @@
+# Names that must never appear in a student slide deck, in any language (step 8, see doc/08_student_slides.md).
+#
+# Finding out which resources to use is part of what the exercise teaches, so the deck names no database, tool or
+# website. Every term is matched case-insensitively against all text extracted from a deck (slides, notes, core
+# properties). A term matches only where it is not glued to other Latin letters or digits, so "ENA" does not fire
+# inside "žena" and "PDB" does not fire inside "PDBe" (which is listed separately); CJK characters next to a term
+# do count as a boundary, so "用BLAST比对" is caught.
+#
+# `terms` are names; `patterns` are regular expressions (Python syntax, matched case-insensitively) for anything
+# that looks like a web address.
+
+terms:
+  # databases and resources
+  - NCBI
+  - GenBank
+  - RefSeq
+  - Entrez
+  - EMBL
+  - EMBL-EBI
+  - EBI
+  - ENA
+  - DDBJ
+  - UniProt
+  - UniProtKB
+  - Swiss-Prot
+  - SwissProt
+  - TrEMBL
+  - PDB
+  - RCSB
+  - PDBe
+  - PDBj
+  - wwPDB
+  - AlphaFold
+  - InterPro
+  - Pfam
+  - KEGG
+  - STRING
+  - BRENDA
+  - CARD
+  - VFDB
+  - DrugBank
+  - PubMed
+  - ExPASy
+  - SIB
+  # tools
+  - BLAST
+  - BLASTN
+  - BLASTP
+  - BLASTX
+  - TBLASTN
+  - PyMOL
+  - Chimera
+  - ChimeraX
+  - Jmol
+  - JSmol
+  - Mol*
+  - Molstar
+  - VMD
+  - Clustal
+  - ClustalW
+  - ClustalX
+  - Clustal Omega
+  - MUSCLE
+  - MAFFT
+  - T-Coffee
+  - Jalview
+  - EMBOSS
+  - Needle
+  - SnapGene
+  - Benchling
+  # full names
+  - Basic Local Alignment Search Tool
+  - National Center for Biotechnology Information
+  - European Nucleotide Archive
+  - European Bioinformatics Institute
+  - Protein Data Bank
+  - Research Collaboratory for Structural Bioinformatics
+  - Kyoto Encyclopedia of Genes and Genomes
+  # bare domain names
+  - ncbi.nlm.nih.gov
+  - nih.gov
+  - uniprot.org
+  - rcsb.org
+  - pdbe.org
+  - wwpdb.org
+  - ebi.ac.uk
+  - alphafold.ebi.ac.uk
+  - expasy.org
+  - kegg.jp
+  - genome.jp
+  - string-db.org
+  - pymol.org
+  - rbvi.ucsf.edu
+  # transliterated and translated names (zh, ja, es, hr)
+  - ブラスト
+  - パイモル
+  - アルファフォールド
+  - ユニプロット
+  - 蛋白质数据银行
+  - 蛋白質構造データバンク
+  - タンパク質構造データバンク
+  - 美国国家生物技术信息中心
+  - 国立生物工学情報センター
+  - 欧洲核苷酸档案库
+  - 阿尔法折叠
+  - Banco de Datos de Proteínas
+  - Banco de Datos de Proteinas
+  - Banka podataka o proteinima
+  - Proteinska banka podataka
+
+patterns:
+  - 'https?://'
+  - '\bwww\.'
+  - '\b[a-z0-9-]+\.(org|gov|com|net|edu|int|io|jp|uk|eu|de|ch|cn)\b'

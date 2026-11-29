@@ -1,0 +1,384 @@
+{#- Teacher notes of one Baxter-lite kit. Rendered by scripts/07_teacher_notes.py; see doc/07_teacher_notes.md
+    for the context variables. Every value printed here comes from kit.json; empty values print as a dash. -#}
+{% set s = site %}
+{% set lig = chosen_ligand %}
+{% set ligand_label = lig.id ~ ((" " ~ lig.chain ~ ":" ~ ligand_site.number) if ligand_site.number is not none else (" chain " ~ lig.chain)) %}
+# Teacher notes — kit {{ kit_id }}
+
+*Generated {{ generated_utc }} by `scripts/07_teacher_notes.py` from `kit.json`. Everything below is taken from that
+file; nothing here is new. These notes are for the teacher only and must not be handed to students.*
+
+## Summary
+
+| item                | value |
+|---------------------|-------|
+| kit id              | {{ kit_id }} |
+| PDB entry           | [{{ pdb_id }}](https://www.rcsb.org/structure/{{ pdb_id }}) |
+| organism            | *{{ organism }}* |
+| strain (reference CDS) | {{ cds.strain }} |
+| gene                | *{{ gene }}* |
+| protein             | {{ protein.protein_name }} (UniProt [{{ protein.accession }}]({{ protein.source }}), {{ protein.entry_name }}) |
+| ligand              | {{ lig.id }} — {{ lig.name }} |
+| nucleotide change   | `{{ snv.c_notation }}` |
+| protein change      | `{{ snv.p_notation }}` (UniProt numbering); `{{ numbering.p_notation_author }}` (PDB author numbering) |
+| origin of the mutation | {{ "literature" if is_literature else "invented (structural heuristic)" }} |
+
+## How this kit was made
+
+Each stage below names the script that took the decision and the option that changes it. Re-running a stage with
+`--force` replaces its block in `kit.json`; the stages after it must then be re-run as well.
+
+### 1. Choice of the PDB entry
+
+{% if candidate %}
+The entry was found by `scripts/01_find_candidates.py`, search pass {{ candidate.get("search_pass") }}, with a candidate
+score of {{ candidate.get("score") }}.
+
+* Title: {{ candidate.get("title") }}
+* Keywords: {{ candidate.get("keywords") }}
+* Method: {{ candidate.get("method") }}, resolution {{ candidate.get("resolution") }} Å
+{% if candidate.get("vpr_themes_confirmed") %}
+* VPR themes confirmed in the entry: {{ candidate.vpr_themes_confirmed | join(", ") }}
+{% endif %}
+{% if candidate.get("known_mutation") %}
+* Mutation described in the entry: {{ candidate.get("mutation") }} (from {{ candidate.get("mutation_source") }})
+{% endif %}
+{% if candidate.get("other_entries") %}
+* Other entries of the same protein: {{ candidate.other_entries | join(", ") }}
+{% endif %}
+
+Score contributions:
+
+{% for reason in candidate.get("reasons") or [] %}
+* `{{ reason }}`
+{% endfor %}
+
+To use a different entry, pick another record from `candidates.json` (or tune the search with the options of
+`scripts/01_find_candidates.py`) and build a new kit from it.
+{% else %}
+`kit.json` has no `candidate` block: the entry {{ pdb_id }} was given by hand to `scripts/00_init.py`, not found by
+`scripts/01_find_candidates.py`. There is no search record to report.
+{% endif %}
+
+### 2. Ligand
+
+`scripts/02_pick_ligand.py` read biological assembly {{ ligand.assembly }} of the structure, chain
+{{ ligand.target_chain }} ({{ ligand.target_entity.description }}), and chose **{{ ligand_label }}**
+({{ lig.name }}, {{ lig.formula }}) with a score of {{ lig.score }}: {{ lig.heavy_atoms }} heavy atoms,
+{{ lig.contact_residues }} contacting residues, {{ lig.buried_fraction | percent }} buried.
+{% if lig.get("forced") %}
+The ligand was forced on the command line rather than chosen by score.
+{% endif %}
+
+Score contributions of the chosen ligand:
+
+{% for reason in lig.reasons %}
+* `{{ reason }}`
+{% endfor %}
+
+{% if rejected_ligands %}
+Rejected ligands:
+
+| ligand | where | name | reason for rejection |
+|--------|-------|------|----------------------|
+{% for r in rejected_ligands %}
+| {{ r.id }} | {{ (r.chain ~ ":" ~ r.auth_seq_id) if r.chain is not none and r.auth_seq_id is not none else none }} | {{ r.name }} | {{ r.reason }} |
+{% endfor %}
+{% else %}
+No other ligand was considered.
+{% endif %}
+
+To choose a different ligand or chain: `scripts/02_pick_ligand.py <kit_dir> --list` shows every candidate,
+`--ligand COMP_OR_ENTITY` and `--chain CHAIN` force the choice, `--cutoff` (here {{ ligand.cutoff_angstrom }} Å)
+sets the contact distance.
+
+### 3. Interface residues
+
+Residues of chain {{ ligand.target_chain }} within {{ ligand.cutoff_angstrom }} Å of the ligand, in PDB author
+numbering. The mutated residue is in bold.
+
+| residue | closest approach (Å) | atom contacts | buried area (Å²) | hydrogen bond | salt bridge | relative solvent accessibility |
+|---------|----------------------|---------------|------------------|---------------|-------------|--------------------------------|
+{% for r in interface %}
+| {{ ("**" ~ r.name ~ r.auth_seq_id ~ (r.auth_ins_code or "") ~ "**") if r.is_site else (r.name ~ r.auth_seq_id ~ (r.auth_ins_code or "")) }} | {{ r.min_distance }} | {{ r.contacts }} | {{ r.buried_area }} | {{ "yes" if r.hydrogen_bond else "no" }} | {{ "yes" if r.salt_bridge else "no" }} | {{ r.rsa }} |
+{% endfor %}
+
+### 4. Mutation candidates
+
+`scripts/03_design_mutation.py` scored every interface residue and replacement with the weights in
+`{{ mutation.weights_file or "data/mutation_weights.yaml" }}` and kept the best {{ ranked | length }}.
+`scripts/06_make_snv.py` then took the first candidate that a single base change of the reference CDS can produce.
+Labels are in PDB author numbering, `p.` notation in UniProt numbering.
+
+| rank | label | `p.` | score | score components | outcome |
+|------|-------|------|-------|------------------|---------|
+{% for r in ranked %}
+| {{ r.rank }} | {{ r.label }} | `{{ r.p_notation }}` | {{ r.score }} | {% for name, value in r.components %}{{ name }} {{ value }}{{ "; " if not loop.last }}{% else %}{{ none }}{% endfor %} | {% if r.status == "chosen" %}**chosen**{% elif r.status == "skipped" %}discarded: {{ r.reason }}{% else %}not needed (a higher-ranked candidate was reachable){% endif %} |
+{% endfor %}
+
+{% for r in ranked if r.status != "not_needed" %}
+* **{{ r.label }}** ({{ "chosen" if r.status == "chosen" else "discarded" }}): {{ r.rationale }}
+{% endfor %}
+
+To change the choice: edit the weights file and re-run `scripts/03_design_mutation.py --force`; force a residue and
+replacement with `scripts/03_design_mutation.py --residue AUTH_NUM --to AA`; or take another ranked candidate with
+`scripts/06_make_snv.py --pick N --force`.
+
+### 5. Protein sequence and residue numbering
+
+`scripts/04_protein_sequence.py` took UniProt {{ protein.accession }} ({{ protein.entry_name }},
+{{ "reviewed" if protein.reviewed else "unreviewed" }}) as the reference protein{% if protein.get("accession_source") %}, from {{ protein.accession_source }}{% endif %}.
+{% if protein.get("accession_note") %}
+{{ protein.accession_note }}.
+{% endif %}
+{% if protein.get("alignment") %}
+The SEQRES sequence of chain {{ protein.chain }} aligns to it with {{ protein.alignment.identity | percent }} identity
+over {{ protein.alignment.aligned_columns }} columns, covering {{ protein.alignment.uniprot_coverage | percent }} of
+UniProt.
+{% endif %}
+
+{% if protein.get("conflicts") %}
+Differences between the structure and UniProt:
+
+{% for c in protein.get("conflicts") %}
+* {{ c.description }}
+{% endfor %}
+{% else %}
+The structure and UniProt agree wherever both have residues.
+{% endif %}
+{% if protein.get("crosscheck") %}
+
+Cross-checks that disagreed with the alignment (the alignment was used):
+
+{% for c in protein.get("crosscheck") %}
+* {{ c }}
+{% endfor %}
+{% endif %}
+
+To use another UniProt entry: `scripts/04_protein_sequence.py --uniprot ACCESSION --force`.
+
+### 6. Reference coding sequence
+
+`scripts/05_fetch_cds.py` took {{ cds.database }} {{ cds.protein_id }} ({{ cds.accessions.location }},
+*{{ cds.organism }}* strain {{ cds.strain }}, {{ cds.length_nt }} nt, codon table {{ cds.codon_table }}) by the route
+{{ cds.resolution }}. Its translation
+{{ "matches" if cds.translation_check.translation_identical else "does not exactly match" }} UniProt
+{{ cds.uniprot_accession }} ({{ cds.translation_check.translation_length }} residues, start codon
+{{ cds.translation_check.start_codon }}, stop codon {{ cds.translation_check.stop_codon }}).
+{% if cds.translation_check.get("tolerances") %}
+Tolerated differences: {{ cds.translation_check.tolerances | join("; ") }}.
+{% endif %}
+{% if strain.matches is sameas true %}
+The strain is the same as that of the structure.
+{% elif strain.matches is sameas false %}
+The strain differs from that of the structure ({{ strain.structure }}).
+{% else %}
+The strain of the CDS could not be compared with that of the structure.
+{% endif %}
+{% if cds.get("notes") %}
+
+{% endif %}
+{% for note in cds.get("notes") %}
+* {{ note }}
+{% endfor %}
+
+{% if other_cds %}
+Other CDS records considered:
+
+| record | organism | strain | outcome |
+|--------|----------|--------|---------|
+{% for c in other_cds %}
+| {{ c.database }} {{ c.protein_id }} | *{{ c.organism }}* | {{ c.strain }} | {{ c.outcome }}{% if c.get("reason") %}: {{ c.reason }}{% endif %} |
+{% endfor %}
+
+{% endif %}
+To use another record: `scripts/05_fetch_cds.py --accession ACC --force`, `--prefer-strain STRAIN`, or a hand-made
+FASTA file with `--cds FILE`.
+
+### 7. The single-nucleotide substitution
+
+`scripts/06_make_snv.py` made candidate {{ snv.candidate_rank }} ({{ snv.candidate_label }}) with
+`{{ snv.c_notation }}`: codon {{ snv.codon_number }} {{ snv.codon_ref }} → {{ snv.codon_alt }}, a
+{{ snv.substitution_type }} at position {{ snv.codon_position }} of the codon.
+{% if snv.restriction_sites.created or snv.restriction_sites.destroyed %}
+Restriction sites changed: {% if snv.restriction_sites.created %}created {{ snv.restriction_sites.created | join(", ") }}{% endif %}{% if snv.restriction_sites.created and snv.restriction_sites.destroyed %}; {% endif %}{% if snv.restriction_sites.destroyed %}destroyed {{ snv.restriction_sites.destroyed | join(", ") }}{% endif %}.
+{% else %}
+No common restriction site is created or destroyed.
+{% endif %}
+The mutated CDS was re-translated: {{ snv.verification.nucleotide_differences }} nucleotide and
+{{ snv.verification.residue_differences }} residue difference(s) from the reference, no internal stop codon. The
+student receives it as `{{ snv.student_fasta }}`.
+
+{% if snv.skipped_candidates %}
+Higher-ranked candidates that a single base change cannot make:
+
+{% for c in snv.skipped_candidates %}
+* rank {{ c.rank }}, {{ c.label }}: {{ c.reason }}
+{% endfor %}
+
+{% endif %}
+{% if snv.discarded_alternatives %}
+Other base changes of the same codon, not used:
+
+| change | codon | gives | type | reason |
+|--------|-------|-------|------|--------|
+{% for d in snv.discarded_alternatives %}
+| `{{ d.c_notation }}` | {{ d.codon_alt }} | {{ d.amino_acid }} | {{ d.type }} | {{ d.reason }} |
+{% endfor %}
+
+{% endif %}
+### 8. Script runs
+
+| script | last run (UTC) | runs | options set |
+|--------|----------------|------|-------------|
+{% for p in provenance %}
+| `{{ p.script }}` | {{ p.timestamp_utc }} | {{ p.runs }} | {{ p.options or none }} |
+{% endfor %}
+
+## Answer key
+
+The answers follow the order of the tasks on the student slides.
+
+### Task 1 — Gene and species
+
+The sequence is the *{{ gene }}* gene of ***{{ organism }}***{% if cds.strain %} (strain {{ cds.strain }}){% endif %},
+encoding {{ protein.protein_name }} (UniProt {{ protein.accession }}, {{ protein.entry_name }}).
+
+A nucleotide search with the full sequence should return the reference record {{ cds.database }}
+{{ cds.protein_id }} (nucleotide record {{ cds.accessions.nucleotide }}) or an identical copy of it as the top hit,
+with {{ identity_to_reference }} identity over the full {{ cds.length_nt }} nt: the single mismatch is the
+mutation. A protein search with the translation should return {{ protein.accession }} or a close orthologue at
+almost 100% identity.
+
+Close homologues that may appear alongside:
+
+* the same gene from other strains of *{{ organism }}*{% if other_cds %}, for example {% for c in other_cds %}{{ c.database }} {{ c.protein_id }} (strain {{ c.strain }}){{ ", " if not loop.last }}{% endfor %}{% endif %};
+* orthologues from related species{% if genus %}, typically of the genus *{{ genus }}*{% endif %}, at lower identity;
+* other members of the protein family, which share the fold and often the ligand but have clearly lower identity.
+
+Accept the species when the student cites a hit at (near-)full length and identity; accept a different strain of
+the same species.
+
+### Task 2 — Role of the gene product
+
+The gene product is **{{ protein.protein_name }}**{% if candidate and candidate.get("keywords") %} (PDB keywords: {{ candidate.get("keywords") }}){% endif %}.
+{% if candidate and candidate.get("vpr_themes_confirmed") %}
+The entry was selected for its link to {{ candidate.vpr_themes_confirmed | join(", ") }}.
+{% endif %}
+{% if candidate and candidate.get("title") %}
+The structure is described as: *{{ candidate.get("title") }}*.
+{% endif %}
+
+`kit.json` holds no description of the protein's function. Read the *Function* section of
+[UniProt {{ protein.accession }}]({{ protein.source }}) before grading. A good answer names the molecular activity
+(what the protein binds or catalyses), places it in the bacterium (pathway, compartment) and says why it matters to
+the cell.
+
+### Task 3 — The difference and the protein change
+
+* **Nucleotide:** position **{{ snv.cds_position }}** of the CDS, counting the A of the start codon as 1:
+  {{ snv.ref_base }} → {{ snv.alt_base }}, a {{ snv.substitution_type }}. In HGVS notation: `{{ snv.c_notation }}`.
+* **Codon:** codon {{ snv.codon_number }}, {{ snv.codon_ref }} → {{ snv.codon_alt }} (base {{ snv.codon_position }}
+  of the codon changed).
+* **Protein:** {{ s.wild_full }} → {{ s.target_full }}: `{{ snv.p_notation }}` in UniProt and CDS numbering,
+  `{{ numbering.p_notation_author }}` in the numbering of the PDB entry.
+
+{{ numbering.note }}
+
+### Task 4 — Structure, image and interpretation
+
+**Structure.** PDB entry [{{ pdb_id }}](https://www.rcsb.org/structure/{{ pdb_id }}){% if candidate and candidate.get("resolution") %} ({{ candidate.get("method") }}, {{ candidate.get("resolution") }} Å){% endif %}{% if candidate and candidate.get("other_entries") %}; other
+entries of the same protein ({{ candidate.other_entries | join(", ") }}) serve equally well if they hold the same
+ligand{% endif %}.
+
+**Ligand.** {{ lig.name }} (component {{ lig.id }}{% if ligand_site.number is not none %}, chain {{ lig.chain }},
+residue {{ ligand_site.number }}{% else %}, chain {{ lig.chain }}{% endif %}){% if drugbank %}, a known drug
+(DrugBank {{ drugbank | join(", ") }}){% endif %}.
+
+**The contact.** {% if s.contact %}{{ s.wild }}{{ s.author }} of chain {{ s.chain }} approaches the ligand to
+{{ s.contact.min_distance }} Å with {{ s.contact.contacts }} atom contact(s), buries {{ s.contact.buried_area }} Å² of
+the interface, and has a relative solvent accessibility of {{ s.contact.rsa }}.
+{% if s.contact.hydrogen_bond and s.contact.salt_bridge %}
+It makes a hydrogen bond and a salt bridge to the ligand.
+{% elif s.contact.hydrogen_bond %}
+It makes a hydrogen bond to the ligand.
+{% elif s.contact.salt_bridge %}
+It makes a salt bridge to the ligand.
+{% else %}
+It makes no hydrogen bond or salt bridge to the ligand: the contact is van der Waals packing.
+{% endif %}
+{% else %}
+The interface list of the `ligand` block has no record for {{ s.wild }}{{ s.author }}.
+{% endif %}
+
+**What the replacement destroys.** {{ chosen.rationale }}
+
+**The VPR argument.** The replacement changes the pocket that holds {{ lig.id }}.
+{% if drugbank or (candidate and "antibiotic resistance" in (candidate.get("vpr_themes_confirmed") or [])) %}
+Because the ligand is a drug, or the protein a resistance determinant, the expected line of reasoning is drug
+resistance: a pocket that binds the drug less well lets the bacterium tolerate a higher concentration of it; in an
+enzyme that inactivates the drug, a changed pocket can instead widen the range of drugs it turns over.
+{% else %}
+The expected line of reasoning depends on what the ligand is to the bacterium: if it is an inhibitor or a drug,
+weaker binding means resistance; if it is a substrate, cofactor or host molecule, the change alters activity or
+specificity, which can be argued as increased virulence or pathogenicity.
+{% endif %}
+A complete answer links three things: the residue is at the interface, the replacement breaks the contact named
+above, and the weakened or altered binding changes the bacterium's response to the ligand.
+
+**Expected image.** `{{ files.pml }}` (PyMOL) and `{{ files.cxc }}` (ChimeraX) reproduce it: cartoon of the
+protein, the ligand in sticks, {{ s.label }} highlighted and labelled, polar contacts between the two drawn as dashes.
+
+## Pitfalls and grading hints
+
+* **Numbering.** {% if numbering.author_equals_uniprot and s.codon == s.uniprot %}The residue has the same number,
+  {{ s.author }}, in the PDB entry, in UniProt and as a CDS codon; numbering should not confuse anyone here.
+  {% else %}The residue is {{ s.wild }}{{ s.author }} in the PDB entry, {{ s.wild }}{{ s.uniprot }} in UniProt and
+  codon {{ s.codon }} of the CDS. A student who reports {{ s.author }} has found it in the structure; a student who
+  reports {{ s.uniprot }} has counted along the sequence. Both are right as long as the student says which
+  numbering is used; a student who can relate the two has understood the problem.{% endif %}
+
+* **Codon number and nucleotide position.** The change is at nucleotide {{ snv.cds_position }}, in codon
+  {{ snv.codon_number }}. Students often report the codon number ({{ snv.codon_number }}) as the nucleotide position,
+  or the nucleotide position as the residue number. Insist on `c.{{ snv.cds_position }}` for the nucleotide and codon
+  {{ snv.codon_number }} for the residue.
+* **Homologues.** A search may list near-identical sequences from other strains or species; the student should
+  choose the hit with full-length coverage and the highest identity, and should notice that every top hit differs
+  from the student's sequence at the same single position.
+{% if strain.matches is sameas false %}
+* **Strain mismatch.** The reference CDS comes from strain {{ strain.cds }}, the structure from strain
+  {{ strain.structure }}. If the two strains' sequences differ, a student comparing against the structure's own
+  sequence may find more than one difference; only the change at {{ s.wild }}{{ s.uniprot }} (UniProt numbering)
+  is the intended one.
+{% endif %}
+{% if entry_is_mutant %}
+* **The deposited entry is the mutant.** Entry {{ pdb_id }} already carries {{ s.structure_residue }} at position
+  {{ s.author }}, the residue the student's sequence encodes. The student's image will show the replacement rather
+  than the wild-type {{ s.wild }}; {% if candidate and candidate.get("other_entries") %}other entries of the same
+  protein ({{ candidate.other_entries | join(", ") }}) may hold the wild-type residue and show the original contact.
+  {% endif %}Accept either.
+{% endif %}
+{% for conflict in site_conflicts %}
+* **Structure and UniProt differ at the site.** {{ conflict }}.
+{% endfor %}
+* **Mechanistic proposal.** Grade the reasoning, not the conclusion. Full marks for a proposal that connects the
+  residue's contact with the ligand to a plausible change in binding and from there to virulence, pathogenicity or
+  drug resistance. Do not require the exact mechanism given above; {{ "the" if is_literature else "for an invented mutation there is no" }}
+  {{ "literature mechanism is one valid answer among several" if is_literature else "single right answer" }}.
+
+{% if is_literature %}
+## Literature record
+
+This substitution is on record rather than invented: {{ literature.origin }}{% if literature.get("reference") %}, reference
+{{ literature.reference }}{% endif %}{% if literature.get("accession") %} ({{ literature.accession }}){% endif %}.
+{% if literature.get("note") %}
+{{ literature.note }}
+{% endif %}
+{% else %}
+## Caveat
+
+**This mutation is invented.** It is a structural heuristic, not an experimentally validated variant: the residue
+and replacement were chosen because they are predicted to disrupt the contact with the ligand, and no study has
+shown that {{ snv.p_notation }} occurs in nature or changes virulence, pathogenicity or drug resistance. Say so to
+the students once the exercise is over.
+{% endif %}

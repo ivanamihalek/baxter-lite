@@ -1,0 +1,29 @@
+# Baxter-lite kit 9TST: p.Gly14Arg (p.Gly4Arg in UniProt numbering)
+# next to ligand FXL of PDB entry 9TST.
+# Residue numbers are PDB author numbers, as ChimeraX reads them from the entry.
+# Run with:  chimerax show_mutation.cxc
+close session
+open 9TST
+delete solvent
+hide #1 atoms
+cartoon #1 & protein
+color #1 & protein lightgray target c
+transparency #1 & protein 50 target c
+set bgColor white
+graphics silhouettes true
+lighting soft
+
+name lig #1/A:101 & :FXL
+name mut #1/A:14 & protein
+
+show lig atoms
+style lig stick
+color lig & C forestgreen
+show mut atoms
+style mut stick
+color mut & C magenta
+
+hbonds mut restrict lig reveal true color orange radius 0.08 name polar_contacts
+label mut residues text "Gly14Arg" height 1.0 color black
+
+view lig | mut

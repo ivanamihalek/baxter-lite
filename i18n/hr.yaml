@@ -1,0 +1,55 @@
+# Student slide deck, Croatian (standard). Same keys and placeholders as i18n/en.yaml.
+
+meta:
+  language_name: Hrvatski
+
+title:
+  heading: Jedan slijed, jedna promjena
+  subtitle: Vježba iz bakterijske bioinformatike
+  code: "Šifra vježbe: {code}"
+  sequence: "Dobivate jedan nukleotidni slijed, na sljedećem slajdu i u datoteci {file}. Sve ostalo pronalazite sami."
+
+instructions:
+  title: Upute
+  bullet1: Odgovarajte u ovoj prezentaciji. Iza svakoga slajda sa zadatkom dodajte vlastite slajdove s odgovorima.
+  bullet2: Pokažite umjesto da pišete. Snimite zaslon s onim što ste pronašli i označite ga strelicama, krugovima i kratkim natpisima. Izbjegavajte slajdove pune natuknica.
+  bullet3: Na svakom slajdu s odgovorom pokažite gdje ste i kako došli do odgovora — izvor, što ste u njega unijeli i što ste dobili.
+  bullet4: Smijete se služiti bilo kojom tražilicom ili AI asistentom da biste pronašli prikladne izvore na mreži i naučili se njima služiti. No AI asistent nikad nije izvor. Navedite izvor u kojem ste sami pronašli odgovor.
+  sequence_label: "Vaš slijed (i u datoteci {file}):"
+
+task1:
+  title: Zadatak 1 — Koji gen, koja vrsta?
+  statement: Odredite iz kojega gena potječe ovaj slijed i kojoj bakterijskoj vrsti pripada.
+  bullet1: Koji su poznati sljedovi najsličniji vašemu i koliko su slični?
+  bullet2: Slažu li se najbolji pogoci oko istoga gena i iste vrste?
+  bullet3: Koliko ste sigurni i što bi vas učinilo sigurnijima?
+  answer: "Na vašim slajdovima: označena snimka zaslona s najboljim pogocima, na kojoj su istaknuti gen i vrsta."
+
+task2:
+  title: Zadatak 2 — Čemu služi protein?
+  statement: Opišite ulogu genskoga produkta u bakteriji.
+  bullet1: U kojoj reakciji ili procesu protein sudjeluje?
+  bullet2: Gdje u stanici djeluje i s kojim molekulama?
+  bullet3: Zašto je potreban bakteriji?
+  answer: "Na vašim slajdovima: označene snimke zaslona izvora koji opisuju čemu protein služi."
+
+task3:
+  title: Zadatak 3 — Pronađite promjenu
+  statement: Pronađite gdje se vaš slijed razlikuje od referentnoga i odredite kakvu promjenu to uzrokuje u proteinu.
+  bullet1: S kojim ste referentnim slijedom usporedili svoj i zašto baš s njim?
+  bullet2: Na kojem je nukleotidnom položaju razlika i u kojem kodonu?
+  bullet3: Koja je aminokiselina zamijenjena, kojom i na kojem položaju?
+  answer: "Na vašim slajdovima: označeno sravnjenje oko mjesta razlike i promjena zapisana kao u ovom primjeru: c.100A>G i p.Lys34Glu (položaj u kodirajućem slijedu, položaj u proteinu)."
+
+task4:
+  title: Zadatak 4 — Prikažite i objasnite
+  statement: >-
+    Pronađite strukturu proteina. Izradite sliku koja pokazuje gdje se promjena nalazi u odnosu na vezanu molekulu.
+    Predložite kako bi promjena mogla povećati virulenciju, patogenost ili otpornost na lijekove.
+  statement_practice: >-
+    Razmotrite strukturu s PDB identifikatorom {pdb}. Izradite sliku koja pokazuje gdje se promjena nalazi u odnosu na
+    vezanu molekulu. Predložite kako bi promjena mogla povećati virulenciju, patogenost ili otpornost na lijekove.
+  bullet1: Što je u strukturi vezano za protein i koja je uloga te molekule?
+  bullet2: Koliko je promijenjeni ostatak udaljen od vezane molekule i kakve kontakte ostvaruje?
+  bullet3: Kako bi novi ostatak mogao promijeniti te kontakte i što bi to značilo za bakteriju?
+  answer: "Na vašim slajdovima: slika strukture na kojoj su jasno označeni promijenjeni ostatak i vezana molekula te vaš prijedlog u jednoj ili dvije rečenice."

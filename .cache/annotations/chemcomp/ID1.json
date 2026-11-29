@@ -1,0 +1,156 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/ID1",
+ "body": {
+  "chem_comp": {
+   "formula": "C12 H19 N3 O4 S",
+   "formula_weight": 301.362,
+   "id": "ID1",
+   "name": " Imipenem",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2015-11-14T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "ID1",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "ID1",
+    "date": "2015-11-14T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Initial release",
+    "comp_id": "ID1",
+    "date": "2016-09-21T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "ID1",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "ID1",
+    "descriptor": "InChI=1S/C12H19N3O4S/c1-7(17)8(5-16)9-4-10(11(15-9)12(18)19)20-3-2-14-6-13/h5-10,17H,2-4H2,1H3,(H2,13,14)(H,18,19)/t7-,8-,9-,10-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "ID1",
+    "descriptor": "NIJGFQHESQFJAG-ZYUZMQFOSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   },
+   {
+    "comp_id": "ID1",
+    "descriptor": "C[C@@H](O)[C@@H](C=O)[C@H]1C[C@@H](SCCN=CN)C(=N1)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "ID1",
+    "descriptor": "C[CH](O)[CH](C=O)[CH]1C[CH](SCCN=CN)C(=N1)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "ID1",
+    "descriptor": "C[C@H]([C@@H](C=O)[C@H]1C[C@H](C(=N1)C(=O)O)SCC/N=C\\N)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "2.0.4",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "ID1",
+    "descriptor": "CC(C(C=O)C1CC(C(=N1)C(=O)O)SCCN=CN)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "2.0.4",
+    "type": "SMILES"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "ID1",
+    "identifier": "(2~{R},4~{R})-4-[2-[(~{Z})-azanylmethylideneamino]ethylsulfanyl]-2-[(2~{S},3~{R})-3-oxidanyl-1-oxidanylidene-butan-2-yl]-3,4-dihydro-2~{H}-pyrrole-5-carboxylic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "2.0.4",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C7",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "ID1",
+   "rcsb_id": "ID1"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C12H19N3O4S/c1-7(17)8(5-16)9-4-10(11(15-9)12(18)19)20-3-2-14-6-13/h5-10,17H,2-4H2,1H3,(H2,13,14)(H,18,19)/t7-,8-,9-,10-/m1/s1",
+   "InChIKey": "NIJGFQHESQFJAG-ZYUZMQFOSA-N",
+   "SMILES": "CC(C(C=O)C1CC(C(=N1)C(=O)O)SCCN=CN)O",
+   "SMILES_stereo": "C[C@H]([C@@H](C=O)[C@H]1C[C@H](C(=N1)C(=O)O)SCC/N=C\\N)O",
+   "comp_id": "ID1"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 39,
+   "atom_count_chiral": 4,
+   "atom_count_heavy": 20,
+   "bond_count": 39,
+   "bond_count_aromatic": 0,
+   "comp_id": "ID1",
+   "initial_deposition_date": "2015-11-14T00:00:00.000+00:00",
+   "initial_release_date": "2016-09-21T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "ID1",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "137349550",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "ID1",
+    "name": " Imipenem",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "ID1",
+    "name": "(2~{R},4~{R})-4-[2-[(~{Z})-azanylmethylideneamino]ethylsulfanyl]-2-[(2~{S},3~{R})-3-oxidanyl-1-oxidanylidene-butan-2-yl]-3,4-dihydro-2~{H}-pyrrole-5-carboxylic acid",
+    "ordinal": 2,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "ID1"
+ }
+}

@@ -1,0 +1,117 @@
+{
+  "created_utc": "2026-11-28T10:00:00Z",
+  "kit_id": "9TST",
+  "mutation": {
+    "source": "computed",
+    "weights_file": null,
+    "weights_sha256": null,
+    "structure_file": "work/9TST.cif",
+    "target_chain": "A",
+    "known_mutation": null,
+    "forced": null,
+    "top": 4,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 50,
+          "auth_ins_code": null,
+          "label_seq_id": 45,
+          "name": "TRP"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "W",
+          "from_name": "TRP",
+          "label": "W50R"
+        },
+        "score": 1.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_04_protein_sequence.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 100,
+          "auth_ins_code": "A",
+          "label_seq_id": 96,
+          "name": "HIS"
+        },
+        "replacement": {
+          "letter": "D",
+          "name": "ASP",
+          "from_letter": "H",
+          "from_name": "HIS",
+          "label": "H100AD"
+        },
+        "score": 1.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_04_protein_sequence.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 130,
+          "auth_ins_code": null,
+          "label_seq_id": 127,
+          "name": "TYR"
+        },
+        "replacement": {
+          "letter": "C",
+          "name": "CYS",
+          "from_letter": "Y",
+          "from_name": "TYR",
+          "label": "Y130C"
+        },
+        "score": 1.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_04_protein_sequence.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 72,
+          "auth_ins_code": null,
+          "label_seq_id": 67,
+          "name": "ALA"
+        },
+        "replacement": {
+          "letter": "A",
+          "name": "ALA",
+          "from_letter": "S",
+          "from_name": "SER",
+          "label": "S72A"
+        },
+        "score": 1.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_04_protein_sequence.py"
+      }
+    ]
+  },
+  "pdb_id": "9TST",
+  "provenance": [
+    {
+      "script": "scripts/00_init.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {
+        "kit_id": "9TST",
+        "root": "kits",
+        "pdb": "9TST",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/03_design_mutation.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {
+        "kit_dir": "tests/fixtures/kit_mutation",
+        "hand_written": true
+      }
+    }
+  ],
+  "schema_version": 1
+}

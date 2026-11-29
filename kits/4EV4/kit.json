@@ -64,6 +64,58 @@
     ],
     "source": "https://www.rcsb.org/structure/4EV4"
   },
+  "cds": {
+    "source": "https://www.ebi.ac.uk/ena/browser/view/AAR06587.1",
+    "database": "ENA",
+    "resolution": "UniProt EMBL cross-reference -> ENA browser API",
+    "accessions": {
+      "protein_id": "AAR06587.1",
+      "nucleotide": "AY354402.1",
+      "location": "AY354402.1:82..1011"
+    },
+    "protein_id": "AAR06587.1",
+    "uniprot_accession": "Q6JP75",
+    "organism": "Serratia fonticola",
+    "strain": "UTAD54",
+    "taxon_id": 47917,
+    "gene": null,
+    "product": "carbapenem-hydrolizing beta-lactamase SFC-1",
+    "length_nt": 930,
+    "codon_table": 11,
+    "record_transl_table": 11,
+    "sequence": "ATGTCACGCACCGGTCGACTGTCTGTATTTTTCTCTGCCATATTTCCCCTGTTGACTCTGACTAATATGGCGGAGGCGGCGTCCCAACCCCCACAAGTAACAGTGGATAAATTGAAAAGATTGGAAAATGATTTTGGAGGGCGAATTGGGGTTTATGCTATTGATACTGGCTCAAATAAAACTTTTGGTTATAGAGCTAACGAGCGTTTTCCTCTCTGTAGTTCATTTAAAGGCTTCCTTGCTGCGGCAGTATTATCGAAAAGCCAGCAGCAAGAGGGCTTACTGAACCAGCGAATTCGCTATGACAATCGAGTTATGGAGCCTCATTCTCCTGTGACTGAAAAACAGATTACGACCGGCATGACAGTTGCCGAGTTGTCTGCTGCCACTCTGCAGTACAGTGATAATGGAGCCGCCAACCTGTTGCTCGAAAAGCTTATTGGTGGCCCTGAAGGAATGACGTCGTTTATGCGTTCCATTGGTGACAATGTATTTCGTCTGGACCGATGGGAACTGGAGTTGAATTCCGCCATTCCTGGTGATGATAGAGATACATCAACACCCAAAGCTGTTGCAGAAAGTATGCAAAAGCTGGCATTTGGAAATGTGCTTGGATTAACGGAGCGCCACCAACTGATGGATTGGTTTAAAGGGAATACAACAGGAGGAGCAAGAATACGTGCAAGCGTACCTGCAAACTGGGTGGTTGGAGACAAAACGGGTACTTGTGGTGTCTATGGTACAGCCAACGATTATGCAGTGATCTGGCCTGTAGGGCATGCGCCAATTGTTCTGGCTGTCTATACATCAAAACCAGACAAAAATTCCAAACACAGCGATGCTGTTATAGCAGATGCATCGCGCATTGTTCTTGAAAGCTTTAATATTGACGCATTACGTATGGCTACAGGAAAGTCTATCGGCTTCTAA",
+    "translation_check": {
+      "passed": true,
+      "codon_table": 11,
+      "length_divisible_by_three": true,
+      "start_codon": "ATG",
+      "stop_codon": "TAA",
+      "internal_stops": [],
+      "uniprot_accession": "Q6JP75",
+      "uniprot_length": 309,
+      "translation_length": 309,
+      "translation_identical": true,
+      "codon_offset": 0,
+      "tolerances": []
+    },
+    "strain_matches_structure": true,
+    "structure_strain": "UTAD54",
+    "structure_strain_source": "mmCIF entity source",
+    "notes": [],
+    "candidates": [
+      {
+        "database": "ENA",
+        "protein_id": "AAR06587.1",
+        "nucleotide_accession": "AY354402.1",
+        "location": "AY354402.1:82..1011",
+        "organism": "Serratia fonticola",
+        "strain": "UTAD54",
+        "strain_matches_structure": true,
+        "outcome": "valid"
+      }
+    ],
+    "fasta": "work/reference_cds.fasta"
+  },
   "created_utc": "2026-11-28T21:29:01Z",
   "kit_id": "4EV4",
   "ligand": {
@@ -527,6 +579,280 @@
     ]
   },
   "pdb_id": "4EV4",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/Q6JP75/entry",
+    "accession": "Q6JP75",
+    "requested_accession": "Q6JP75",
+    "accession_source": "mmCIF _struct_ref",
+    "accession_note": null,
+    "entry_name": "Q6JP75_SERFO",
+    "reviewed": false,
+    "protein_name": "beta-lactamase",
+    "organism": "Serratia fonticola",
+    "taxon_id": 47917,
+    "gene_names": [],
+    "sequence_version": 1,
+    "uniprot_sequence": "MSRTGRLSVFFSAIFPLLTLTNMAEAASQPPQVTVDKLKRLENDFGGRIGVYAIDTGSNKTFGYRANERFPLCSSFKGFLAAAVLSKSQQQEGLLNQRIRYDNRVMEPHSPVTEKQITTGMTVAELSAATLQYSDNGAANLLLEKLIGGPEGMTSFMRSIGDNVFRLDRWELELNSAIPGDDRDTSTPKAVAESMQKLAFGNVLGLTERHQLMDWFKGNTTGGARIRASVPANWVVGDKTGTCGVYGTANDYAVIWPVGHAPIVLAVYTSKPDKNSKHSDAVIADASRIVLESFNIDALRMATGKSIGF",
+    "structure_file": "work/4EV4.cif.gz",
+    "chain": "A",
+    "entity_id": "1",
+    "label_asym_id": "A",
+    "entity_description": "Carbapenem-hydrolizing beta-lactamase SFC-1",
+    "structure_source": {
+      "organism": "Serratia fonticola",
+      "taxon_id": 47917,
+      "strain": "UTAD54",
+      "gene": "BLASFC-1, SFC-1"
+    },
+    "seqres_sequence": "ASQPPQVTVDKLKRLENDFGGRIGVYAIDTGSNKTFGYRANERFPLCSSFKGFLAAAVLSKSQQQEGLLNQRIRYDNRVMEPHSPVTEKQITTGMTVAELSAATLQYSDNGAANLLLEKLIGGPEGMTSFMRSIGDNVFRLDRWALELNSAIPGDDRDTSTPKAVAESMQKLAFGNVLGLTERHQLMDWFKGNTTGGARIRASVPANWVVGDKTGTCGVYGTANDYAVIWPVAHAPIVLAVYTSKPDRNSKHSDAVIADASRIVLESFNIDALRMATGKSIGF",
+    "alignment": {
+      "method": "Bio.Align.PairwiseAligner, global, BLOSUM62",
+      "open_gap_score": -10.0,
+      "extend_gap_score": -0.5,
+      "end_gap_score": 0.0,
+      "aligned_columns": 283,
+      "identical": 280,
+      "identity": 0.9894,
+      "seqres_coverage": 1.0,
+      "uniprot_coverage": 0.9159,
+      "internal_gaps": 0,
+      "internal_gap_residues": 0,
+      "trimmed_terminal_pairs": {
+        "n_terminal": 0,
+        "c_terminal": 0,
+        "annotated_tag": 0
+      },
+      "score": 1446.0
+    },
+    "min_identity": 0.95,
+    "crosscheck": [],
+    "conflicts": [
+      {
+        "class": "not_in_construct",
+        "position": "N-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": null,
+        "author": null,
+        "uniprot": [
+          1,
+          26
+        ],
+        "structure_residues": null,
+        "uniprot_residues": "MSRTGRLSVFFSAIFPLLTLTNMAEA",
+        "description": "N-terminal not in construct: UniProt 1-26 (26 residues) is not part of the deposited construct"
+      },
+      {
+        "class": "modified_residue",
+        "position": "internal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          78,
+          78
+        ],
+        "author": [
+          "100",
+          "100"
+        ],
+        "uniprot": [
+          104,
+          104
+        ],
+        "structure_residues": "R",
+        "uniprot_residues": "R",
+        "description": "modified residue: HAR at author 100 (label_seq_id 78) stands for UniProt Arg104"
+      },
+      {
+        "class": "engineered_mutation",
+        "position": "internal",
+        "annotated": true,
+        "details": "engineered mutation",
+        "label_seq_id": [
+          145,
+          145
+        ],
+        "author": [
+          "166",
+          "166"
+        ],
+        "uniprot": [
+          171,
+          171
+        ],
+        "structure_residues": "A",
+        "uniprot_residues": "E",
+        "description": "engineered mutation: UniProt Glu171 is Ala166 in the structure (author numbering, label_seq_id 145)"
+      },
+      {
+        "class": "sequence_variant",
+        "position": "internal",
+        "annotated": true,
+        "details": "SEE REMARK 999",
+        "label_seq_id": [
+          233,
+          233
+        ],
+        "author": [
+          "255",
+          "255"
+        ],
+        "uniprot": [
+          259,
+          259
+        ],
+        "structure_residues": "A",
+        "uniprot_residues": "G",
+        "description": "sequence variant: UniProt Gly259 is Ala255 in the structure (author numbering, label_seq_id 233)"
+      },
+      {
+        "class": "sequence_variant",
+        "position": "internal",
+        "annotated": true,
+        "details": "SEE REMARK 999",
+        "label_seq_id": [
+          248,
+          248
+        ],
+        "author": [
+          "270",
+          "270"
+        ],
+        "uniprot": [
+          274,
+          274
+        ],
+        "structure_residues": "R",
+        "uniprot_residues": "K",
+        "description": "sequence variant: UniProt Lys274 is Arg270 in the structure (author numbering, label_seq_id 248)"
+      },
+      {
+        "class": "unresolved",
+        "position": "C-terminal",
+        "annotated": false,
+        "details": null,
+        "label_seq_id": [
+          271,
+          283
+        ],
+        "author": [
+          "293",
+          "305"
+        ],
+        "uniprot": [
+          297,
+          309
+        ],
+        "structure_residues": "DALRMATGKSIGF",
+        "uniprot_residues": "DALRMATGKSIGF",
+        "description": "unresolved C-terminal residues: label_seq_id 271-283, author 293-305, UniProt 297-309 (13 residues) have no coordinates"
+      }
+    ],
+    "mapping": [
+      {
+        "label_seq_id": [
+          1,
+          36
+        ],
+        "author": [
+          "22",
+          "57"
+        ],
+        "uniprot": [
+          27,
+          62
+        ]
+      },
+      {
+        "label_seq_id": [
+          37,
+          118
+        ],
+        "author": [
+          "59",
+          "140"
+        ],
+        "uniprot": [
+          63,
+          144
+        ]
+      },
+      {
+        "label_seq_id": [
+          119,
+          119
+        ],
+        "author": [
+          "140A",
+          "140A"
+        ],
+        "uniprot": [
+          145,
+          145
+        ]
+      },
+      {
+        "label_seq_id": [
+          120,
+          231
+        ],
+        "author": [
+          "141",
+          "252"
+        ],
+        "uniprot": [
+          146,
+          257
+        ]
+      },
+      {
+        "label_seq_id": [
+          232,
+          283
+        ],
+        "author": [
+          "254",
+          "305"
+        ],
+        "uniprot": [
+          258,
+          309
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "rank": 1,
+        "label": "E166A",
+        "auth_seq_id": 166,
+        "auth_ins_code": null,
+        "label_seq_id": 145,
+        "uniprot_position": 171,
+        "structure_residue": "ALA",
+        "uniprot_residue": "GLU",
+        "replacement": "ALA",
+        "p_notation": "p.Glu171Ala",
+        "note": "the structure carries the engineered alanine; the natural CDS encodes glutamate"
+      },
+      {
+        "rank": 2,
+        "label": "C69R",
+        "auth_seq_id": 69,
+        "auth_ins_code": null,
+        "label_seq_id": 47,
+        "uniprot_position": 73,
+        "structure_residue": "CYS",
+        "uniprot_residue": "CYS",
+        "replacement": "ARG",
+        "p_notation": "p.Cys73Arg",
+        "note": null
+      }
+    ],
+    "fasta": {
+      "uniprot": "work/protein_uniprot.fasta",
+      "seqres": "work/protein_seqres.fasta"
+    }
+  },
   "provenance": [
     {
       "script": "scripts/00_init.py",
@@ -661,7 +987,333 @@
         "force": true,
         "verbose": false
       }
+    },
+    {
+      "script": "scripts/04_protein_sequence.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T22:17:30Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "uniprot": null,
+        "min_identity": 0.95,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": false,
+        "verbose": true
+      }
+    },
+    {
+      "script": "scripts/04_protein_sequence.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T22:19:11Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "uniprot": null,
+        "min_identity": 0.95,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/04_protein_sequence.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T22:22:59Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "uniprot": null,
+        "min_identity": 0.95,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/05_fetch_cds.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:06:58Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "cds": null,
+        "accession": null,
+        "table": 11,
+        "prefer_strain": null,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": false,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/05_fetch_cds.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:09:18Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "cds": null,
+        "accession": null,
+        "table": 11,
+        "prefer_strain": null,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/05_fetch_cds.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:37:43Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "cds": null,
+        "accession": null,
+        "table": 11,
+        "prefer_strain": null,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/05_fetch_cds.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:37:54Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "cds": null,
+        "accession": null,
+        "table": 11,
+        "prefer_strain": null,
+        "cache_dir": "/home/ivana/academia/teaching/baxter-lite/.cache",
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:46:47Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T23:48:01Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T00:19:15Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": true,
+        "verbose": false
+      }
+    },
+    {
+      "script": "scripts/06_make_snv.py",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T00:20:05Z",
+      "args": {
+        "kit_dir": "kits/4EV4",
+        "pick": null,
+        "wrap": 60,
+        "plain": false,
+        "force": true,
+        "verbose": false
+      }
     }
   ],
-  "schema_version": 1
+  "schema_version": 1,
+  "snv": {
+    "source": "computed",
+    "candidate_rank": 1,
+    "candidate_label": "E166A",
+    "picked": false,
+    "uniprot_accession": "Q6JP75",
+    "uniprot_position": 171,
+    "cds_source": "https://www.ebi.ac.uk/ena/browser/view/AAR06587.1",
+    "codon_table": 11,
+    "codon_offset": 0,
+    "codon_number": 171,
+    "codon_position": 2,
+    "cds_position": 512,
+    "ref_base": "A",
+    "alt_base": "C",
+    "codon_ref": "GAA",
+    "codon_alt": "GCA",
+    "c_notation": "c.512A>C",
+    "p_notation": "p.Glu171Ala",
+    "p_numbering": "UniProt Q6JP75",
+    "numbering": {
+      "chain": "A",
+      "author_residue": "166",
+      "label_seq_id": 145,
+      "uniprot_position": 171,
+      "cds_codon": 171,
+      "p_notation_uniprot": "p.Glu171Ala",
+      "p_notation_author": "p.Glu166Ala",
+      "author_equals_uniprot": false,
+      "author_scheme": "non-sequential",
+      "author_minus_uniprot": [
+        -5,
+        -4
+      ],
+      "insertion_codes": [
+        "140A"
+      ],
+      "skipped_author_numbers": [
+        [
+          58,
+          58
+        ],
+        [
+          253,
+          253
+        ]
+      ],
+      "note": "Glu166 of chain A in the structure (PDB author numbering) is Glu171 in UniProt Q6JP75 and codon 171 of the CDS. A student who translates the CDS from its start codon counts 171; the structure file, and usually the literature, say 166. The author numbering of this chain is not a plain shift of UniProt (author minus UniProt is -5, -4; 2 stretch(es) of author numbers skipped; insertion codes 140A): the mark of a family-specific reference numbering, which gives equivalent residues of related proteins the same number."
+    },
+    "substitution_type": "transversion",
+    "restriction_sites": {
+      "enzymes_checked": [
+        "BamHI",
+        "BglII",
+        "ClaI",
+        "EcoRI",
+        "EcoRV",
+        "HindIII",
+        "KpnI",
+        "NcoI",
+        "NdeI",
+        "NheI",
+        "NotI",
+        "PstI",
+        "SacI",
+        "SalI",
+        "SmaI",
+        "SpeI",
+        "XbaI",
+        "XhoI"
+      ],
+      "created": [],
+      "destroyed": []
+    },
+    "skipped_candidates": [],
+    "discarded_alternatives": [
+      {
+        "c_notation": "c.511G>A",
+        "cds_position": 511,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "A",
+        "codon_alt": "AAA",
+        "amino_acid": "Lys",
+        "type": "transition",
+        "reason": "gives Lys, not Ala"
+      },
+      {
+        "c_notation": "c.511G>C",
+        "cds_position": 511,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "C",
+        "codon_alt": "CAA",
+        "amino_acid": "Gln",
+        "type": "transversion",
+        "reason": "gives Gln, not Ala"
+      },
+      {
+        "c_notation": "c.511G>T",
+        "cds_position": 511,
+        "codon_position": 1,
+        "ref_base": "G",
+        "alt_base": "T",
+        "codon_alt": "TAA",
+        "amino_acid": "Ter",
+        "type": "transversion",
+        "reason": "creates an internal stop codon (TAA)"
+      },
+      {
+        "c_notation": "c.512A>G",
+        "cds_position": 512,
+        "codon_position": 2,
+        "ref_base": "A",
+        "alt_base": "G",
+        "codon_alt": "GGA",
+        "amino_acid": "Gly",
+        "type": "transition",
+        "reason": "gives Gly, not Ala"
+      },
+      {
+        "c_notation": "c.512A>T",
+        "cds_position": 512,
+        "codon_position": 2,
+        "ref_base": "A",
+        "alt_base": "T",
+        "codon_alt": "GTA",
+        "amino_acid": "Val",
+        "type": "transversion",
+        "reason": "gives Val, not Ala"
+      },
+      {
+        "c_notation": "c.513A>C",
+        "cds_position": 513,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "C",
+        "codon_alt": "GAC",
+        "amino_acid": "Asp",
+        "type": "transversion",
+        "reason": "gives Asp, not Ala"
+      },
+      {
+        "c_notation": "c.513A>G",
+        "cds_position": 513,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "G",
+        "codon_alt": "GAG",
+        "amino_acid": "Glu",
+        "type": "transition",
+        "reason": "synonymous (GAG still encodes Glu)"
+      },
+      {
+        "c_notation": "c.513A>T",
+        "cds_position": 513,
+        "codon_position": 3,
+        "ref_base": "A",
+        "alt_base": "T",
+        "codon_alt": "GAT",
+        "amino_acid": "Asp",
+        "type": "transversion",
+        "reason": "gives Asp, not Ala"
+      }
+    ],
+    "verification": {
+      "nucleotide_differences": 1,
+      "residue_differences": 1,
+      "internal_stops": [],
+      "translation_length": 309
+    },
+    "student_fasta": "student/sequence.fasta",
+    "student_plain": null,
+    "wrap": 60
+  }
 }

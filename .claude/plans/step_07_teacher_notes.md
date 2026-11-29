@@ -43,7 +43,9 @@ This step writes no new facts of its own. Everything it prints comes out of
   numbering;
 * `cds` — the reference coding sequence, its accession, strain and codon table;
 * `snv` — the nucleotide position and base change, `c.` and `p.` notation, and
-  the alternatives that were discarded;
+  the alternatives that were discarded; its `numbering` sub-block gives the
+  residue in author, UniProt and CDS codon numbering, `p.` in both, and a
+  ready-made note for when they differ (see doc/06_make_snv.md);
 * `provenance` — which script ran when, with which arguments.
 
 If a block is missing, say which one and which script writes it, and stop.

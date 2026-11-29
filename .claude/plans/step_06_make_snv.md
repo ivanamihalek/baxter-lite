@@ -129,6 +129,46 @@ the second is reachable: that path is the whole reason the step takes a list.
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+* **The stop-codon rejection never decides between candidates.** The target
+  is always an amino acid, so a base change that gives a stop can never reach
+  it. Such a change is recorded among `discarded_alternatives` with the reason
+  `creates an internal stop codon (…)`. The test checks this on a TGG codon
+  (TAG and TGA). The whole mutated CDS is also checked for internal stops in
+  the final verification.
+* **Preference order.** Transition first, then no restriction-site change, then
+  CDS position. A transition that changes a site is preferred over a
+  transversion that does not; the plan did not rank the two criteria.
+* **Restriction sites** are a fixed list of 18 palindromic 6/8-cutters in the
+  script, not a `data/*.yaml` tuning file.
+* **Inconsistent blocks exit with 3.** This covers a CDS that does not
+  translate into the protein, mismatched accessions, and a candidate list the
+  `protein` block maps differently from the `mutation` block. A failed final
+  verification raises `SnvBugError`, as the plan asks.
+* **Codon offset.** The step-5 leading-Met tolerance is honoured:
+  `codon = UniProt position + codon_offset`. A residue on the start codon is
+  skipped with a reason. Neither case was in the plan.
+* **Additions not in the plan:**
+  * `--wrap 0` for a single line;
+  * a re-run without `--plain` deletes a stale `student/sequence.txt`;
+  * a `verification` sub-block;
+  * `codon_position`, `codon_offset` and `p_numbering` in the block;
+  * a `numbering` sub-block giving the residue as PDB author number,
+    `label_seq_id`, UniProt position and CDS codon, `p.` in both UniProt and
+    author numbering, and how the author numbering departs from UniProt
+    (read off the step-4 `mapping`), with a note for the teacher. Asked for
+    after review: in 3IOG (BBL class B numbering) and 4EV4 (Ambler class A
+    numbering) the labels H196P and E166A are p.His174Pro and p.Glu171Ala.
+    The fixture's `protein` block gained a `mapping`.
+* **Shared code.** `codons` and `translate` moved from step 5 to the new
+  `baxterlite/dna.py`, and `hgvs_protein` moved from step 4 to
+  `baxterlite/aminoacids.py`. Steps 4 and 5 import them; their tests still
+  pass.
+* **Definition of done, item 1.** 1KZN, 3IOG and 4EV4 were each confirmed by
+  an independent global alignment, nucleotide and protein. In all three the
+  only reaching change is a transversion, so the transition preference is
+  exercised by the fixture only.
+* **Open issue: the neutral header still leaks.** The kit id *is* a PDB id,
+  so `>1KZN` leads a student straight to the structure. This follows the plan
+  as written and is noted under Known limitations in the doc. It needs a
+  decision before kits are distributed: an opaque kit alias, or renaming in
+  step 9.

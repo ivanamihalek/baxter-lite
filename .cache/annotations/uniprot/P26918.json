@@ -1,0 +1,291 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P26918.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "P26918",
+  "features": [
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 99,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 99,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "17307979"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "18563261"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "19651913"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "20527888"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 135,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 135,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     }
+    ],
+    "ligand": {
+     "name": "substrate"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 174,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 174,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "18563261"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "20527888"
+     }
+    ],
+    "ligand": {
+     "name": "substrate"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 193,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 193,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "17307979"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "18563261"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "19651913"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "20527888"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 196,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 196,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "17307979"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "20527888"
+     }
+    ],
+    "ligand": {
+     "name": "substrate"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 201,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 201,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "17307979"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "18563261"
+     }
+    ],
+    "ligand": {
+     "name": "substrate"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 231,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 231,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "15588826"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "17307979"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "18563261"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "19651913"
+     },
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "20527888"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI00001269C4"
+  }
+ }
+}

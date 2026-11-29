@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q6JP75.json",
+ "params": {
+  "fields": "xref_embl,xref_refseq"
+ },
+ "text": "{\"entryType\":\"UniProtKB unreviewed (TrEMBL)\",\"primaryAccession\":\"Q6JP75\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"AY354402\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"AAR06587.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"RefSeq\",\"id\":\"WP_024531321.1\",\"properties\":[{\"key\":\"NucleotideSequenceId\",\"value\":\"NG_049980.1\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI000037663A\"}}"
+}

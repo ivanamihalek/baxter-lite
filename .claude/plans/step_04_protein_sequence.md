@@ -125,6 +125,43 @@ Marked `@pytest.mark.network`:
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+* **Global alignment plus terminal trimming.** A plain global alignment with
+  free end gaps pairs a His-tag with the signal peptide it replaces, because
+  only one of the two overhangs can be an end gap. Two rules were added after
+  the alignment: score trimming (a terminal stretch with a negative running
+  score is unpaired, as a local alignment would end there), and never pairing
+  terminal SEQRES residues that `_struct_ref_seq_dif` marks as tag or cloning
+  artefact, or that lie outside the `_struct_ref_seq` label range. The fixture
+  needs both rules. See "Terminal trimming" in `doc/04_protein_sequence.md`.
+* **Engineered mutations at a candidate do not abort.** The plan says a
+  candidate must match the UniProt residue type exactly. A residue annotated as
+  an engineered mutation is accepted when the candidate's wild type is the
+  UniProt residue: the entry is then the published mutant, as step 3 records it
+  (4EV4 E166A). Without this exception the published mutation of a real kit
+  would abort the run. Every other mismatch still aborts.
+* **Inactive UniProt accessions.** These are not in the plan, but the 1KZN kit
+  needs this. P06982 was demerged into P0AES6/P0AES7/P0AES8, and the FASTA
+  endpoint returns an empty body. The script reads the status record and
+  chooses the replacement with the highest identity to the SEQRES, recording
+  the choice in `accession_note`.
+* **Extra CLI option `--cache-dir`**, as in step 2. The offline tests put the
+  stored UniProt FASTA into a temporary cache through it. The cache holds plain
+  FASTA files (`.cache/uniprot/fasta/<ACC>.fasta`) rather than JSON, so that
+  the cached record is the same format as the committed fixture.
+* **The mapping table is stored as runs** (maximal stretches where label,
+  author and UniProt numbering advance together), not one row per residue, to
+  keep `kit.json` readable. Every residue is in exactly one run.
+* **The fixture mmCIF is synthetic, not trimmed from a real entry**, with CA
+  atoms only. No real entry is small and has a signal peptide replaced by a
+  tag, insertion codes, an engineered mutation and an unresolved loop all at
+  once. `tests/fixtures/make_kit_mutation.py` regenerates it.
+* **P00000 is a real accession now.** The plan's placeholder accession belongs
+  to a mussel defensin (DEFGA_MYTGA) in UniProt release 2026_04. The fixture
+  keeps the accession and works offline from its stored FASTA; a run with
+  network access but no cached record would fetch the defensin and abort on
+  identity (50%). This is noted in the doc.
+* **Third real entry**: 3IOG, whose kit was built for this purpose with steps
+  0, 2 and 3 (`kits/3IOG/`). All three entries (1KZN, 4EV4, 3IOG) were checked
+  against the PDBe SIFTS segment mapping, not the UniProt web page.
+* Gene names are only the FASTA `GN` field (the primary name). The UniProt JSON
+  with synonyms and locus tags is not fetched.

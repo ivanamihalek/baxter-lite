@@ -1,0 +1,17 @@
+{
+ "entryType": "Inactive",
+ "primaryAccession": "P06982",
+ "uniProtkbId": "GYRB_ECOLI",
+ "annotationScore": 0.0,
+ "inactiveReason": {
+  "inactiveReasonType": "DEMERGED",
+  "mergeDemergeTo": [
+   "P0AES6",
+   "P0AES7",
+   "P0AES8"
+  ]
+ },
+ "extraAttributes": {
+  "uniParcId": "UPI000016552C"
+ }
+}

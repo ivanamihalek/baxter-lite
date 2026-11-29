@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-28T10:00:00Z",
+  "kit_id": "9TST",
+  "pdb_id": "9TST",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/P69913/entry",
+    "accession": "P69913",
+    "requested_accession": "P69913",
+    "accession_source": "hand-written fixture",
+    "accession_note": null,
+    "entry_name": "CSRA_ECOLI",
+    "reviewed": true,
+    "protein_name": "Carbon storage regulator",
+    "organism": "Escherichia coli (strain K12)",
+    "taxon_id": 83333,
+    "gene_names": [
+      "csrA"
+    ],
+    "sequence_version": 1,
+    "uniprot_sequence": "MLILTRRVGETLMIGDEVTVTVLGVKGNQVRIGVNAPKEVSVHREEIYQRIQAEKSQQSSY",
+    "chain": "A",
+    "entity_id": "1",
+    "structure_source": {
+      "organism": "Escherichia coli K-12",
+      "taxon_id": 83333,
+      "strain": "K-12",
+      "gene": "csrA"
+    }
+  },
+  "provenance": [
+    {
+      "script": "hand-written fixture (tests/fixtures/kit_protein)",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-28T10:00:00Z",
+      "args": {}
+    }
+  ],
+  "schema_version": 1
+}

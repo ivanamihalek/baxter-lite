@@ -93,6 +93,15 @@ def label(name: str, position: int, ins_code: Optional[str] = None) -> str:
     return f"{pretty}{position}{ins_code or ''}"
 
 
+def hgvs_protein(wild_letter: str, position: int, replacement_letter: str) -> str:
+    """Protein-level HGVS notation of a substitution, e.g. `p.Ser130Gly`."""
+    def three(letter: str) -> str:
+        code = ONE_TO_THREE[letter]
+        return code[0] + code[1:].lower()
+
+    return f"p.{three(wild_letter)}{position}{three(replacement_letter)}"
+
+
 def is_conservative(from_letter: str, to_letter: str) -> bool:
     """True if the two residue types sit in the same exchange group, so the replacement changes little."""
     return any({from_letter, to_letter} <= group for group in EXCHANGE_GROUPS)

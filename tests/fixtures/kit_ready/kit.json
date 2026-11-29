@@ -1,0 +1,243 @@
+{
+  "cds": {
+    "source": "https://www.ebi.ac.uk/ena/browser/view/FIX00001.1",
+    "database": "ENA",
+    "resolution": "hand-written fixture",
+    "accessions": {
+      "protein_id": "FIX00001.1",
+      "nucleotide": "FX000001.1",
+      "location": "FX000001.1:101..160"
+    },
+    "protein_id": "FIX00001.1",
+    "uniprot_accession": "Q9FIX0",
+    "organism": "Fixturella testensis",
+    "strain": "FX1",
+    "taxon_id": 999999,
+    "gene": "fixA",
+    "product": "fixturin",
+    "length_nt": 60,
+    "codon_table": 11,
+    "record_transl_table": 11,
+    "sequence": "ATGAAATGGGGACTGAGCGAATTCCATGATCCGACCATCGCGTATCGTGTGAACCAGTAA",
+    "translation_check": {
+      "passed": true,
+      "codon_table": 11,
+      "length_divisible_by_three": true,
+      "start_codon": "ATG",
+      "stop_codon": "TAA",
+      "internal_stops": [],
+      "uniprot_accession": "Q9FIX0",
+      "uniprot_length": 19,
+      "translation_length": 19,
+      "translation_identical": true,
+      "codon_offset": 0,
+      "tolerances": []
+    },
+    "strain_matches_structure": true,
+    "structure_strain": "FX1",
+    "structure_strain_source": "hand-written fixture",
+    "notes": [],
+    "candidates": [],
+    "fasta": "work/reference_cds.fasta"
+  },
+  "created_utc": "2026-11-29T10:00:00Z",
+  "kit_id": "9TST",
+  "mutation": {
+    "source": "computed",
+    "target_chain": "A",
+    "known_mutation": null,
+    "forced": null,
+    "top": 5,
+    "ranked": [
+      {
+        "residue": {
+          "auth_seq_id": 13,
+          "auth_ins_code": null,
+          "label_seq_id": 3,
+          "name": "TRP"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "W",
+          "from_name": "TRP",
+          "label": "W13K"
+        },
+        "score": 5.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_06_make_snv.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 14,
+          "auth_ins_code": null,
+          "label_seq_id": 4,
+          "name": "GLY"
+        },
+        "replacement": {
+          "letter": "R",
+          "name": "ARG",
+          "from_letter": "G",
+          "from_name": "GLY",
+          "label": "G14R"
+        },
+        "score": 4.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_06_make_snv.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 17,
+          "auth_ins_code": null,
+          "label_seq_id": 7,
+          "name": "GLU"
+        },
+        "replacement": {
+          "letter": "K",
+          "name": "LYS",
+          "from_letter": "E",
+          "from_name": "GLU",
+          "label": "E17K"
+        },
+        "score": 3.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_06_make_snv.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 19,
+          "auth_ins_code": null,
+          "label_seq_id": 9,
+          "name": "HIS"
+        },
+        "replacement": {
+          "letter": "W",
+          "name": "TRP",
+          "from_letter": "H",
+          "from_name": "HIS",
+          "label": "H19W"
+        },
+        "score": 2.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_06_make_snv.py"
+      },
+      {
+        "residue": {
+          "auth_seq_id": 20,
+          "auth_ins_code": null,
+          "label_seq_id": 10,
+          "name": "ASP"
+        },
+        "replacement": {
+          "letter": "V",
+          "name": "VAL",
+          "from_letter": "D",
+          "from_name": "ASP",
+          "label": "D20V"
+        },
+        "score": 1.0,
+        "components": {},
+        "literature": null,
+        "rationale": "hand-written for tests/test_06_make_snv.py"
+      }
+    ]
+  },
+  "pdb_id": "9TST",
+  "protein": {
+    "source": "https://www.uniprot.org/uniprotkb/Q9FIX0/entry",
+    "accession": "Q9FIX0",
+    "entry_name": "FIXA_FIXTU",
+    "reviewed": false,
+    "protein_name": "Fixturin",
+    "organism": "Fixturella testensis (strain FX1)",
+    "taxon_id": 999999,
+    "gene_names": [
+      "fixA"
+    ],
+    "sequence_version": 1,
+    "uniprot_sequence": "MKWGLSEFHDPTIAYRVNQ",
+    "chain": "A",
+    "entity_id": "1",
+    "mapping": [{"label_seq_id": [1, 19], "author": ["11", "29"], "uniprot": [1, 19]}],
+    "candidates": [
+      {
+        "rank": 1,
+        "label": "W13K",
+        "auth_seq_id": 13,
+        "auth_ins_code": null,
+        "label_seq_id": 3,
+        "uniprot_position": 3,
+        "structure_residue": "TRP",
+        "uniprot_residue": "TRP",
+        "replacement": "LYS",
+        "p_notation": "p.Trp3Lys",
+        "note": null
+      },
+      {
+        "rank": 2,
+        "label": "G14R",
+        "auth_seq_id": 14,
+        "auth_ins_code": null,
+        "label_seq_id": 4,
+        "uniprot_position": 4,
+        "structure_residue": "GLY",
+        "uniprot_residue": "GLY",
+        "replacement": "ARG",
+        "p_notation": "p.Gly4Arg",
+        "note": null
+      },
+      {
+        "rank": 3,
+        "label": "E17K",
+        "auth_seq_id": 17,
+        "auth_ins_code": null,
+        "label_seq_id": 7,
+        "uniprot_position": 7,
+        "structure_residue": "GLU",
+        "uniprot_residue": "GLU",
+        "replacement": "LYS",
+        "p_notation": "p.Glu7Lys",
+        "note": null
+      },
+      {
+        "rank": 4,
+        "label": "H19W",
+        "auth_seq_id": 19,
+        "auth_ins_code": null,
+        "label_seq_id": 9,
+        "uniprot_position": 9,
+        "structure_residue": "HIS",
+        "uniprot_residue": "HIS",
+        "replacement": "TRP",
+        "p_notation": "p.His9Trp",
+        "note": null
+      },
+      {
+        "rank": 5,
+        "label": "D20V",
+        "auth_seq_id": 20,
+        "auth_ins_code": null,
+        "label_seq_id": 10,
+        "uniprot_position": 10,
+        "structure_residue": "ASP",
+        "uniprot_residue": "ASP",
+        "replacement": "VAL",
+        "p_notation": "p.Asp10Val",
+        "note": null
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "script": "hand-written fixture (tests/fixtures/kit_ready)",
+      "version": "0.1.0",
+      "timestamp_utc": "2026-11-29T10:00:00Z",
+      "args": {}
+    }
+  ],
+  "schema_version": 1
+}

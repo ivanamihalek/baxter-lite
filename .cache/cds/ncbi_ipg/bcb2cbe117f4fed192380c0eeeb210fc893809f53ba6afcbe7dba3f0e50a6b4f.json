@@ -1,0 +1,11 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+ "params": {
+  "db": "protein",
+  "id": "WP_063844282.1",
+  "rettype": "ipg",
+  "retmode": "text",
+  "tool": "baxter-lite"
+ },
+ "text": "Id\tSource\tNucleotide Accession\tStart\tStop\tStrand\tProtein\tProtein Name\tOrganism\tStrain\tAssembly\n420077\tRefSeq\tNG_047667.1\t101\t865\t+\tWP_063844282.1\tsubclass B2 metallo-beta-lactamase CphA-1\tAeromonas hydrophila\tAE036\t\n420077\tSwiss-Prot\tN/A\t\t\t\tP26918.1\tMetallo-beta-lactamase type 2\tAeromonas hydrophila\t\t\n420077\tINSDC\tX57102.1\t148\t912\t+\tCAA40386.1\tbeta-lactamase\tAeromonas hydrophila\tAE036\t\n"
+}

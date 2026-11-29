@@ -21,9 +21,9 @@ under `tests/`.
 | 1  | Find candidate PDB entries                  | `scripts/01_find_candidates.py` | done |
 | 2  | Pick the relevant ligand, map the interface | `scripts/02_pick_ligand.py`   | done   |
 | 3  | Choose residue + maximally damaging replacement | `scripts/03_design_mutation.py` | done |
-| 4  | Protein sequence and residue numbering map  | `scripts/04_protein_sequence.py` | todo |
-| 5  | Fetch and validate the reference CDS        | `scripts/05_fetch_cds.py`     | todo   |
-| 6  | Design the single-nucleotide substitution   | `scripts/06_make_snv.py`      | todo   |
+| 4  | Protein sequence and residue numbering map  | `scripts/04_protein_sequence.py` | done |
+| 5  | Fetch and validate the reference CDS        | `scripts/05_fetch_cds.py`     | done   |
+| 6  | Design the single-nucleotide substitution   | `scripts/06_make_snv.py`      | done   |
 | 7  | Teacher notes and visualisation scripts     | `scripts/07_teacher_notes.py` | todo   |
 | 8  | Localised student slide deck                | `scripts/08_student_slides.py` | todo  |
 | 9  | Build a whole kit and validate it           | `scripts/09_make_kit.py`      | todo   |

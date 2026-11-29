@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P26918.json",
+ "params": {
+  "fields": "xref_embl,xref_refseq"
+ },
+ "text": "{\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\",\"primaryAccession\":\"P26918\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"X57102\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"CAA40386.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"RefSeq\",\"id\":\"WP_063844282.1\",\"properties\":[{\"key\":\"NucleotideSequenceId\",\"value\":\"NG_047667.1\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI00001269C4\"}}"
+}

@@ -135,6 +135,41 @@ Marked `@pytest.mark.network`:
 
 ## Departures from the plan
 
-_To be filled in by the implementing session: deviations from this plan,
-anything that could not be reproduced, anything that could not be implemented.
-Write "none" if there were none._
+* **NCBI path uses the identical protein group report, not `elink`.** `elink`
+  protein → nuccore returns no links for Swiss-Prot accessions (tested on
+  P26918). For INSDC ids it returns only the nucleotide UID, without the
+  coordinates needed to fetch the coding region. The path is
+  `efetch db=protein rettype=ipg`, which lists every coding region of the
+  identical protein with accession, coordinates, strand and strain. That is
+  followed by `efetch db=nuccore` of the chosen region. The strain listing also
+  serves the strain preference directly.
+* **Definition of done, item 1: no kit fell through to NCBI by itself.** ENA
+  served a valid CDS for all three existing kits (1KZN, 3IOG, 4EV4). The NCBI
+  path was run live on 3IOG with `--accession WP_063844282.1`: ENA rejects that
+  RefSeq id with HTTP 400, so resolution falls through to NCBI, which validated
+  CAA40386.1. 3IOG was then re-run automatically and keeps the ENA result. The
+  user chose this over building a fourth kit. The paths are recorded in
+  `doc/05_fetch_cds.md`.
+* **"Documented alternative translation start" means UniProt's `ALT_INIT`
+  sequence caution** on the EMBL cross-reference. Only then is a CDS that
+  starts upstream of UniProt Met1 trimmed to the in-frame start codon. Without
+  the flag it is a failure that names the codon. Cross-references flagged
+  `ALT_FRAME`, `ALT_SEQ`, `ALT_TERM` etc. are listed as rejected without being
+  fetched.
+* **Table 1 vs 11 test.** The two tables assign identical amino acids to
+  every codon and differ only in start codons. The test therefore uses a GTG
+  start, which is valid under 11 and rejected under 1.
+* **Additions not in the plan:**
+  * `--cache-dir`, as in step 4;
+  * exit code 5 for the missing `NCBI_EMAIL`;
+  * optional `NCBI_API_KEY` for the higher rate limit;
+  * rejection of IUPAC ambiguity codes and of partial records;
+  * `codon_offset` in `translation_check`, which step 6 needs under the
+    leading-Met tolerance;
+  * a `candidates` list in the block, recording every candidate and why it
+    was rejected.
+* **Tolerances and `translation_identical`.** Under the leading-Met tolerance
+  the block records `translation_identical: false` together with
+  `passed: true`, rather than claiming identity.
+* **Fixture protein.** E. coli CsrA (P69913, 61 aa) and its CDS AAC75738.1;
+  `kit_protein/kit.json` was written by hand, without a generator script.

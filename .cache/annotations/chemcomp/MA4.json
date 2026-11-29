@@ -1,0 +1,198 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/MA4",
+ "body": {
+  "chem_comp": {
+   "formula": "C24 H44 O11",
+   "formula_weight": 508.6,
+   "id": "MA4",
+   "name": "CYCLOHEXYL-HEXYL-BETA-D-MALTOSIDE",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "1999-07-08T00:00:00.000+00:00",
+   "pdbx_modified_date": "2011-06-04T00:00:00.000+00:00",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "MA4",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "MA4",
+    "date": "1999-07-08T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "MA4",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "MA4",
+    "descriptor": "O(CCCCCCC1CCCCC1)C3OC(C(OC2OC(CO)C(O)C(O)C2O)C(O)C3O)CO",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "OC[C@H]1O[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](OCCCCCCC3CCCCC3)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "OC[CH]1O[CH](O[CH]2[CH](O)[CH](O)[CH](OCCCCCCC3CCCCC3)O[CH]2CO)[CH](O)[CH](O)[CH]1O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "C1CCC(CC1)CCCCCCO[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "C1CCC(CC1)CCCCCCOC2C(C(C(C(O2)CO)OC3C(C(C(C(O3)CO)O)O)O)O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "InChI=1S/C24H44O11/c25-12-15-17(27)18(28)20(30)24(33-15)35-22-16(13-26)34-23(21(31)19(22)29)32-11-7-2-1-4-8-14-9-5-3-6-10-14/h14-31H,1-13H2/t15-,16-,17-,18+,19-,20-,21-,22-,23-,24-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "MA4",
+    "descriptor": "WUCWJXGMSXTDAV-QKMCSOCLSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "MA4",
+    "identifier": "6-cyclohexylhexyl 4-O-alpha-D-glucopyranosyl-beta-D-glucopyranoside",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "MA4",
+    "identifier": "(2R,3R,4S,5S,6R)-2-[(2R,3S,4R,5R,6R)-6-(6-cyclohexylhexoxy)-4,5-dihydroxy-2-(hydroxymethyl)oxan-3-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "MA4",
+   "drugbank_id": "DB03472",
+   "rcsb_id": "MA4"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C24H44O11/c25-12-15-17(27)18(28)20(30)24(33-15)35-22-16(13-26)34-23(21(31)19(22)29)32-11-7-2-1-4-8-14-9-5-3-6-10-14/h14-31H,1-13H2/t15-,16-,17-,18+,19-,20-,21-,22-,23-,24-/m1/s1",
+   "InChIKey": "WUCWJXGMSXTDAV-QKMCSOCLSA-N",
+   "SMILES": "C1CCC(CC1)CCCCCCOC2C(C(C(C(O2)CO)OC3C(C(C(C(O3)CO)O)O)O)O)O",
+   "SMILES_stereo": "C1CCC(CC1)CCCCCCO[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O",
+   "comp_id": "MA4"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 79,
+   "atom_count_chiral": 10,
+   "atom_count_heavy": 35,
+   "bond_count": 81,
+   "bond_count_aromatic": 0,
+   "comp_id": "MA4",
+   "initial_deposition_date": "1999-07-08T00:00:00.000+00:00",
+   "initial_release_date": "1999-05-06T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2011-06-04T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "MA4",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB03472",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "MA4",
+    "ordinal": 2,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "447688",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "MA4",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "228579-27-9",
+    "resource_name": "CAS"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "MA4",
+    "name": "CYCLOHEXYL-HEXYL-BETA-D-MALTOSIDE",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "MA4",
+    "name": "6-cyclohexylhexyl 4-O-alpha-D-glucopyranosyl-beta-D-glucopyranoside",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "MA4",
+    "name": "(2R,3R,4S,5S,6R)-2-[(2R,3S,4R,5R,6R)-6-(6-cyclohexylhexoxy)-4,5-dihydroxy-2-(hydroxymethyl)oxan-3-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "MA4",
+    "name": "Cyclohexyl-Hexyl-Beta-D-Maltoside",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "MA4",
+    "interaction_type": "target",
+    "name": "Beta-lactamase SHV-1",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0AD63",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "MA4",
+    "interaction_type": "target",
+    "name": "Beta-lactamase SHV-2",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A9Z7",
+    "reference_database_name": "UniProt"
+   }
+  ],
+  "rcsb_id": "MA4"
+ }
+}

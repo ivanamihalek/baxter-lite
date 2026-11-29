@@ -1,0 +1,33 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/A0A0H3H219.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB unreviewed (TrEMBL)",
+  "primaryAccession": "A0A0H3H219",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 73,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 73,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Acyl-ester intermediate",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000256",
+      "source": "PROSITE-ProRule",
+      "id": "PRU10101"
+     }
+    ]
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI00000B3912"
+  }
+ }
+}

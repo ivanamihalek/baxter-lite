@@ -1,0 +1,343 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/RIO",
+ "body": {
+  "chem_comp": {
+   "formula": "C17 H34 N4 O10",
+   "formula_weight": 454.473,
+   "id": "RIO",
+   "name": "RIBOSTAMYCIN",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2002-07-08T00:00:00.000+00:00",
+   "pdbx_modified_date": "2020-06-17T00:00:00.000+00:00",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "RIO",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "RIO",
+    "date": "2002-07-08T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "RIO",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "RIO",
+    "date": "2020-06-05T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "RIO",
+    "descriptor": "O(C2C(OC1OC(CN)C(O)C(O)C1N)C(N)CC(N)C2O)C3OC(C(O)C3O)CO",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "NC[C@H]1O[C@H](O[C@@H]2[C@@H](N)C[C@@H](N)[C@H](O)[C@H]2O[C@@H]3O[C@H](CO)[C@@H](O)[C@H]3O)[C@H](N)[C@@H](O)[C@@H]1O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "NC[CH]1O[CH](O[CH]2[CH](N)C[CH](N)[CH](O)[CH]2O[CH]3O[CH](CO)[CH](O)[CH]3O)[CH](N)[CH](O)[CH]1O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "C1[C@H]([C@@H]([C@H]([C@@H]([C@H]1N)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CN)O)O)N)O[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)O)N",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "C1C(C(C(C(C1N)OC2C(C(C(C(O2)CN)O)O)N)OC3C(C(C(O3)CO)O)O)O)N",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "InChI=1S/C17H34N4O10/c18-2-6-10(24)12(26)8(21)16(28-6)30-14-5(20)1-4(19)9(23)15(14)31-17-13(27)11(25)7(3-22)29-17/h4-17,22-27H,1-3,18-21H2/t4-,5+,6-,7-,8-,9+,10-,11-,12-,13-,14-,15-,16-,17+/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "RIO",
+    "descriptor": "NSKGQURZWSPSBC-VVPCINPTSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "RIO",
+    "identifier": "(1R,2R,3S,4R,6S)-4,6-diamino-3-hydroxy-2-(beta-D-ribofuranosyloxy)cyclohexyl 2,6-diamino-2,6-dideoxy-alpha-D-glucopyranoside",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "RIO",
+    "identifier": "(2R,3S,4R,5R,6R)-5-amino-2-(aminomethyl)-6-[(1R,2R,3S,4R,6S)-4,6-diamino-2-[(2S,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]oxy-3-hydroxy-cyclohexyl]oxy-oxane-3,4-diol",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "rcsb_chem_comp_annotation": [
+   {
+    "annotation_id": "J01GB10",
+    "assignment_version": "5.1",
+    "description": "ATC matching InChIKey in DrugBank",
+    "name": "ribostamycin",
+    "provenance_source": "DrugBank",
+    "type": "ATC",
+    "annotation_lineage": [
+     {
+      "id": "J",
+      "name": "ANTIINFECTIVES FOR SYSTEMIC USE"
+     },
+     {
+      "depth": 1,
+      "id": "J01",
+      "name": "ANTIBACTERIALS FOR SYSTEMIC USE"
+     },
+     {
+      "depth": 2,
+      "id": "J01G",
+      "name": "AMINOGLYCOSIDE ANTIBACTERIALS"
+     },
+     {
+      "depth": 3,
+      "id": "J01GB",
+      "name": "Other aminoglycosides in ATC"
+     },
+     {
+      "depth": 4,
+      "id": "J01GB10",
+      "name": "ribostamycin"
+     }
+    ]
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "atc_codes": [
+    "J01GB10"
+   ],
+   "comp_id": "RIO",
+   "drugbank_id": "DB03615",
+   "rcsb_id": "RIO"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C17H34N4O10/c18-2-6-10(24)12(26)8(21)16(28-6)30-14-5(20)1-4(19)9(23)15(14)31-17-13(27)11(25)7(3-22)29-17/h4-17,22-27H,1-3,18-21H2/t4-,5+,6-,7-,8-,9+,10-,11-,12-,13-,14-,15-,16-,17+/m1/s1",
+   "InChIKey": "NSKGQURZWSPSBC-VVPCINPTSA-N",
+   "SMILES": "C1C(C(C(C(C1N)OC2C(C(C(C(O2)CN)O)O)N)OC3C(C(C(O3)CO)O)O)O)N",
+   "SMILES_stereo": "C1[C@H]([C@@H]([C@H]([C@@H]([C@H]1N)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CN)O)O)N)O[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)O)N",
+   "comp_id": "RIO"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 65,
+   "atom_count_chiral": 14,
+   "atom_count_heavy": 31,
+   "bond_count": 67,
+   "bond_count_aromatic": 0,
+   "comp_id": "RIO",
+   "initial_deposition_date": "2002-07-08T00:00:00.000+00:00",
+   "initial_release_date": "2002-08-28T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2020-06-05T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "RIO",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB03615",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "RIO",
+    "ordinal": 2,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "33042",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "RIO",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "25546-65-0",
+    "resource_name": "CAS"
+   },
+   {
+    "comp_id": "RIO",
+    "ordinal": 4,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEBI:45257",
+    "resource_name": "ChEBI"
+   },
+   {
+    "comp_id": "RIO",
+    "ordinal": 5,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL221572",
+    "resource_name": "ChEMBL"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "RIO",
+    "name": "RIBOSTAMYCIN",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "5-AMINO-2-AMINOMETHYL-6-[4,6-DIAMINO-2-(3,4-DIHYDROXY-5-HYDROXYMETHYL-TETRAHYDRO-FURAN-2-YLOXY)-3-HYDROXY-CYCLOHEXYLOXY]-TETRAHYDRO-PYRAN-3,4-DIOL",
+    "ordinal": 2,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "(1R,2R,3S,4R,6S)-4,6-diamino-3-hydroxy-2-(beta-D-ribofuranosyloxy)cyclohexyl 2,6-diamino-2,6-dideoxy-alpha-D-glucopyranoside",
+    "ordinal": 3,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "(1R,2R,3S,4R,6S)-4,6-diamino-3-hydroxy-2-(beta-D-ribofuranosyloxy)cyclohexyl 2,6-diamino-2,6-dideoxy-alpha-D-glucopyranoside",
+    "ordinal": 4,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "(2R,3S,4R,5R,6R)-5-amino-2-(aminomethyl)-6-[(1R,2R,3S,4R,6S)-4,6-diamino-2-[(2S,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]oxy-3-hydroxy-cyclohexyl]oxy-oxane-3,4-diol",
+    "ordinal": 5,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamycin",
+    "ordinal": 6,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamycinum",
+    "ordinal": 7,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamicina",
+    "ordinal": 8,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Vistamycin",
+    "ordinal": 9,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamycine",
+    "ordinal": 10,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamycin A",
+    "ordinal": 11,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "RIO",
+    "name": "Ribostamycin sulfate",
+    "ordinal": 12,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "RIO",
+    "interaction_type": "target",
+    "name": "Small ribosomal subunit protein uS12",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A7S3",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "RIO",
+    "interaction_type": "target",
+    "name": "Protein disulfide-isomerase",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P07237",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "RIO",
+    "interaction_type": "target",
+    "name": "Aminoglycoside N(6')-acetyltransferase type 1",
+    "ordinal": 3,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9R381",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "RIO",
+    "interaction_type": "target",
+    "name": "Aminoglycoside 2'-N-acetyltransferase",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WQG9",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "RIO",
+    "interaction_type": "enzyme",
+    "name": "Aminoglycoside 2'-N-acetyltransferase",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WQG9",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "substrate"
+    ]
+   }
+  ],
+  "rcsb_id": "RIO"
+ }
+}

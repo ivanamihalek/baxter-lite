@@ -1,0 +1,177 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/PNM",
+ "body": {
+  "chem_comp": {
+   "formula": "C16 H20 N2 O4 S",
+   "formula_weight": 336.406,
+   "id": "PNM",
+   "name": "OPEN FORM - PENICILLIN G",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2000-10-23T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "PNM",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "PNM",
+    "date": "2000-10-23T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "PNM",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "PNM",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "PNM",
+    "descriptor": "O=C(NC(C=O)C1SC(C(N1)C(=O)O)(C)C)Cc2ccccc2",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "CC1(C)S[C@@H](N[C@H]1C(O)=O)[C@H](NC(=O)Cc2ccccc2)C=O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "CC1(C)S[CH](N[CH]1C(O)=O)[CH](NC(=O)Cc2ccccc2)C=O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "CC1([C@@H](N[C@H](S1)[C@@H](C=O)NC(=O)Cc2ccccc2)C(=O)O)C",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "CC1(C(NC(S1)C(C=O)NC(=O)Cc2ccccc2)C(=O)O)C",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "InChI=1S/C16H20N2O4S/c1-16(2)13(15(21)22)18-14(23-16)11(9-19)17-12(20)8-10-6-4-3-5-7-10/h3-7,9,11,13-14,18H,8H2,1-2H3,(H,17,20)(H,21,22)/t11-,13+,14-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "PNM",
+    "descriptor": "OGFZUTGOGYUTKZ-KWCYVHTRSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "PNM",
+    "identifier": "(2R,4S)-5,5-dimethyl-2-{(1R)-2-oxo-1-[(phenylacetyl)amino]ethyl}-1,3-thiazolidine-4-carboxylic acid",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "PNM",
+    "identifier": "(2R,4S)-5,5-dimethyl-2-[(1R)-2-oxo-1-(2-phenylethanoylamino)ethyl]-1,3-thiazolidine-4-carboxylic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C7",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "PNM",
+   "rcsb_id": "PNM"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C16H20N2O4S/c1-16(2)13(15(21)22)18-14(23-16)11(9-19)17-12(20)8-10-6-4-3-5-7-10/h3-7,9,11,13-14,18H,8H2,1-2H3,(H,17,20)(H,21,22)/t11-,13+,14-/m1/s1",
+   "InChIKey": "OGFZUTGOGYUTKZ-KWCYVHTRSA-N",
+   "SMILES": "CC1(C(NC(S1)C(C=O)NC(=O)Cc2ccccc2)C(=O)O)C",
+   "SMILES_stereo": "CC1([C@@H](N[C@H](S1)[C@@H](C=O)NC(=O)Cc2ccccc2)C(=O)O)C",
+   "comp_id": "PNM"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 43,
+   "atom_count_chiral": 3,
+   "atom_count_heavy": 23,
+   "bond_count": 44,
+   "bond_count_aromatic": 6,
+   "comp_id": "PNM",
+   "initial_deposition_date": "2000-10-23T00:00:00.000+00:00",
+   "initial_release_date": "2000-11-01T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "PNM",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "5289182",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "PNM",
+    "name": "OPEN FORM - PENICILLIN G",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "PNM",
+    "name": "(2R,4S)-5,5-dimethyl-2-{(1R)-2-oxo-1-[(phenylacetyl)amino]ethyl}-1,3-thiazolidine-4-carboxylic acid",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "PNM",
+    "name": "(2R,4S)-5,5-dimethyl-2-[(1R)-2-oxo-1-(2-phenylethanoylamino)ethyl]-1,3-thiazolidine-4-carboxylic acid",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "PNM"
+ }
+}

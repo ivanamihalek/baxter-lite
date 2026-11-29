@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q541D8.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB unreviewed (TrEMBL)\",\"primaryAccession\":\"Q541D8\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"AY083595\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"AAM08945.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"EMBL\",\"id\":\"FJ666065\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"ACQ82807.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI0000001142\"}}"
+}

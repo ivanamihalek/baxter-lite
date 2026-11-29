@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P00807.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\",\"primaryAccession\":\"P00807\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"X04121\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"CAA27733.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"EMBL\",\"id\":\"X16471\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"CAA34491.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"EMBL\",\"id\":\"M15526\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"AAA98239.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]},{\"database\":\"EMBL\",\"id\":\"X52734\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"CAA36953.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI000000045C\"}}"
+}

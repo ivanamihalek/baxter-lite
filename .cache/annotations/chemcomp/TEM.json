@@ -1,0 +1,177 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/TEM",
+ "body": {
+  "chem_comp": {
+   "formula": "C7 H11 N O3",
+   "formula_weight": 157.167,
+   "id": "TEM",
+   "name": "N-(2-HYDROXY-4-OXO-BUTYL)-N-(3-OXO-TRANSPROPENYL)AMINE",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "1999-07-08T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "PDBJ",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "TEM",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "TEM",
+    "date": "1999-07-08T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "TEM",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "TEM",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "TEM",
+    "descriptor": "O=C\\C=C\\NCC(O)CC=O",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "O[C@@H](CN\\C=C\\C=O)CC=O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "O[CH](CNC=CC=O)CC=O",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "C(C=O)C(CN\\C=C\\C=O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "C(C=O)C(CNC=CC=O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "InChI=1S/C7H11NO3/c9-4-1-3-8-6-7(11)2-5-10/h1,3-5,7-8,11H,2,6H2/b3-1+/t7-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "TEM",
+    "descriptor": "FXITUJNZFYVSNC-RCYFRSRISA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "TEM",
+    "identifier": "(3R)-3-hydroxy-4-{[(1E)-3-oxoprop-1-en-1-yl]amino}butanal",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "TEM",
+    "identifier": "3-hydroxy-4-[[(E)-3-oxoprop-1-enyl]amino]butanal",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C7",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "TEM",
+   "rcsb_id": "TEM"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C7H11NO3/c9-4-1-3-8-6-7(11)2-5-10/h1,3-5,7-8,11H,2,6H2/b3-1+/t7-/m1/s1",
+   "InChIKey": "FXITUJNZFYVSNC-RCYFRSRISA-N",
+   "SMILES": "C(C=O)C(CNC=CC=O)O",
+   "SMILES_stereo": "C(C=O)C(CN\\C=C\\C=O)O",
+   "comp_id": "TEM"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 22,
+   "atom_count_chiral": 1,
+   "atom_count_heavy": 11,
+   "bond_count": 21,
+   "bond_count_aromatic": 0,
+   "comp_id": "TEM",
+   "initial_deposition_date": "1999-07-08T00:00:00.000+00:00",
+   "initial_release_date": "1994-01-31T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "TEM",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "49867732",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "TEM",
+    "name": "N-(2-HYDROXY-4-OXO-BUTYL)-N-(3-OXO-TRANSPROPENYL)AMINE",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "TEM",
+    "name": "(3R)-3-hydroxy-4-{[(1E)-3-oxoprop-1-en-1-yl]amino}butanal",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "TEM",
+    "name": "3-hydroxy-4-[[(E)-3-oxoprop-1-enyl]amino]butanal",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "TEM"
+ }
+}

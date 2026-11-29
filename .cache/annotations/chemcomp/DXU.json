@@ -1,0 +1,203 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/DXU",
+ "body": {
+  "chem_comp": {
+   "formula": "C19 H25 Cl2 N3 O5 S",
+   "formula_weight": 478.39,
+   "id": "DXU",
+   "name": "Dicloxacillin, open form",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2014-08-25T00:00:00.000+00:00",
+   "pdbx_modified_date": "2025-05-21T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "DXU",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "DXU",
+    "date": "2014-08-25T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Initial release",
+    "comp_id": "DXU",
+    "date": "2014-09-17T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify synonyms",
+    "comp_id": "DXU",
+    "date": "2020-06-05T00:00:00.000+00:00",
+    "ordinal": 3
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "DXU",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 4
+   },
+   {
+    "action_type": "Modify name",
+    "comp_id": "DXU",
+    "date": "2025-05-21T00:00:00.000+00:00",
+    "ordinal": 5
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "DXU",
+    "descriptor": "O=C(NC(C=O)C1SC(C(N1)C(O)O)(C)C)C3C(c2c(Cl)cccc2Cl)NOC3C",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "InChI=1S/C19H25Cl2N3O5S/c1-8-12(14(24-29-8)13-9(20)5-4-6-10(13)21)16(26)22-11(7-25)17-23-15(18(27)28)19(2,3)30-17/h4-8,11-12,14-15,17-18,23-24,27-28H,1-3H3,(H,22,26)/t8-,11-,12+,14-,15+,17-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "AXRWQAUUTZEPPM-YSIYDJFASA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "C[C@H]1ON[C@H]([C@H]1C(=O)N[C@H](C=O)[C@@H]2N[C@@H](C(O)O)C(C)(C)S2)c3c(Cl)cccc3Cl",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "C[CH]1ON[CH]([CH]1C(=O)N[CH](C=O)[CH]2N[CH](C(O)O)C(C)(C)S2)c3c(Cl)cccc3Cl",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "C[C@@H]1[C@@H](C(NO1)c2c(cccc2Cl)Cl)C(=O)N[C@H](C=O)[C@@H]3N[C@H](C(S3)(C)C)C(O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "DXU",
+    "descriptor": "CC1C(C(NO1)c2c(cccc2Cl)Cl)C(=O)NC(C=O)C3NC(C(S3)(C)C)C(O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "DXU",
+    "identifier": "(3R,4R,5R)-3-(2,6-dichlorophenyl)-N-{(1R)-1-[(2R,4S)-4-(dihydroxymethyl)-5,5-dimethyl-1,3-thiazolidin-2-yl]-2-oxoethyl}-5-methyl-1,2-oxazolidine-4-carboxamide",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "DXU",
+    "identifier": "(4R,5R)-3-[2,6-bis(chloranyl)phenyl]-N-[(1R)-1-[(2R,4S)-4-[bis(oxidanyl)methyl]-5,5-dimethyl-1,3-thiazolidin-2-yl]-2-oxidanylidene-ethyl]-5-methyl-1,2-oxazolidine-4-carboxamide",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "C1",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "DXU",
+   "rcsb_id": "DXU"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C19H25Cl2N3O5S/c1-8-12(14(24-29-8)13-9(20)5-4-6-10(13)21)16(26)22-11(7-25)17-23-15(18(27)28)19(2,3)30-17/h4-8,11-12,14-15,17-18,23-24,27-28H,1-3H3,(H,22,26)/t8-,11-,12+,14-,15+,17-/m1/s1",
+   "InChIKey": "AXRWQAUUTZEPPM-YSIYDJFASA-N",
+   "SMILES": "CC1C(C(NO1)c2c(cccc2Cl)Cl)C(=O)NC(C=O)C3NC(C(S3)(C)C)C(O)O",
+   "SMILES_stereo": "C[C@@H]1[C@@H](C(NO1)c2c(cccc2Cl)Cl)C(=O)N[C@H](C=O)[C@@H]3N[C@H](C(S3)(C)C)C(O)O",
+   "comp_id": "DXU"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 55,
+   "atom_count_chiral": 6,
+   "atom_count_heavy": 30,
+   "bond_count": 57,
+   "bond_count_aromatic": 6,
+   "comp_id": "DXU",
+   "initial_deposition_date": "2014-08-25T00:00:00.000+00:00",
+   "initial_release_date": "2014-09-17T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2025-05-21T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "DXU",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "137349214",
+    "resource_name": "PubChem"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "DXU",
+    "name": "Dicloxacillin, open form",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "DXU",
+    "name": "dicloxacillin - open form",
+    "ordinal": 2,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "DXU",
+    "name": "(3R,4R,5R)-3-(2,6-dichlorophenyl)-N-{(1R)-1-[(2R,4S)-4-(dihydroxymethyl)-5,5-dimethyl-1,3-thiazolidin-2-yl]-2-oxoethyl}-5-methyl-1,2-oxazolidine-4-carboxamide",
+    "ordinal": 3,
+    "provenance_source": "PDB Reference Data",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "DXU",
+    "name": "(3R,4R,5R)-3-(2,6-dichlorophenyl)-N-{(1R)-1-[(2R,4S)-4-(dihydroxymethyl)-5,5-dimethyl-1,3-thiazolidin-2-yl]-2-oxoethyl}-5-methyl-1,2-oxazolidine-4-carboxamide",
+    "ordinal": 4,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "DXU",
+    "name": "(4R,5R)-3-[2,6-bis(chloranyl)phenyl]-N-[(1R)-1-[(2R,4S)-4-[bis(oxidanyl)methyl]-5,5-dimethyl-1,3-thiazolidin-2-yl]-2-oxidanylidene-ethyl]-5-methyl-1,2-oxazolidine-4-carboxamide",
+    "ordinal": 5,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "DXU"
+ }
+}

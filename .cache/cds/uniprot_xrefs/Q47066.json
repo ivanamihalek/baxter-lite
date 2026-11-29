@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q47066.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\",\"primaryAccession\":\"Q47066\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"D37830\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"BAA07082.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI0000126A0A\"}}"
+}

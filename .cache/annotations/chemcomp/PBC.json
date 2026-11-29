@@ -1,0 +1,438 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/PBC",
+ "body": {
+  "chem_comp": {
+   "formula": "C6 H7 B O2",
+   "formula_weight": 121.93,
+   "id": "PBC",
+   "name": "PHENYL BORONIC ACID",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2001-08-29T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "PBC",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "PBC",
+    "date": "2001-08-29T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "PBC",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "PBC",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "PBC",
+    "descriptor": "OB(O)c1ccccc1",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "OB(O)c1ccccc1",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "OB(O)c1ccccc1",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "B(c1ccccc1)(O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "B(c1ccccc1)(O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "InChI=1S/C6H7BO2/c8-7(9)6-4-2-1-3-5-6/h1-5,8-9H",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "PBC",
+    "descriptor": "HXITXNWTGFUOAU-UHFFFAOYSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "PBC",
+    "identifier": "phenylboronic acid",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "PBC",
+    "identifier": "phenylboronic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "B",
+    "modified_residue_id": "HIS",
+    "modified_residue_id_linking_atom": "NE2",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "HIS"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "B",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "O1",
+    "modified_residue_id": "SER",
+    "modified_residue_id_linking_atom": "OG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "SER"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "PBC",
+   "drugbank_id": "DB01795",
+   "rcsb_id": "PBC"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C6H7BO2/c8-7(9)6-4-2-1-3-5-6/h1-5,8-9H",
+   "InChIKey": "HXITXNWTGFUOAU-UHFFFAOYSA-N",
+   "SMILES": "B(c1ccccc1)(O)O",
+   "SMILES_stereo": "B(c1ccccc1)(O)O",
+   "comp_id": "PBC"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 16,
+   "atom_count_chiral": 0,
+   "atom_count_heavy": 9,
+   "bond_count": 16,
+   "bond_count_aromatic": 6,
+   "comp_id": "PBC",
+   "initial_deposition_date": "2001-08-29T00:00:00.000+00:00",
+   "initial_release_date": "2001-12-21T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "PBC",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB01795",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 2,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "PHBORA01",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "PHBORA",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 4,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "PHBORA02",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 5,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "CAQZAW",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 6,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "LOXDIN",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 7,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "TAZJEM",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 8,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "TITDEG",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 9,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "TILLUX",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 10,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "ZIGPAG02",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 11,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "ITIQIL",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 12,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "LOXHIR",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 13,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "GENTOJ",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 14,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "TAZBOO",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 15,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "FEJGIL",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 16,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "ZIGPAG01",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 17,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "PHBORA03",
+    "resource_name": "CCDC/CSD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 18,
+    "related_mapping_method": "assigned by PDB",
+    "resource_accession_code": "1547645",
+    "resource_name": "COD"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 19,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "66827",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 20,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "98-80-6",
+    "resource_name": "CAS"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 21,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEBI:44923",
+    "resource_name": "ChEBI"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 22,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL21485",
+    "resource_name": "ChEMBL"
+   },
+   {
+    "comp_id": "PBC",
+    "ordinal": 23,
+    "related_mapping_method": "matching ChEMBL ID in Pharos",
+    "resource_accession_code": "CHEMBL21485",
+    "resource_name": "Pharos"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "PBC",
+    "name": "PHENYL BORONIC ACID",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "phenylboronic acid",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "phenylboronic acid",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "dihydroxy(phenyl)borane",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "Phenylboronic acid",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "Benzeneboronic acid",
+    "ordinal": 6,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "Borophenylic acid",
+    "ordinal": 7,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "PBC",
+    "name": "Phenyldihydroxyborane",
+    "ordinal": 8,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "PBC",
+    "interaction_type": "target",
+    "name": "Carbonic anhydrase 1",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P00915",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "PBC",
+    "interaction_type": "target",
+    "name": "Carbonic anhydrase 4",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P22748",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "PBC",
+    "interaction_type": "target",
+    "name": "Carbonic anhydrase 2",
+    "ordinal": 3,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P00918",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "PBC",
+    "interaction_type": "target",
+    "name": "Cocaine esterase",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9L9D7",
+    "reference_database_name": "UniProt"
+   }
+  ],
+  "rcsb_id": "PBC"
+ }
+}

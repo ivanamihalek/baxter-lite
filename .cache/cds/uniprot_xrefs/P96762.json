@@ -1,0 +1,7 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/P96762.json",
+ "params": {
+  "fields": "xref_embl"
+ },
+ "text": "{\"entryType\":\"UniProtKB unreviewed (TrEMBL)\",\"primaryAccession\":\"P96762\",\"uniProtKBCrossReferences\":[{\"database\":\"EMBL\",\"id\":\"U51479\",\"properties\":[{\"key\":\"ProteinId\",\"value\":\"AAB49832.1\"},{\"key\":\"Status\",\"value\":\"-\"},{\"key\":\"MoleculeType\",\"value\":\"Genomic_DNA\"}]}],\"extraAttributes\":{\"uniParcId\":\"UPI00000BC2F0\"}}"
+}

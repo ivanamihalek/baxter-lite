@@ -1,0 +1,113 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q47066.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q47066",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 73,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 73,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Nucleophile; acyl-ester intermediate",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P62593"
+     }
+    ]
+   },
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 76,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 76,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton acceptor",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P62593"
+     }
+    ]
+   },
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 133,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 133,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton donor",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P62593"
+     }
+    ]
+   },
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 169,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 169,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "Proton acceptor",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000250",
+      "source": "UniProtKB",
+      "id": "P62593"
+     }
+    ]
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 237,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 239,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "ligand": {
+     "name": "substrate"
+    }
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI0000126A0A"
+  }
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/COA",
+ "body": {
+  "chem_comp": {
+   "formula": "C21 H36 N7 O16 P3 S",
+   "formula_weight": 767.534,
+   "id": "COA",
+   "name": "COENZYME A",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "1999-07-08T00:00:00.000+00:00",
+   "pdbx_modified_date": "2024-09-27T00:00:00.000+00:00",
+   "pdbx_pcm": "Y",
+   "pdbx_processing_site": "EBI",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "COA",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "COA",
+    "date": "1999-07-08T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Modify descriptor",
+    "comp_id": "COA",
+    "date": "2011-06-04T00:00:00.000+00:00",
+    "ordinal": 2
+   },
+   {
+    "action_type": "Modify PCM",
+    "comp_id": "COA",
+    "date": "2024-09-27T00:00:00.000+00:00",
+    "ordinal": 3
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "COA",
+    "descriptor": "O=C(NCCS)CCNC(=O)C(O)C(C)(C)COP(=O)(O)OP(=O)(O)OCC3OC(n2cnc1c(ncnc12)N)C(O)C3OP(=O)(O)O",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "CC(C)(CO[P@@](O)(=O)O[P@](O)(=O)OC[C@H]1O[C@H]([C@H](O)[C@@H]1O[P](O)(O)=O)n2cnc3c(N)ncnc23)[C@@H](O)C(=O)NCCC(=O)NCCS",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "CC(C)(CO[P](O)(=O)O[P](O)(=O)OC[CH]1O[CH]([CH](O)[CH]1O[P](O)(O)=O)n2cnc3c(N)ncnc23)[CH](O)C(=O)NCCC(=O)NCCS",
+    "program": "CACTVS",
+    "program_version": "3.341",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "CC(C)(CO[P@](=O)(O)O[P@@](=O)(O)OC[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)OP(=O)(O)O)[C@H](C(=O)NCCC(=O)NCCS)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "CC(C)(COP(=O)(O)OP(=O)(O)OCC1C(C(C(O1)n2cnc3c2ncnc3N)O)OP(=O)(O)O)C(C(=O)NCCC(=O)NCCS)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/t11-,14-,15-,16+,20-/m1/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "COA",
+    "descriptor": "RGJOEKWQDUBAIZ-IBOSZNHHSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "COA",
+    "identifier": "[(2R,3S,4R,5R)-5-(6-amino-9H-purin-9-yl)-4-hydroxy-3-(phosphonooxy)tetrahydrofuran-2-yl]methyl (3R)-3-hydroxy-2,2-dimethyl-4-oxo-4-({3-oxo-3-[(2-sulfanylethyl)amino]propyl}amino)butyl dihydrogen diphosphate (non-preferred name)",
+    "program": "ACDLabs",
+    "program_version": "10.04",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "COA",
+    "identifier": "[(2R,3S,4R,5R)-5-(6-aminopurin-9-yl)-4-hydroxy-3-phosphonooxy-oxolan-2-yl]methyl [hydroxy-[(3R)-3-hydroxy-2,2-dimethyl-4-oxo-4-[[3-oxo-3-(2-sulfanylethylamino)propyl]amino]butoxy]phosphoryl] hydrogen phosphate",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.5.0",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "pdbx_chem_comp_pcm": [
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "S1P",
+    "modified_residue_id": "ALY",
+    "modified_residue_id_linking_atom": "CH3",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "ALY"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "O5A",
+    "modified_residue_id": "ARG",
+    "modified_residue_id_linking_atom": "NH1",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "ARG"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "S1P",
+    "modified_residue_id": "ASP",
+    "modified_residue_id_linking_atom": "CG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "ASP"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "S1P",
+    "modified_residue_id": "CYS",
+    "modified_residue_id_linking_atom": "SG",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "CYS"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "S1P",
+    "modified_residue_id": "GLU",
+    "modified_residue_id_linking_atom": "CD",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "GLU"
+    ],
+    "type": "None"
+   },
+   {
+    "category": "Covalent chemical modification",
+    "comp_id_linking_atom": "S1P",
+    "modified_residue_id": "PRK",
+    "modified_residue_id_linking_atom": "CAF",
+    "polypeptide_position": "Any position",
+    "position": "Amino-acid side chain",
+    "rcsb_modified_residue_id": [
+     "PRK"
+    ],
+    "type": "None"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "COA",
+   "drugbank_id": "DB01992",
+   "rcsb_id": "COA"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C21H36N7O16P3S/c1-21(2,16(31)19(32)24-4-3-12(29)23-5-6-48)8-41-47(38,39)44-46(36,37)40-7-11-15(43-45(33,34)35)14(30)20(42-11)28-10-27-13-17(22)25-9-26-18(13)28/h9-11,14-16,20,30-31,48H,3-8H2,1-2H3,(H,23,29)(H,24,32)(H,36,37)(H,38,39)(H2,22,25,26)(H2,33,34,35)/t11-,14-,15-,16+,20-/m1/s1",
+   "InChIKey": "RGJOEKWQDUBAIZ-IBOSZNHHSA-N",
+   "SMILES": "CC(C)(COP(=O)(O)OP(=O)(O)OCC1C(C(C(O1)n2cnc3c2ncnc3N)O)OP(=O)(O)O)C(C(=O)NCCC(=O)NCCS)O",
+   "SMILES_stereo": "CC(C)(CO[P@](=O)(O)O[P@@](=O)(O)OC[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)OP(=O)(O)O)[C@H](C(=O)NCCC(=O)NCCS)O",
+   "comp_id": "COA"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 84,
+   "atom_count_chiral": 7,
+   "atom_count_heavy": 48,
+   "bond_count": 86,
+   "bond_count_aromatic": 10,
+   "comp_id": "COA",
+   "initial_deposition_date": "1999-07-08T00:00:00.000+00:00",
+   "initial_release_date": "1984-07-20T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2024-09-27T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "COA",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in DrugBank",
+    "resource_accession_code": "DB01992",
+    "resource_name": "DrugBank"
+   },
+   {
+    "comp_id": "COA",
+    "ordinal": 2,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "87642",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "COA",
+    "ordinal": 3,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEBI:15346",
+    "resource_name": "ChEBI"
+   },
+   {
+    "comp_id": "COA",
+    "ordinal": 4,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL1213327",
+    "resource_name": "ChEMBL"
+   },
+   {
+    "comp_id": "COA",
+    "ordinal": 5,
+    "related_mapping_method": "matching ChEMBL ID in Pharos",
+    "resource_accession_code": "CHEMBL1213327",
+    "resource_name": "Pharos"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "COA",
+    "name": "COENZYME A",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "COA",
+    "name": "[(2R,3S,4R,5R)-5-(6-amino-9H-purin-9-yl)-4-hydroxy-3-(phosphonooxy)tetrahydrofuran-2-yl]methyl (3R)-3-hydroxy-2,2-dimethyl-4-oxo-4-({3-oxo-3-[(2-sulfanylethyl)amino]propyl}amino)butyl dihydrogen diphosphate (non-preferred name)",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "COA",
+    "name": "[(2R,3S,4R,5R)-5-(6-aminopurin-9-yl)-4-hydroxy-3-phosphonooxy-oxolan-2-yl]methyl [hydroxy-[(3R)-3-hydroxy-2,2-dimethyl-4-oxo-4-[[3-oxo-3-(2-sulfanylethylamino)propyl]amino]butoxy]phosphoryl] hydrogen phosphate",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "COA",
+    "name": "CoA-SH",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "COA",
+    "name": "CoASH",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "COA",
+    "name": "Coenzyme A",
+    "ordinal": 6,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "COA",
+    "name": "HSCoA",
+    "ordinal": 7,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "COA",
+    "name": "3'-phosphoadenosine-(5')diphospho(4')pantatheine",
+    "ordinal": 8,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   },
+   {
+    "comp_id": "COA",
+    "name": "CoA",
+    "ordinal": 9,
+    "provenance_source": "DrugBank",
+    "type": "Synonym"
+   }
+  ],
+  "rcsb_chem_comp_target": [
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Carnitine O-acetyltransferase",
+    "ordinal": 1,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P43155",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "ordinal": 2,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P04035",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "inhibitor"
+    ]
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Galactoside O-acetyltransferase",
+    "ordinal": 3,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P07464",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Fatty acid metabolism regulator protein",
+    "ordinal": 4,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A8V9",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Histone acetyltransferase KAT5",
+    "ordinal": 5,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q92993",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase",
+    "ordinal": 6,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P56220",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acetyl-CoA acetyltransferase, cytosolic",
+    "ordinal": 7,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9BWD1",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acetyl-CoA acetyltransferase",
+    "ordinal": 8,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P07097",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Streptogramin A acetyltransferase",
+    "ordinal": 9,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P50870",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Citrate synthase, mitochondrial",
+    "ordinal": 10,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "O75390",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Beta-ketoacyl-[acyl-carrier-protein] synthase III",
+    "ordinal": 11,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A6R0",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Formyl-CoA:oxalate CoA-transferase",
+    "ordinal": 12,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "O06644",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex",
+    "ordinal": 13,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P10802",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Pantothenate kinase",
+    "ordinal": 14,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A6I3",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acetyl-coenzyme A synthetase",
+    "ordinal": 15,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q8ZKF6",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acyl-CoA-binding protein",
+    "ordinal": 16,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P07108",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Formyl-CoA:oxalate CoA-transferase",
+    "ordinal": 17,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P69903",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "L-carnitine CoA-transferase",
+    "ordinal": 18,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P31572",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Formate acetyltransferase 1",
+    "ordinal": 19,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P09373",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Malate synthase G",
+    "ordinal": 20,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WK17",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+    "ordinal": 21,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P13702",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Phosphopantetheine adenylyltransferase",
+    "ordinal": 22,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0A6I8",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Holo-[acyl-carrier-protein] synthase",
+    "ordinal": 23,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P96618",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Spermidine/spermine N(1)-acetyltransferase",
+    "ordinal": 24,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P21340",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Gentamicin 3-N-acetyltransferase",
+    "ordinal": 25,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P23181",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Bifunctional protein GlmU",
+    "ordinal": 26,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P0ACC7",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acetyl transferase",
+    "ordinal": 27,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q8ZPC0",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Uncharacterized N-acetyltransferase YvbK",
+    "ordinal": 28,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "O32248",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Aminoglycoside N(6')-acetyltransferase type 1",
+    "ordinal": 29,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9R381",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acyl-CoA hydrolase",
+    "ordinal": 30,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q81EE4",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Uncharacterized acyl-CoA thioester hydrolase HI_0827",
+    "ordinal": 31,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P44886",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Beta-ketoacyl-[acyl-carrier-protein] synthase III",
+    "ordinal": 32,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9F6D4",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Mycothiol acetyltransferase",
+    "ordinal": 33,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WJM7",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Histone acetyltransferase KAT2A",
+    "ordinal": 34,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q92830",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Acyl-CoA hydrolase",
+    "ordinal": 35,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9KEQ1",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Histone acetyltransferase KAT2B",
+    "ordinal": 36,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q92831",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "1,4-Dihydroxy-2-naphthoyl-CoA synthase",
+    "ordinal": 37,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WNP5",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Citrate synthase",
+    "ordinal": 38,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9LCX9",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Aminoglycoside 2'-N-acetyltransferase",
+    "ordinal": 39,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WQG9",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Aac(6')-Ii protein",
+    "ordinal": 40,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q47764",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "4'-phosphopantetheinyl transferase sfp",
+    "ordinal": 41,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P39135",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "N-acetyltransferase domain-containing protein",
+    "ordinal": 42,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q9HYX1",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "Serine acetyltransferase",
+    "ordinal": 43,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P43886",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "2-methylcitrate synthase",
+    "ordinal": 44,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "O34002",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "target",
+    "name": "4-hydroxybenzoyl-CoA thioesterase",
+    "ordinal": 45,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "Q04416",
+    "reference_database_name": "UniProt"
+   },
+   {
+    "comp_id": "COA",
+    "interaction_type": "enzyme",
+    "name": "Aminoglycoside 2'-N-acetyltransferase",
+    "ordinal": 46,
+    "provenance_source": "DrugBank",
+    "reference_database_accession_code": "P9WQG9",
+    "reference_database_name": "UniProt",
+    "target_actions": [
+     "ligand"
+    ]
+   }
+  ],
+  "rcsb_id": "COA"
+ }
+}

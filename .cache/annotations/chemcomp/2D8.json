@@ -1,0 +1,163 @@
+{
+ "url": "https://data.rcsb.org/rest/v1/core/chemcomp/2D8",
+ "body": {
+  "chem_comp": {
+   "formula": "C6 H14 N O4 P",
+   "formula_weight": 195.153,
+   "id": "2D8",
+   "name": "(2R)-3-[(R)-[(1S)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid",
+   "pdbx_ambiguous_flag": "N",
+   "pdbx_formal_charge": 0,
+   "pdbx_initial_date": "2013-09-25T00:00:00.000+00:00",
+   "pdbx_modified_date": "2013-10-04T00:00:00.000+00:00",
+   "pdbx_processing_site": "RCSB",
+   "pdbx_release_status": "REL",
+   "three_letter_code": "2D8",
+   "type": "non-polymer"
+  },
+  "pdbx_chem_comp_audit": [
+   {
+    "action_type": "Create component",
+    "comp_id": "2D8",
+    "date": "2013-09-25T00:00:00.000+00:00",
+    "ordinal": 1
+   },
+   {
+    "action_type": "Initial release",
+    "comp_id": "2D8",
+    "date": "2013-10-09T00:00:00.000+00:00",
+    "ordinal": 2
+   }
+  ],
+  "pdbx_chem_comp_descriptor": [
+   {
+    "comp_id": "2D8",
+    "descriptor": "O=P(O)(C(N)C)CC(C(=O)O)C",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "InChI=1S/C6H14NO4P/c1-4(6(8)9)3-12(10,11)5(2)7/h4-5H,3,7H2,1-2H3,(H,8,9)(H,10,11)/t4-,5-/m0/s1",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChI"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "XXVGIEKADYFHOF-WHFBIAKZSA-N",
+    "program": "InChI",
+    "program_version": "1.03",
+    "type": "InChIKey"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "C[C@@H](N)[P](O)(=O)C[C@H](C)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "C[CH](N)[P](O)(=O)C[CH](C)C(O)=O",
+    "program": "CACTVS",
+    "program_version": "3.385",
+    "type": "SMILES"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "C[C@@H](CP(=O)([C@@H](C)N)O)C(=O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES_CANONICAL"
+   },
+   {
+    "comp_id": "2D8",
+    "descriptor": "CC(CP(=O)(C(C)N)O)C(=O)O",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SMILES"
+   }
+  ],
+  "pdbx_chem_comp_identifier": [
+   {
+    "comp_id": "2D8",
+    "identifier": "(2R)-3-[(R)-[(1S)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid",
+    "program": "ACDLabs",
+    "program_version": "12.01",
+    "type": "SYSTEMATIC NAME"
+   },
+   {
+    "comp_id": "2D8",
+    "identifier": "(2R)-3-[[(1S)-1-azanylethyl]-oxidanyl-phosphoryl]-2-methyl-propanoic acid",
+    "program": "OpenEye OEToolkits",
+    "program_version": "1.7.6",
+    "type": "SYSTEMATIC NAME"
+   }
+  ],
+  "rcsb_chem_comp_container_identifiers": {
+   "comp_id": "2D8",
+   "rcsb_id": "2D8"
+  },
+  "rcsb_chem_comp_descriptor": {
+   "InChI": "InChI=1S/C6H14NO4P/c1-4(6(8)9)3-12(10,11)5(2)7/h4-5H,3,7H2,1-2H3,(H,8,9)(H,10,11)/t4-,5-/m0/s1",
+   "InChIKey": "XXVGIEKADYFHOF-WHFBIAKZSA-N",
+   "SMILES": "CC(CP(=O)(C(C)N)O)C(=O)O",
+   "SMILES_stereo": "C[C@@H](CP(=O)([C@@H](C)N)O)C(=O)O",
+   "comp_id": "2D8"
+  },
+  "rcsb_chem_comp_info": {
+   "atom_count": 26,
+   "atom_count_chiral": 2,
+   "atom_count_heavy": 12,
+   "bond_count": 25,
+   "bond_count_aromatic": 0,
+   "comp_id": "2D8",
+   "initial_deposition_date": "2013-09-25T00:00:00.000+00:00",
+   "initial_release_date": "2013-10-09T00:00:00.000+00:00",
+   "release_status": "REL",
+   "revision_date": "2013-10-09T00:00:00.000+00:00"
+  },
+  "rcsb_chem_comp_related": [
+   {
+    "comp_id": "2D8",
+    "ordinal": 1,
+    "related_mapping_method": "matching InChIKey in PubChem",
+    "resource_accession_code": "10442640",
+    "resource_name": "PubChem"
+   },
+   {
+    "comp_id": "2D8",
+    "ordinal": 2,
+    "related_mapping_method": "assigned by PubChem resource",
+    "resource_accession_code": "CHEMBL3350233",
+    "resource_name": "ChEMBL"
+   }
+  ],
+  "rcsb_chem_comp_synonyms": [
+   {
+    "comp_id": "2D8",
+    "name": "(2R)-3-[(R)-[(1S)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid",
+    "ordinal": 1,
+    "provenance_source": "PDB Reference Data",
+    "type": "Preferred Name"
+   },
+   {
+    "comp_id": "2D8",
+    "name": "(2R)-3-[(R)-[(1S)-1-aminoethyl](hydroxy)phosphoryl]-2-methylpropanoic acid",
+    "ordinal": 2,
+    "provenance_source": "ACDLabs",
+    "type": "Systematic Name"
+   },
+   {
+    "comp_id": "2D8",
+    "name": "(2R)-3-[[(1S)-1-azanylethyl]-oxidanyl-phosphoryl]-2-methyl-propanoic acid",
+    "ordinal": 3,
+    "provenance_source": "OpenEye OEToolkits",
+    "type": "Systematic Name"
+   }
+  ],
+  "rcsb_id": "2D8"
+ }
+}

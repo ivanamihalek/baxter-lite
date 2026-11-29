@@ -1,0 +1,517 @@
+{
+ "url": "https://rest.uniprot.org/uniprotkb/Q9JN36.json?fields=ft_act_site,ft_binding,ft_site",
+ "body": {
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q9JN36",
+  "features": [
+   {
+    "type": "Active site",
+    "location": {
+     "start": {
+      "value": 153,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 153,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "catalytic acid/base residue",
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     }
+    ]
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 66,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 66,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:18420"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "Mg(2+)",
+     "id": "ChEBI:CHEBI:18420"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 67,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 67,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 88,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 88,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 93,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 93,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 95,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 95,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 95,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 95,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29036"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "Cu(2+)",
+     "id": "ChEBI:CHEBI:29036"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 95,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 95,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUR"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUS"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 102,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 102,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 102,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 102,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29036"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "Cu(2+)",
+     "id": "ChEBI:CHEBI:29036"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 102,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 102,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUR"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUS"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 155,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 155,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 156,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 156,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:90799"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0000269",
+      "source": "PubMed",
+      "id": "24711382"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "a dipeptide",
+     "id": "ChEBI:CHEBI:90799"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 156,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 156,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29036"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4OAK"
+     }
+    ],
+    "ligand": {
+     "name": "Cu(2+)",
+     "id": "ChEBI:CHEBI:29036"
+    }
+   },
+   {
+    "type": "Binding site",
+    "location": {
+     "start": {
+      "value": 156,
+      "modifier": "EXACT"
+     },
+     "end": {
+      "value": 156,
+      "modifier": "EXACT"
+     }
+    },
+    "description": "",
+    "featureCrossReferences": [
+     {
+      "database": "ChEBI",
+      "id": "CHEBI:29105"
+     }
+    ],
+    "evidences": [
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUR"
+     },
+     {
+      "evidenceCode": "ECO:0007744",
+      "source": "PDB",
+      "id": "4MUS"
+     }
+    ],
+    "ligand": {
+     "name": "Zn(2+)",
+     "id": "ChEBI:CHEBI:29105"
+    }
+   }
+  ],
+  "extraAttributes": {
+   "uniParcId": "UPI00000BC0CA"
+  }
+ }
+}

@@ -1,7 +1,9 @@
 # Student slide deck, English. This is the reference file: every other i18n/<lang>.yaml must have exactly these
-# keys. Placeholders in braces ({code}, {file}, {pdb}) are filled in by scripts/08_student_slides.py and must appear
+# keys. Placeholders in braces ({code}, {pdb}) are filled in by scripts/08_student_slides.py and must appear
 # in the same keys in every language. Never name a database, tool or website here (data/forbidden_terms.yaml); the
-# one exception is task4.statement_practice, which is used only in practice mode and is exempt from the check.
+# exceptions are the keys ending in _practice (task4.statement_practice, task4.hint_practice), which are used only in
+# practice mode and are exempt from the check. The `practice` strings are the subtitles of the task slides, practice
+# mode only: `student` under Tasks 1-4, for the name of the team member who does the task, `team` under Task 5.
 
 meta:
   language_name: English
@@ -10,7 +12,7 @@ title:
   heading: One sequence, one change
   subtitle: A bacterial bioinformatics exercise
   code: "Exercise code: {code}"
-  sequence: "You receive one nucleotide sequence, on the next slide and in the file {file}. Everything else you find yourself."
+  sequence: "You receive one nucleotide sequence, shown on the next slide. Everything else you find yourself."
 
 instructions:
   title: Instructions
@@ -18,7 +20,11 @@ instructions:
   bullet2: Show rather than write. Take screenshots of what you found and annotate them with arrows, circles and short labels. Avoid slides full of bullet points.
   bullet3: On every answer slide, show where and how you found the answer — the resource, what you gave it, what it returned.
   bullet4: Use any search engine or AI assistant to find suitable resources on the web and to learn how to use them. An AI assistant is never a source, though. Cite the resource in which you found the answer yourself.
-  sequence_label: "Your sequence (also in the file {file}):"
+  sequence_label: "Your sequence:"
+
+practice:
+  student: "Student:"
+  team: Team work
 
 task1:
   title: Task 1 — Which gene, which species?
@@ -45,14 +51,23 @@ task3:
   answer: "On your slides: the alignment around the difference, annotated, and the change written like this example: c.100A>G and p.Lys34Glu (position in the coding sequence, position in the protein)."
 
 task4:
-  title: Task 4 — Show it and explain it
+  title: Task 4 — Show the change in the structure
   statement: >-
     Find a structure of the protein. Make an image that shows where the change sits relative to the bound partner.
-    Propose how the change could increase virulence, pathogenicity or drug resistance.
   statement_practice: >-
-    Consider a structure with the PDB identifier {pdb}. Make an image that shows where the change sits relative to the
-    bound partner. Propose how the change could increase virulence, pathogenicity or drug resistance.
+    Consider a structure with the PDB identifier {pdb}. Make an image that shows where the change sits relative to
+    the bound partner.
   bullet1: What is bound to the protein in the structure, and what does it do?
   bullet2: How close is the changed residue to the bound partner, and which contacts does it make?
-  bullet3: How could the new residue alter those contacts, and what would that mean for the bacterium?
-  answer: "On your slides: an image of the structure with the changed residue and the bound partner clearly marked, and your proposal in one or two sentences."
+  bullet3: From which angle, and in which style, are the change and the partner easiest to see together?
+  answer: "On your slides: an image of the structure with the changed residue and the bound partner clearly marked."
+  hint_practice: "Hint: you can make the image with Protein Imager, https://3dproteinimaging.com/protein-imager/ — instructions: https://grok.com/share/c2hhcmQtMw_1ffadda5-6a50-4d55-9683-f5bda9c11d7b"
+
+task5:
+  title: Task 5 — What could the change do?
+  statement: >-
+    Propose how the change could affect the virulence or pathogenicity of the bacterium, or its resistance to drugs.
+  bullet1: How could the new residue alter the contacts with the bound partner, or the shape and stability of the protein?
+  bullet2: Would the protein work better, worse, or just differently, and what would that mean for the bacterium?
+  bullet3: Which outcome do you find most likely — a stronger effect, a weaker one, or none — and why?
+  answer: "On your slides: your proposal in one or two sentences, and the argument that supports it."

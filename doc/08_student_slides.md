@@ -1,13 +1,13 @@
 # Step 8 — Localised student slide deck
 
 `scripts/08_student_slides.py` writes the only document the student receives
-besides the sequence: a six-slide deck saying what to do with it, in one or more
+besides the sequence: a seven-slide deck saying what to do with it, in one or more
 of five languages. The students answer *in the deck*: they add their own slides
 after each task slide, built from annotated screenshots rather than bullet
 points. The deck must not name any database, tool or website, in any language.
-This is enforced by a blacklist check on every deck the script writes. The one
-exception is the Task 4 statement in practice mode, which names the structure
-(see [Practice and exam mode](#practice-and-exam-mode)).
+This is enforced by a blacklist check on every deck the script writes. The
+exceptions are the Task 4 statement and hint in practice mode, which name the
+structure and a visualisation tool (see [Practice and exam mode](#practice-and-exam-mode)).
 
 ## Usage
 
@@ -20,7 +20,7 @@ python scripts/08_student_slides.py <kit_dir> [--lang en|es|zh|ja|hr|all ...]
 | option        | effect                                                                                     |
 |---------------|--------------------------------------------------------------------------------------------|
 | `--lang`      | repeatable; `all` means all five. Default `en`. An unknown code fails and lists the supported ones |
-| `--mode`      | `practice` (default): Task 4 names the PDB id of the structure to use; `exam`: the student finds a structure. Ignored by `--check`, which reads the mode from each deck |
+| `--mode`      | `practice` (default): Task 4 names the PDB id of the structure to use and a visualisation tool, and the task slides carry "Student:"/"Team work" subtitles; `exam`: the student finds a structure. Ignored by `--check`, which reads the mode from each deck |
 | `--template`  | a `.pptx` whose theme and layouts to use; any slides it holds are dropped                  |
 | `--font`      | one font for every language, instead of the per-language default (below)                  |
 | `-o DIR`      | output directory, default `<kit_dir>/student`                                              |
@@ -55,8 +55,8 @@ only when at least one deck was written. `--check` leaves `kit.json` untouched.
 ### The exercise code
 
 The kit id *is* a PDB id (`1KZN`), and printing it would give away the
-structure, the organism and the gene. The title slide shows an opaque code
-instead, `BX-` followed by the first six hex digits of
+structure, the organism and the gene. In exam mode the title slide shows an opaque code
+instead (a practice deck shows no code on its title slide; the code stays in its core properties), `BX-` followed by the first six hex digits of
 `sha256("baxter-lite:<kit_id>")`, e.g. `BX-B42A25` for 1KZN (`kitstate.exercise_code`; since step 9
 the student FASTA header carries the same code). It is stable, so
 the teacher can always recompute it:
@@ -69,12 +69,13 @@ python -c "import hashlib; print('BX-' + hashlib.sha256(b'baxter-lite:1KZN').hex
 
 | # | slide        | content                                                                           |
 |---|--------------|-----------------------------------------------------------------------------------|
-| 1 | title        | exercise name, subtitle, exercise code, "you receive one nucleotide sequence, on the next slide and in the file …" |
+| 1 | title        | exercise name, subtitle, exercise code (exam mode only), "you receive one nucleotide sequence, shown on the next slide …" |
 | 2 | Instructions | how to answer (below), then the sequence itself                                    |
 | 3 | Task 1       | identify the gene and the species                                                 |
 | 4 | Task 2       | role of the gene product in the bacterium                                         |
 | 5 | Task 3       | find the difference from the reference sequence and its consequence for the protein |
-| 6 | Task 4       | find (exam) or use the named (practice) structure, image the change relative to the bound partner, propose a VPR effect |
+| 6 | Task 4       | find (exam) or use the named (practice) structure, image the change relative to the bound partner |
+| 7 | Task 5       | propose how the change could affect virulence, pathogenicity or drug resistance, in either direction or not at all |
 
 The instructions say:
 
@@ -98,7 +99,9 @@ bulleted guidance questions, then an unbulleted line saying what the student's
 answer slides should show. Task-specific requirements live there: the `c.`/`p.`
 notation of the change with an example (Task 3), and the image of the structure
 with the changed residue and the bound partner marked (Task 4). The questions
-ask what to find out, never which resource to use.
+ask what to find out, never which resource to use. Task 5 does not presume the
+direction of the effect: the change may raise or lower virulence, pathogenicity
+or resistance, or leave them unchanged.
 
 Without `--template` the deck is 16:9, built on the python-pptx default
 layouts, with the placeholders moved to fill the wider slide. Text boxes are set
@@ -117,6 +120,16 @@ rest. A template with neither fails with exit code 1.
 | `practice` (default) | `task4.statement_practice`: "Consider a structure with the PDB identifier 1KZN. …" | allowed, in that statement only |
 | `exam`               | `task4.statement`: "Find a structure of the protein. …"      | forbidden              |
 
+A practice deck is meant for team work, and differs in two more ways:
+
+* each task slide has a subtitle line under its title: `practice.student`
+  ("Student:") under Tasks 1-4, where the team member who does the task writes
+  their name, and `practice.team` ("Team work") under Task 5, which the whole
+  team works out together;
+* Task 4 ends with `task4.hint_practice`, which points to Protein Imager
+  (https://3dproteinimaging.com/protein-imager/) and a page of instructions for
+  it.
+
 Everything else is identical in both modes. Naming the structure also makes
 Tasks 1 and 2 much easier, since the entry names the protein and the organism;
 that is the point of a practice run.
@@ -134,8 +147,10 @@ exam deck was asked for.
 * Keys are nested YAML, addressed in dotted form: `task3.title`,
   `task3.statement`, `task3.bullet1`, …, `task3.answer`, `instructions.bullet4`,
   `instructions.sequence_label`, `meta.language_name`. A task may also have
-  `statement_practice`, used instead of `statement` in practice mode; only
-  `task4` has one.
+  `statement_practice`, used instead of `statement` in practice mode, and
+  `hint_practice`, a line added at the end of the slide in practice mode; only
+  `task4` has them. The `practice` section holds the subtitles of the task
+  slides in practice mode (`practice.student`, `practice.team`).
   Bullets are numbered `bulletN` and shown in numeric order. Adding `bullet4` to
   a task in `en.yaml` adds a bullet to every language, and every language file
   then has to provide it.
@@ -143,8 +158,7 @@ exam deck was asked for.
   `I18nError` naming every missing and every extra key. A half-translated deck
   is never produced.
 * Every value is a non-empty string.
-* Placeholders `{code}` (the exercise code), `{file}` (the sequence file name)
-  and `{pdb}` (the PDB id, in `task4.statement_practice`) must appear in the
+* Placeholders `{code}` (the exercise code) and `{pdb}` (the PDB id, in `task4.statement_practice`) must appear in the
   same keys as in `en.yaml`. Unknown placeholders are rejected.
 * No value in a non-English file may equal its English source. The test keeps an
   explicit `UNTRANSLATED` allow-list for intentional exceptions, currently
@@ -210,10 +224,11 @@ address (`https?://`, `www.`, `name.org` / `.gov` / `.jp` / …).
   other Latin letters or digits, so `ENA` does not fire inside `žena`. CJK
   characters count as a boundary, so `用BLAST比对` is caught.
 * The kit id and the PDB id are added to the blacklist for each kit.
-* In a practice deck, the filled-in `task4.statement_practice` text is cut out
-  before matching, so "PDB" and the PDB id may stand there and nowhere else.
-  If that statement is edited by hand, the exemption no longer applies and the
-  check fires.
+* In a practice deck, the filled-in text of every key ending in `_practice`
+  (`task4.statement_practice`, `task4.hint_practice`) is cut out before
+  matching, so "PDB", the PDB id and the web addresses of the hint may stand
+  there and nowhere else. If such a text is edited by hand, the exemption no
+  longer applies and the check fires.
 * The check runs on every deck before it is written, after a save and reload
   round trip, so it sees exactly what ends up in the file. A deck that fails is
   not written. `--check` runs the same check on decks already on disk, e.g.
@@ -229,14 +244,15 @@ a harmless word, rephrase the text rather than shortening the list.
 `tests/fixtures/kit_minimal_student/`: the step-0 `kit.json` of kit 1ABC and a
 `student/sequence.fasta`. It covers:
 
-* the six slides in order, each with text; per task slide the statement, two or
-  three bullets and the answer line;
+* the seven slides in order, each with text; per task slide the statement, two or
+  three bullets, the answer line and, in Task 4 of a practice deck, the hint;
 * the instructions slide: the bullets, the label, and the sequence rejoining to
   the FASTA sequence, in the monospaced font, in lines of equal length; the
   font-size fit; a file that holds no nucleotide sequence;
 * the blacklist on all five decks in both modes, and the practice exemption
-  covering only the Task 4 statement;
-* the mode: the Task 4 statement per mode, the recorded mode, practice needing
+  covering only the Task 4 statement and hint;
+* the mode: the Task 4 statement and hint per mode, the "Student:"/"Team work"
+  subtitles in practice decks only, the recorded mode, practice needing
   the PDB id, a deck of the other mode needing `--force`, and a deck without a
   recorded mode checked as exam;
 * a seeded deck (BLAST on a slide, `rcsb.org` in the speaker notes) that has to

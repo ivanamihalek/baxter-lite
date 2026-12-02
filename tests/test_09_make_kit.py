@@ -7,7 +7,7 @@ numbering, Gly14Arg in PDB author numbering, author = UniProt + 10) at the inter
 teacher notes, the PyMOL and ChimeraX scripts, a synthetic structure and English and Spanish decks. Each broken kit is
 a copy of it with exactly one edit. The orchestration tests replace the stage runner, so no stage script runs. Because
 its author numbering is UniProt + 10, the good kit passes every check with a numbering warning: TENTATIVE, filed under
-kits/tentative/.
+kits/tentative/numbering_problem/. The UniProt function lookup is replaced by a stub.
 """
 
 import importlib.util
@@ -17,6 +17,7 @@ from pathlib import Path
 from types import ModuleType
 from typing import Any, Dict, List, Tuple
 
+import gemmi
 import pytest
 from pptx import Presentation
 from pptx.util import Inches
@@ -41,6 +42,16 @@ def load_script() -> ModuleType:
 mk = load_script()
 
 
+FUNCTION_TEXT = "Binds the fixture ligand FXL."
+
+
+@pytest.fixture(autouse=True)
+def uniprot_function(monkeypatch: pytest.MonkeyPatch) -> Dict[str, List[str]]:
+    texts = {"FUNCTION": [FUNCTION_TEXT], "CAUTION": []}
+    monkeypatch.setattr(mk, "fetch_function_comments", lambda accession: texts)
+    return texts
+
+
 @pytest.fixture
 def root(tmp_path: Path) -> Path:
     target = tmp_path / "kits"
@@ -51,6 +62,10 @@ def root(tmp_path: Path) -> Path:
 @pytest.fixture
 def kit(root: Path) -> Path:
     return root / KIT_ID
+
+
+def filed(root: Path, kind: str = "numbering_problem") -> Path:
+    return root / "tentative" / kind / KIT_ID
 
 
 def validate(kit_dir: Path) -> Any:
@@ -116,14 +131,14 @@ def test_good_kit_passes_every_check(kit: Path) -> None:
 
 def test_validation_md_lists_every_check_as_passed(root: Path, kit: Path, capsys: pytest.CaptureFixture) -> None:
     assert mk.main(["--pdb", KIT_ID, "--root", str(root), "--validate-only", "--lang", "en", "--lang", "es"]) == 0
-    text = (root / "tentative" / KIT_ID / "VALIDATION.md").read_text(encoding="utf-8")
+    text = (filed(root) / "VALIDATION.md").read_text(encoding="utf-8")
     assert "**Verdict: TENTATIVE**" in text
     for name, _ in mk.CHECKS:
         assert f"- [x] **{name}** (pass)" in text
     assert "- [ ]" not in text
     out = capsys.readouterr().out.strip().splitlines()
     total = len(mk.CHECKS)
-    assert out == [f"{KIT_ID}: TENTATIVE, {total}/{total} checks passed; warning: numbering; filed under tentative/"]
+    assert out == [f"{KIT_ID}: TENTATIVE, {total}/{total} checks passed; warning: numbering_problem; filed under tentative/numbering_problem/"]
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -394,7 +409,7 @@ def test_candidate_record_is_stored_as_the_candidate_block(root: Path, kit: Path
     candidates.write_text(json.dumps([{"pdb_id": "9tst", "url": "https://www.rcsb.org/structure/9TST", "score": 1.5}]),
                           encoding="utf-8")
     mk.main(["--from-candidates", str(candidates), "--root", str(root), "--lang", "en", "--lang", "es"])
-    state = kitstate.load(root / "tentative" / KIT_ID)
+    state = kitstate.load(filed(root))
     assert state["candidate"]["source"] == "https://www.rcsb.org/structure/9TST"
     assert state["candidate"]["score"] == 1.5
     assert state["provenance"][-1]["script"] == mk.SCRIPT
@@ -423,7 +438,7 @@ def test_index_gains_one_row_per_kit_without_duplicates(root: Path, kit: Path) -
     mk.main(["--pdb", "9TSU", *argv])
     rows = [line for line in (root / "index.md").read_text(encoding="utf-8").splitlines() if line.startswith("| [")]
     assert len(rows) == 2
-    assert rows[0].startswith(f"| [{KIT_ID}](tentative/{KIT_ID}/") and "| TENTATIVE |" in rows[0]
+    assert rows[0].startswith(f"| [{KIT_ID}](tentative/numbering_problem/{KIT_ID}/") and "| TENTATIVE |" in rows[0]
     assert rows[1].startswith("| [9TSU](failed/9TSU/") and "| FAIL |" in rows[1] and "nucleotide_change" in rows[1]
 
 
@@ -434,7 +449,7 @@ def test_index_gains_one_row_per_kit_without_duplicates(root: Path, kit: Path) -
 def test_numbering_offset_gives_a_warning_not_a_failure(kit: Path) -> None:
     validation = validate(kit)
     assert validation.passed and validation.verdict == "TENTATIVE"
-    assert [caution.name for caution in validation.warnings] == ["numbering"]
+    assert [caution.name for caution in validation.warnings] == ["numbering_problem"]
     assert "author 11–29 = UniProt 1–19" in validation.warnings[0].observed
     assert "author 14 = UniProt 4 = codon 4" in validation.warnings[0].observed
 
@@ -456,9 +471,9 @@ def test_insertion_codes_give_a_warning() -> None:
 
 def test_tentative_kit_has_a_warnings_section(root: Path) -> None:
     mk.main(["--pdb", KIT_ID, "--root", str(root), "--validate-only"])
-    text = (root / "tentative" / KIT_ID / "VALIDATION.md").read_text(encoding="utf-8")
-    assert "## Warnings" in text and "- [!] **numbering** (WARNING)" in text
-    assert "Filed under `tentative/`." in text
+    text = (filed(root) / "VALIDATION.md").read_text(encoding="utf-8")
+    assert "## Warnings" in text and "- [!] **numbering_problem** (WARNING)" in text
+    assert "Filed under `tentative/numbering_problem/`." in text
 
 
 def test_kits_are_moved_back_and_refiled_by_verdict(root: Path, kit: Path) -> None:
@@ -468,9 +483,9 @@ def test_kits_are_moved_back_and_refiled_by_verdict(root: Path, kit: Path) -> No
     assert not kit.exists() and (root / "failed" / KIT_ID / "kit.json").is_file()
     write_student(root / "failed" / KIT_ID, substitute(REFERENCE, 10, "A"))
     assert mk.main(argv) == 0
-    assert not (root / "failed" / KIT_ID).exists() and (root / "tentative" / KIT_ID / "kit.json").is_file()
+    assert not (root / "failed" / KIT_ID).exists() and (filed(root) / "kit.json").is_file()
     assert mk.main(argv) == 0
-    assert (root / "tentative" / KIT_ID / "VALIDATION.md").is_file() and not kit.exists()
+    assert (filed(root) / "VALIDATION.md").is_file() and not kit.exists()
 
 
 def test_a_passing_kit_stays_in_the_root(root: Path, kit: Path) -> None:
@@ -480,9 +495,91 @@ def test_a_passing_kit_stays_in_the_root(root: Path, kit: Path) -> None:
 
 
 def test_an_older_filed_copy_is_not_overwritten(root: Path, kit: Path) -> None:
-    older = root / "tentative" / KIT_ID
+    older = filed(root)
     shutil.copytree(kit, older)
     (older / "marker").write_text("older copy", encoding="utf-8")
     mk.main(["--pdb", KIT_ID, "--root", str(root), "--validate-only"])
     assert (older / "marker").is_file()
     assert (kit / "VALIDATION.md").is_file()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# UniProt function and multiple chains warnings
+# ---------------------------------------------------------------------------------------------------------------
+
+def test_missing_function_gives_a_warning_and_its_own_directory(root: Path, kit: Path,
+                                                                 uniprot_function: Dict[str, List[str]]) -> None:
+    uniprot_function["FUNCTION"] = []
+    uniprot_function["CAUTION"] = ["Lacks conserved residue(s) required for the propagation of feature annotation"]
+    validation = validate(kit)
+    caution = next(item for item in validation.warnings if item.name == "missing_function")
+    assert "Lacks conserved residue(s)" in caution.observed
+    log = mk.get_logger(mk.LOGGER_NAME, False)
+    assert mk.file_kit(root, KIT_ID, "TENTATIVE", log, "missing_function") == filed(root, "missing_function")
+
+
+def test_numbering_problem_takes_precedence(kit: Path, uniprot_function: Dict[str, List[str]]) -> None:
+    uniprot_function["FUNCTION"] = []
+    validation = validate(kit)
+    assert [caution.name for caution in validation.warnings] == ["numbering_problem", "missing_function"]
+    assert validation.category == "numbering_problem"
+
+
+def test_function_annotation_goes_into_the_teacher_notes_once(kit: Path,
+                                                              uniprot_function: Dict[str, List[str]]) -> None:
+    uniprot_function["CAUTION"] = ["Caution text."]
+    validate(kit)
+    validate(kit)
+    notes = (kit / "teacher" / "teacher_notes.md").read_text(encoding="utf-8")
+    assert notes.count(mk.FUNCTION_START) == 1 and notes.count(mk.FUNCTION_END) == 1
+    assert f"> {FUNCTION_TEXT}" in notes and "**Caution** (shown in the same section): Caution text." in notes
+    if "\n## Answer key\n" in notes:
+        assert notes.index(mk.FUNCTION_END) < notes.index("\n## Answer key\n")
+
+
+def test_unreachable_uniprot_gives_no_function_warning(kit: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    def unreachable(accession: str) -> Dict[str, List[str]]:
+        raise mk.requests.ConnectionError("offline")
+    monkeypatch.setattr(mk, "fetch_function_comments", unreachable)
+    assert "missing_function" not in [caution.name for caution in validate(kit).warnings]
+
+
+def add_second_copy(kit_dir: Path) -> None:
+    """Copy chain A and its ligand FXL to chain B, 20 A away, as a second copy of the same entity."""
+    path = kit_dir / "work" / "9TST.cif"
+    structure = gemmi.read_structure(str(path))
+    model = structure[0]
+    copy = gemmi.Chain("B")
+    for residue in model["A"]:
+        twin = residue.clone()
+        twin.subchain = "Bxp" if residue.subchain == "Axp" else "Bx1"
+        for atom in twin:
+            atom.pos = gemmi.Position(atom.pos.x, atom.pos.y + 20, atom.pos.z)
+        copy.add_residue(twin)
+    model.add_chain(copy)
+    for entity in structure.entities:
+        entity.subchains = list(entity.subchains) + ["Bxp" if "Axp" in entity.subchains else "Bx1"]
+    structure.make_mmcif_document().write_file(str(path))
+    edit_state(kit_dir, lambda state: state["ligand"]["target_entity"].update(label_asym_id="Axp"))
+
+
+def test_single_copy_gives_no_chains_warning(kit: Path) -> None:
+    edit_state(kit, lambda state: state["ligand"]["target_entity"].update(label_asym_id="Axp"))
+    assert mk.chains_warning(kit, kitstate.load(kit)) is None
+
+
+def test_two_copies_with_the_ligand_give_a_chains_warning(kit: Path) -> None:
+    add_second_copy(kit)
+    caution = mk.chains_warning(kit, kitstate.load(kit))
+    assert caution is not None and caution.name == "multiple_chains"
+    assert "2 copies of the target protein (chains A, B)" in caution.observed
+    assert "ligand FXL is bound to chain(s) A, B" in caution.observed
+
+
+def test_filed_subdirectories_are_searched_when_unfiling(root: Path, kit: Path) -> None:
+    log = mk.get_logger(mk.LOGGER_NAME, False)
+    for kind in ("multiple_chains", None):
+        target = filed(root, kind) if kind else root / "tentative" / KIT_ID
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(kit), str(target))
+        assert mk.unfile_kit(root, KIT_ID, log) == kit and kit.is_dir() and not target.exists()

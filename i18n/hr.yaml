@@ -7,7 +7,7 @@ title:
   heading: Jedan slijed, jedna promjena
   subtitle: Vježba iz bakterijske bioinformatike
   code: "Šifra vježbe: {code}"
-  sequence: "Dobivate jedan nukleotidni slijed, na sljedećem slajdu i u datoteci {file}. Sve ostalo pronalazite sami."
+  sequence: "Dobivate jedan nukleotidni slijed, na sljedećem slajdu. Sve ostalo pronalazite sami."
 
 instructions:
   title: Upute
@@ -15,7 +15,11 @@ instructions:
   bullet2: Pokažite umjesto da pišete. Snimite zaslon s onim što ste pronašli i označite ga strelicama, krugovima i kratkim natpisima. Izbjegavajte slajdove pune natuknica.
   bullet3: Na svakom slajdu s odgovorom pokažite gdje ste i kako došli do odgovora — izvor, što ste u njega unijeli i što ste dobili.
   bullet4: Smijete se služiti bilo kojom tražilicom ili AI asistentom da biste pronašli prikladne izvore na mreži i naučili se njima služiti. No AI asistent nikad nije izvor. Navedite izvor u kojem ste sami pronašli odgovor.
-  sequence_label: "Vaš slijed (i u datoteci {file}):"
+  sequence_label: "Vaš slijed:"
+
+practice:
+  student: "Student/ica:"
+  team: Timski rad
 
 task1:
   title: Zadatak 1 — Koji gen, koja vrsta?
@@ -42,14 +46,24 @@ task3:
   answer: "Na vašim slajdovima: označeno sravnjenje oko mjesta razlike i promjena zapisana kao u ovom primjeru: c.100A>G i p.Lys34Glu (položaj u kodirajućem slijedu, položaj u proteinu)."
 
 task4:
-  title: Zadatak 4 — Prikažite i objasnite
+  title: Zadatak 4 — Prikažite promjenu u strukturi
   statement: >-
     Pronađite strukturu proteina. Izradite sliku koja pokazuje gdje se promjena nalazi u odnosu na vezanu molekulu.
-    Predložite kako bi promjena mogla povećati virulenciju, patogenost ili otpornost na lijekove.
   statement_practice: >-
     Razmotrite strukturu s PDB identifikatorom {pdb}. Izradite sliku koja pokazuje gdje se promjena nalazi u odnosu na
-    vezanu molekulu. Predložite kako bi promjena mogla povećati virulenciju, patogenost ili otpornost na lijekove.
+    vezanu molekulu.
   bullet1: Što je u strukturi vezano za protein i koja je uloga te molekule?
   bullet2: Koliko je promijenjeni ostatak udaljen od vezane molekule i kakve kontakte ostvaruje?
-  bullet3: Kako bi novi ostatak mogao promijeniti te kontakte i što bi to značilo za bakteriju?
-  answer: "Na vašim slajdovima: slika strukture na kojoj su jasno označeni promijenjeni ostatak i vezana molekula te vaš prijedlog u jednoj ili dvije rečenice."
+  bullet3: Iz kojeg se kuta i u kojem se prikazu promjena i vezana molekula najbolje vide zajedno?
+  answer: "Na vašim slajdovima: slika strukture na kojoj su jasno označeni promijenjeni ostatak i vezana molekula."
+  hint_practice: "Savjet: sliku možete izraditi alatom Protein Imager, https://3dproteinimaging.com/protein-imager/ — upute: https://grok.com/share/c2hhcmQtMw_1ffadda5-6a50-4d55-9683-f5bda9c11d7b"
+
+task5:
+  title: Zadatak 5 — Što bi promjena mogla učiniti?
+  statement: >-
+    Predložite kako bi promjena mogla utjecati na virulenciju ili patogenost bakterije, ili na njezinu otpornost na
+    lijekove.
+  bullet1: Kako bi nova amino kiselina mogla promijeniti kontakte s vezanom molekulom, ili oblik i stabilnost proteina?
+  bullet2: Bi li protein radio bolje, lošije ili samo drukčije, i što bi to značilo za bakteriju?
+  bullet3: Koji vam se ishod čini najvjerojatnijim — jači učinak, slabiji ili nikakav — i zašto?
+  answer: "Na vašim slajdovima: vaš prijedlog u jednoj ili dvije rečenice i argument koji ga podupire."

@@ -13,10 +13,13 @@ pass checks the kit as a whole: the student sequence differs from the reference 
 changes exactly the intended residue, that residue is on the ligand interface (compared in UniProt numbering through
 the step-4 numbering map), nothing in the student material names the organism, the gene, an accession, the PDB id or
 a blacklisted resource, every block and file the teacher notes and the decks draw on is there, and the residues the
-visualisation scripts select exist in the structure. A kit whose PDB author numbering differs from the numbering of
-the reference protein (UniProt) sequence gets a warning and the verdict TENTATIVE. The kit is then filed by its
-verdict: kits/<KIT_ID>/ for PASS, kits/tentative/<KIT_ID>/ for TENTATIVE, kits/failed/<KIT_ID>/ for FAIL; a kit filed
-under tentative/ or failed/ is moved back to kits/<KIT_ID>/ before it is built or validated again. The result goes to
+visualisation scripts select exist in the structure. Three problems a student may find hard to get around give a
+warning and the verdict TENTATIVE: PDB author numbering that differs from the numbering of the reference protein
+(UniProt) sequence (numbering_problem), a UniProt entry without a Function annotation (missing_function), and more
+than one copy of the target protein in the structure (multiple_chains). The Function and Caution texts of the UniProt
+entry are added to the teacher notes. The kit is then filed by its verdict: kits/<KIT_ID>/ for PASS,
+kits/tentative/<warning>/<KIT_ID>/ for TENTATIVE (the first of its warnings in the order above), kits/failed/<KIT_ID>/
+for FAIL; a filed kit is moved back to kits/<KIT_ID>/ before it is built or validated again. The result goes to
 VALIDATION.md in the kit, a one-line verdict per kit to stdout, and a row per kit to kits/index.md. See
 doc/09_make_kit.md.
 """
@@ -37,10 +40,12 @@ from types import ModuleType
 from typing import Any, Callable, Dict, Final, List, Mapping, Optional, Sequence, Set, Tuple
 
 import gemmi
+import requests
 from pptx import Presentation
 
 from baxterlite import __version__
 from baxterlite import kitstate
+from baxterlite.cache import DEFAULT_CACHE, ResponseCache
 from baxterlite.dna import translate
 from baxterlite.log import get_logger
 
@@ -84,16 +89,37 @@ INDEX_HEADER: Final[Tuple[str, ...]] = ("kit", "verdict", "checks", "change", "l
                                         "problem", "validated (UTC)")
 INDEX_INTRO: Final[str] = ("# Kits\n\nOne row per kit built or validated by `scripts/09_make_kit.py`; re-running a kit "
                            "replaces its row. The kit's `VALIDATION.md`, linked from its id, lists every check with "
-                           "the value observed. A PASS kit is in `<KIT_ID>/`, a TENTATIVE kit (its PDB numbering "
-                           "differs from the reference protein sequence) in `tentative/<KIT_ID>/`, a FAIL kit in "
-                           "`failed/<KIT_ID>/`.\n\n")
+                           "the value observed. A PASS kit is in `<KIT_ID>/`, a TENTATIVE kit in "
+                           "`tentative/<warning>/<KIT_ID>/` (`numbering_problem`: its PDB numbering differs from the "
+                           "reference protein sequence; `missing_function`: UniProt has no Function annotation; "
+                           "`multiple_chains`: the structure holds more than one copy of the target protein), a FAIL "
+                           "kit in `failed/<KIT_ID>/`.\n\n")
 PASS: Final[str] = "PASS"
 FAIL: Final[str] = "FAIL"
 TENTATIVE: Final[str] = "TENTATIVE"
 TENTATIVE_DIR: Final[str] = "tentative"
 FAILED_DIR: Final[str] = "failed"
-FILED_DIRS: Final[Tuple[str, ...]] = (TENTATIVE_DIR, FAILED_DIR)
+NUMBERING_PROBLEM: Final[str] = "numbering_problem"
+MISSING_FUNCTION: Final[str] = "missing_function"
+MULTIPLE_CHAINS: Final[str] = "multiple_chains"
+# The warnings in order of precedence: a TENTATIVE kit is filed under the first one it has.
+WARNING_KINDS: Final[Tuple[str, ...]] = (NUMBERING_PROBLEM, MISSING_FUNCTION, MULTIPLE_CHAINS)
 NUMBERING_TITLE: Final[str] = "PDB author numbering matches the numbering of the reference protein (UniProt) sequence"
+FUNCTION_TITLE: Final[str] = "the UniProt entry of the protein describes its function"
+CHAINS_TITLE: Final[str] = "the structure holds a single copy of the target protein"
+UNIPROT_REST: Final[str] = "https://rest.uniprot.org/uniprotkb"
+UNIPROT_ENTRY: Final[str] = "https://www.uniprot.org/uniprotkb"
+UNIPROT_NAMESPACE: Final[str] = "uniprot"
+FUNCTION_CACHE_KIND: Final[str] = "function"
+HTTP_TIMEOUT: Final[float] = 60.0
+FUNCTION_COMMENT: Final[str] = "FUNCTION"
+CAUTION_COMMENT: Final[str] = "CAUTION"
+FUNCTION_START: Final[str] = "<!-- uniprot-function: written by scripts/09_make_kit.py -->"
+FUNCTION_END: Final[str] = "<!-- /uniprot-function -->"
+FUNCTION_SECTION_RE: Final[re.Pattern[str]] = re.compile(re.escape(FUNCTION_START) + r".*?" + re.escape(FUNCTION_END)
+                                                         + r"\n*", re.DOTALL)
+# The function section of the teacher notes goes before this heading, or at the end when the notes have none.
+FUNCTION_ANCHOR: Final[str] = "## Answer key"
 
 
 class CandidatesError(Exception):
@@ -409,6 +435,12 @@ class Validation:
         if not self.passed:
             return FAIL
         return TENTATIVE if self.warnings else PASS
+
+    @property
+    def category(self) -> Optional[str]:
+        """The warning a TENTATIVE kit is filed under: the first of WARNING_KINDS it has."""
+        names = {caution.name for caution in self.warnings}
+        return next((kind for kind in WARNING_KINDS if kind in names), None)
 
     @property
     def count(self) -> str:
@@ -918,7 +950,148 @@ def numbering_warning(state: Mapping[str, Any]) -> Optional[Caution]:
                 f"{protein.get('accession')} in {len(differing)} of {len(runs)} run(s) of the numbering map: "
                 f"{shown(differing)}{mutated}. Residue numbers taken from the structure (viewer, teacher notes, "
                 f"literature) and from the translated sequence will not agree; review the kit before use")
-    return Caution("numbering", NUMBERING_TITLE, observed)
+    return Caution(NUMBERING_PROBLEM, NUMBERING_TITLE, observed)
+
+
+def fetch_function_comments(accession: str, cache_dir: Optional[Path] = DEFAULT_CACHE) -> Dict[str, List[str]]:
+    """The texts of the FUNCTION and CAUTION comments of a UniProtKB entry, keyed by comment type, from
+    `<cache_dir>/uniprot/function/<ACC>.json` or from the REST API."""
+    cache = ResponseCache(cache_dir, namespace=UNIPROT_NAMESPACE)
+    texts = cache.get(FUNCTION_CACHE_KIND, accession)
+    if texts is not None:
+        return texts
+    params = {"fields": "cc_function,cc_caution"}
+    response = requests.get(f"{UNIPROT_REST}/{accession}.json", params=params, timeout=HTTP_TIMEOUT)
+    response.raise_for_status()
+    texts = {FUNCTION_COMMENT: [], CAUTION_COMMENT: []}
+    for comment in response.json().get("comments") or []:
+        kind = comment.get("commentType")
+        if kind in texts:
+            texts[kind] += [str(text["value"]).strip() for text in comment.get("texts") or [] if text.get("value")]
+    cache.put(FUNCTION_CACHE_KIND, accession, texts)
+    return texts
+
+
+def function_section(accession: str, texts: Mapping[str, Sequence[str]]) -> str:
+    """The teacher-notes section quoting what the Function section of the UniProt entry says."""
+    link = f"[{accession}]({UNIPROT_ENTRY}/{accession}/entry)"
+    lines = [FUNCTION_START, "## UniProt function annotation", "",
+             f"What the *Function* section of UniProt {link} says, the first place a student looks for the role of "
+             f"the gene product (Task 2).", ""]
+    functions = texts.get(FUNCTION_COMMENT) or []
+    if functions:
+        for text in functions:
+            lines += [f"> {text}", ""]
+    else:
+        lines += ["**None.** UniProt has no Function annotation for this entry: the student will find no coherent "
+                  "description of the protein's role there and has to infer it from the protein name, the "
+                  "homologues, the domains or the literature. Grade Task 2 accordingly.", ""]
+    for text in texts.get(CAUTION_COMMENT) or []:
+        lines += [f"**Caution** (shown in the same section): {text}", ""]
+    lines.append(FUNCTION_END)
+    return "\n".join(lines) + "\n\n"
+
+
+def write_function_notes(kit_dir: Path, accession: str, texts: Mapping[str, Sequence[str]]) -> Optional[Path]:
+    """Put the UniProt function section into the teacher notes, replacing the one an earlier run wrote."""
+    path = kit_dir / NOTES_FILE
+    if not path.is_file():
+        return None
+    notes = FUNCTION_SECTION_RE.sub("", path.read_text(encoding="utf-8"))
+    section = function_section(accession, texts)
+    at = notes.find(f"\n{FUNCTION_ANCHOR}\n")
+    if at < 0:
+        notes = notes.rstrip("\n") + "\n\n" + section
+    else:
+        notes = notes[:at + 1] + section + notes[at + 1:]
+    path.write_text(notes.rstrip("\n") + "\n", encoding="utf-8")
+    return path
+
+
+def function_warning(kit_dir: Path, state: Mapping[str, Any], log: logging.Logger) -> Optional[Caution]:
+    """A warning when the UniProt entry has no Function annotation; its Function and Caution texts go into the
+    teacher notes either way. When UniProt cannot be reached the warning is not given, and the log says so."""
+    accession = (state.get("protein") or {}).get("accession")
+    if not accession:
+        observed = "the protein block names no UniProt accession, so there is no Function annotation to look up"
+        return Caution(MISSING_FUNCTION, FUNCTION_TITLE, observed)
+    try:
+        texts = fetch_function_comments(accession)
+    except (requests.RequestException, ValueError) as err:
+        msg = f"{state['kit_id']}: cannot fetch the UniProt function annotation of {accession}: {err}"
+        log.warning(msg)
+        return None
+    write_function_notes(kit_dir, accession, texts)
+    if texts.get(FUNCTION_COMMENT):
+        return None
+    cautions = texts.get(CAUTION_COMMENT) or []
+    shown_cautions = f"; its Function section shows only the caution {' '.join(cautions)!r}" if cautions else ""
+    observed = (f"UniProt {accession} has no Function annotation{shown_cautions}. A student looking up the role of "
+                f"the gene product finds no coherent description there; see the UniProt function annotation in "
+                f"{NOTES_FILE}")
+    return Caution(MISSING_FUNCTION, FUNCTION_TITLE, observed)
+
+
+def target_subchains(structure: gemmi.Structure, label_asym_id: str) -> List[str]:
+    """The label_asym_ids of every copy of the entity that holds `label_asym_id`."""
+    for entity in structure.entities:
+        if label_asym_id in entity.subchains:
+            return list(entity.subchains)
+    return [label_asym_id]
+
+
+def chains_warning(kit_dir: Path, state: Mapping[str, Any]) -> Optional[Caution]:
+    """A warning when the first model of the structure holds more than one copy of the target protein; it lists
+    the copies the chosen ligand contacts, since each of them may show the ligand bound."""
+    ligand = block(state, "ligand")
+    protein = state.get("protein") or {}
+    label_asym_id = (ligand.get("target_entity") or {}).get("label_asym_id") or protein.get("label_asym_id")
+    if not label_asym_id:
+        return None
+    structure = gemmi.read_structure(str(structure_path(kit_dir, state)))
+    model = structure[0]
+    subchains = set(target_subchains(structure, label_asym_id))
+    copies = sorted({chain.name for chain in model for residue in chain if residue.subchain in subchains})
+    if len(copies) < 2:
+        return None
+    chosen = ligand.get("chosen") or {}
+    cutoff = float(ligand.get("cutoff_angstrom") or 4.5)
+    bound: Set[str] = set()
+    if chosen.get("entity_type") == "non-polymer" and chosen.get("id"):
+        # No crystal cell: only contacts within the deposited model count, not those with symmetry mates.
+        search = gemmi.NeighborSearch(model, gemmi.UnitCell(), 6).populate()
+        for chain in model:
+            for residue in chain:
+                if residue.name != chosen["id"]:
+                    continue
+                for atom in residue:
+                    for mark in search.find_atoms(atom.pos, "\0", radius=cutoff):
+                        cra = mark.to_cra(model)
+                        if cra.residue.subchain in subchains:
+                            bound.add(cra.chain.name)
+    with_ligand = (f"; ligand {chosen['id']} is bound to chain(s) {', '.join(sorted(bound))}" if bound else "")
+    observed = (f"the structure holds {len(copies)} copies of the target protein (chains {', '.join(copies)})"
+                f"{with_ligand}; the kit uses chain {ligand.get('target_chain') or protein.get('chain')}. A student "
+                f"opening the entry may not know which copy and which ligand to look at")
+    return Caution(MULTIPLE_CHAINS, CHAINS_TITLE, observed)
+
+
+def kit_warnings(kit_dir: Path, state: Mapping[str, Any], log: logging.Logger) -> List[Caution]:
+    """The warnings of a kit in the order of WARNING_KINDS; a warning that cannot be checked is logged and left out."""
+    found: List[Caution] = []
+    funcs: Tuple[Callable[[], Optional[Caution]], ...] = (lambda: numbering_warning(state),
+                                                          lambda: function_warning(kit_dir, state, log),
+                                                          lambda: chains_warning(kit_dir, state))
+    for kind, func in zip(WARNING_KINDS, funcs):
+        try:
+            caution = func()
+        except Exception as err:
+            msg = f"{state['kit_id']}: the {kind} warning could not be checked: {type(err).__name__}: {err}"
+            log.warning(msg)
+            continue
+        if caution is not None:
+            found.append(caution)
+    return found
 
 
 CHECKS: Final[Tuple[Tuple[str, str], ...]] = (
@@ -966,8 +1139,7 @@ def validate_kit(kit_dir: Path, langs: Sequence[str] = ()) -> Validation:
         "decks": lambda: check_decks(kit_dir, state, langs),
         "visualisation_residues": lambda: check_visualisation_residues(kit_dir, state)}
     checks = [run_check(name, title, funcs[name]) for name, title in CHECKS]
-    caution = numbering_warning(state)
-    warnings = [caution] if caution is not None else []
+    warnings = kit_warnings(kit_dir, state, logging.getLogger(LOGGER_NAME))
     return Validation(state["kit_id"], checks, kit_summary(kit_dir, state), warnings)
 
 
@@ -1106,12 +1278,14 @@ def update_index(root: Path, validations: Sequence[Validation], timestamp: str) 
 # ---------------------------------------------------------------------------------------------------------------
 
 def filed_copies(root: Path, kit_id: str) -> List[Path]:
-    """The copies of a kit under `<root>/tentative/` and `<root>/failed/`."""
-    return [root / name / kit_id for name in FILED_DIRS if (root / name / kit_id).is_dir()]
+    """The copies of a kit under `<root>/tentative/<warning>/`, `<root>/failed/`, and `<root>/tentative/` (where
+    TENTATIVE kits were filed before the warnings had their own directories)."""
+    dirs = [root / TENTATIVE_DIR / kind for kind in WARNING_KINDS] + [root / FAILED_DIR, root / TENTATIVE_DIR]
+    return [directory / kit_id for directory in dirs if (directory / kit_id).is_dir()]
 
 
 def unfile_kit(root: Path, kit_id: str, log: logging.Logger) -> Path:
-    """Move a kit filed under tentative/ or failed/ back to `<root>/<KIT_ID>`, where the stage scripts expect it."""
+    """Move a filed kit back to `<root>/<KIT_ID>`, where the stage scripts expect it."""
     kit_dir = root / kit_id
     copies = filed_copies(root, kit_id)
     if kit_dir.exists():
@@ -1129,10 +1303,12 @@ def unfile_kit(root: Path, kit_id: str, log: logging.Logger) -> Path:
     return kit_dir
 
 
-def file_kit(root: Path, kit_id: str, verdict: str, log: logging.Logger) -> Path:
-    """Move `<root>/<KIT_ID>` to the directory of its verdict and return where the kit now is."""
+def file_kit(root: Path, kit_id: str, verdict: str, log: logging.Logger, category: Optional[str] = None) -> Path:
+    """Move `<root>/<KIT_ID>` to the directory of its verdict (for a TENTATIVE kit, the subdirectory of its warning
+    `category`) and return where the kit now is."""
     kit_dir = root / kit_id
-    subdir = {TENTATIVE: TENTATIVE_DIR, FAIL: FAILED_DIR}.get(verdict)
+    tentative = Path(TENTATIVE_DIR, category) if category else Path(TENTATIVE_DIR)
+    subdir = {TENTATIVE: tentative, FAIL: Path(FAILED_DIR)}.get(verdict)
     if subdir is None or not kit_dir.is_dir():
         return kit_dir
     destination = root / subdir / kit_id
@@ -1207,17 +1383,19 @@ def main(argv: Optional[List[str]] = None) -> int:
         extra = build_check(build)
         if extra is not None:
             validation.checks.insert(0, extra)
-        kit_dir = file_kit(args.root, kit_id, validation.verdict, log)
+        kit_dir = file_kit(args.root, kit_id, validation.verdict, log, validation.category)
         if kit_dir.parent != args.root:
-            validation.location = kit_dir.parent.name
+            validation.location = kit_dir.parent.relative_to(args.root).as_posix()
         timestamp = kitstate.utc_now()
         write_validation(kit_dir, validation, timestamp)
         validations.append(validation)
         print(verdict_line(validation, build), flush=True)
     index = update_index(args.root, validations, kitstate.utc_now())
     passed = sum(validation.passed for validation in validations)
-    tentative = sum(validation.verdict == TENTATIVE for validation in validations)
-    msg = f"{passed} of {len(validations)} kit(s) passed validation, {tentative} of them tentative; see {index}"
+    tentative = [validation.category for validation in validations if validation.verdict == TENTATIVE]
+    breakdown = ", ".join(f"{tentative.count(kind)} {kind}" for kind in WARNING_KINDS if kind in tentative)
+    msg = (f"{passed} of {len(validations)} kit(s) passed validation, {len(tentative)} of them tentative"
+           f"{f' ({breakdown})' if breakdown else ''}; see {index}")
     log.info(msg)
     return 0 if passed == len(validations) else 1
 

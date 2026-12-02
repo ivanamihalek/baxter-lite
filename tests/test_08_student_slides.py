@@ -33,7 +33,7 @@ CROATIAN_LETTERS = "čćžšđ"
 UNTRANSLATED: Dict[str, Set[str]] = {}
 EXPECTED_LOCALE = {"zh": ("zh-CN", "Noto Sans CJK SC"), "ja": ("ja-JP", "Noto Sans CJK JP"),
                    "hr": ("hr-HR", "Noto Sans")}
-VALUES = {"code": "", "file": "sequence.fasta", "pdb": "1ABC"}
+VALUES = {"code": "", "pdb": "1ABC"}
 
 
 def load_script() -> ModuleType:
@@ -119,10 +119,10 @@ def i18n_copy(tmp_path: Path) -> Path:
 # ---------------------------------------------------------------------------------------------------------------
 
 @pytest.mark.parametrize("lang", LANGS)
-def test_deck_has_six_slides_in_order(decks: Dict[str, Path], lang: str) -> None:
+def test_deck_has_seven_slides_in_order(decks: Dict[str, Path], lang: str) -> None:
     prs = Presentation(str(decks[lang]))
     strings = ss.load_strings(lang)
-    tasks = [strings[f"{task}.title"] for task in ss.TASKS]
+    tasks = [f"{strings[f'{task}.title']}\n{strings[ss.PRACTICE_SUBTITLES[task]]}" for task in ss.TASKS]
     expected = [strings["title.heading"], strings["instructions.title"], *tasks]
     assert [slide.shapes.title.text_frame.text for slide in prs.slides] == expected
     for slide in prs.slides:
@@ -134,8 +134,12 @@ def test_deck_has_six_slides_in_order(decks: Dict[str, Path], lang: str) -> None
 def test_task_slides_carry_statement_bullets_and_what_to_show(decks: Dict[str, Path], lang: str) -> None:
     prs = Presentation(str(decks[lang]))
     strings = ss.load_strings(lang)
-    for slide, task in zip(list(prs.slides)[2:6], ss.TASKS):
+    for slide, task in zip(list(prs.slides)[2:7], ss.TASKS):
         paragraphs = body_paragraphs(slide)
+        hint = f"{task}.hint{ss.PRACTICE_SUFFIX}"
+        if hint in strings:
+            assert paragraphs[-1].text == strings[hint] and not is_bulleted(paragraphs[-1])
+            paragraphs = paragraphs[:-1]
         assert paragraphs[0].text == ss.fill(ss.statement(strings, task, ss.PRACTICE), VALUES)
         assert not is_bulleted(paragraphs[0]) and not is_bulleted(paragraphs[-1])
         assert 2 <= sum(is_bulleted(paragraph) for paragraph in paragraphs[1:-1]) == len(paragraphs) - 2 <= 3
@@ -176,7 +180,7 @@ def test_forbidden_term_check_passes(decks: Dict[str, Path], exam_decks: Dict[st
 
 
 @pytest.mark.parametrize("lang", LANGS)
-def test_practice_exemption_covers_only_the_task4_statement(decks: Dict[str, Path], lang: str) -> None:
+def test_practice_exemption_covers_only_the_task4_statement_and_hint(decks: Dict[str, Path], lang: str) -> None:
     blacklist = ss.load_blacklist(extra_terms=["1ABC"])
     found = ss.find_forbidden(Presentation(str(decks[lang])), blacklist)
     assert found and all(item.startswith("slide 6:") for item in found)
@@ -187,7 +191,7 @@ def test_practice_exemption_covers_only_the_task4_statement(decks: Dict[str, Pat
 
 
 def test_seeded_deck_fails_the_check(tmp_path: Path) -> None:
-    prs = ss.build_deck(ss.load_strings("en"), ss.LOCALES["en"], "BX-000000", "sequence.fasta", SEQUENCE, ss.EXAM)
+    prs = ss.build_deck(ss.load_strings("en"), ss.LOCALES["en"], "BX-000000", SEQUENCE, ss.EXAM)
     box = prs.slides[1].shapes.add_textbox(Inches(1), Inches(6), Inches(4), Inches(0.5))
     box.text_frame.text = "Start by running blast on the sequence."
     path = tmp_path / "seeded.pptx"
@@ -336,7 +340,7 @@ def test_croatian_letters_round_trip(decks: Dict[str, Path]) -> None:
             if shape.has_text_frame:
                 paragraphs |= {paragraph.text for paragraph in shape.text_frame.paragraphs}
     shown = ss.load_strings("hr")
-    del shown["task4.statement"]
+    del shown["task4.statement"], shown["title.code"]
     strings = [ss.fill(value, VALUES) for key, value in shown.items() if not key.startswith("meta.")]
     assert set(strings) <= paragraphs
     text = "".join(paragraphs)
@@ -363,11 +367,33 @@ def test_mode_sets_the_task4_statement_and_is_recorded(decks: Dict[str, Path], e
     assert body_paragraphs(practice.slides[5])[0].text == ss.fill(strings["task4.statement_practice"], VALUES)
     assert body_paragraphs(exam.slides[5])[0].text == strings["task4.statement"]
     assert "1ABC" in body_paragraphs(practice.slides[5])[0].text and "1ABC" not in all_text(exam_decks[lang])
+    assert body_paragraphs(practice.slides[5])[-1].text == strings["task4.hint_practice"]
+    assert body_paragraphs(exam.slides[5])[-1].text == strings["task4.answer"]
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_practice_task_slides_carry_student_and_team_subtitles(decks: Dict[str, Path], exam_decks: Dict[str, Path],
+                                                               lang: str) -> None:
+    strings = ss.load_strings(lang)
+    practice, exam = list(Presentation(str(decks[lang])).slides), list(Presentation(str(exam_decks[lang])).slides)
+    subtitles = [slide.shapes.title.text_frame.paragraphs[1].text for slide in practice[2:7]]
+    assert subtitles == [strings["practice.student"]] * 4 + [strings["practice.team"]]
+    assert all(len(slide.shapes.title.text_frame.paragraphs) == 1 for slide in exam[2:7])
+    text = all_text(exam_decks[lang])
+    assert strings["practice.student"] not in text and strings["practice.team"] not in text
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_only_exam_title_slide_shows_the_exercise_code(decks: Dict[str, Path], exam_decks: Dict[str, Path],
+                                                        lang: str) -> None:
+    code = ss.fill(ss.load_strings(lang)["title.code"], VALUES)
+    assert code not in all_slide_text(Presentation(str(decks[lang])).slides[0])
+    assert code in all_slide_text(Presentation(str(exam_decks[lang])).slides[0])
 
 
 def test_practice_needs_the_pdb_id() -> None:
     with pytest.raises(ValueError):
-        ss.build_deck(ss.load_strings("en"), ss.LOCALES["en"], "BX-000000", "sequence.fasta", SEQUENCE)
+        ss.build_deck(ss.load_strings("en"), ss.LOCALES["en"], "BX-000000", SEQUENCE)
 
 
 def test_existing_deck_of_the_other_mode_is_an_error(kit: Path) -> None:
@@ -443,5 +469,5 @@ def test_template_option(kit: Path, tmp_path: Path) -> None:
     prs.save(str(template))
     assert run(kit, "--lang", "en", "--template", str(template)) == 0
     deck = Presentation(str(kit / "student" / "exercise_en.pptx"))
-    assert len(deck.slides) == 6
+    assert len(deck.slides) == 7
     assert deck.slide_width == prs.slide_width

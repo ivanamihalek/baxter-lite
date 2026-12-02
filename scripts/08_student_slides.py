@@ -4,18 +4,20 @@
 Usage: python scripts/08_student_slides.py <kit_dir> [--lang en|es|zh|ja|hr|all ...] [--mode practice|exam]
                                            [--template FILE] [--font NAME] [-o DIR] [--check] [--force] [--verbose]
 
-From kit.json the script reads only the kit id, the PDB id and the name of the student sequence file
-(`snv.student_fasta`, default student/sequence.fasta); nothing else, so nothing else can leak into the deck. The six
-slides (title, instructions with the sequence itself, the four tasks) are built with python-pptx from the strings in
+From kit.json the script reads only the kit id, the PDB id and the location of the student sequence file
+(`snv.student_fasta`, default student/sequence.fasta); nothing else, so nothing else can leak into the deck. The deck
+shows the sequence itself and does not refer to the file. The seven slides (title, instructions with the sequence, the
+five tasks) are built with python-pptx from the strings in
 i18n/<lang>.yaml, one deck per language, written to student/exercise_<lang>.pptx. The students answer by adding
-their own slides to the deck. The title slide shows an opaque exercise code derived from the kit id, never the kit
-id itself, because the kit id is a PDB id.
+their own slides to the deck. In exam mode the title slide shows an opaque exercise code derived from the kit id,
+never the kit id itself, because the kit id is a PDB id; in practice mode it shows no code.
 
-Two modes. In practice mode (the default) Task 4 names the PDB identifier of the structure to use; in exam mode it
-asks the student to find a structure, and no deck may contain the PDB id. The mode is recorded in the deck's core
-properties (`category`). Every deck is checked against the blacklist in data/forbidden_terms.yaml before it is
-written; in practice mode only the Task 4 statement that names the structure is exempt. --check runs the same check
-on decks already on disk. Apart from a provenance record, kit.json is left unchanged. See doc/08_student_slides.md.
+Two modes. In practice mode (the default) Task 4 names the PDB identifier of the structure to use and hints at a
+visualisation tool (highlighted in red), Tasks 1-4 carry a "Student:" subtitle for the name of the team member who does the task, and
+Task 5 a "Team work" subtitle; in exam mode Task 4 asks the student to find a structure, and no deck may contain the
+PDB id. The mode is recorded in the deck's core properties (`category`). Every deck is checked against the blacklist
+in data/forbidden_terms.yaml before it is written; in practice mode only the practice-only Task 4 statement and hint
+(the `*_practice` strings) are exempt. --check runs the same check on decks already on disk. Apart from a provenance record, kit.json is left unchanged. See doc/08_student_slides.md.
 """
 
 import argparse
@@ -32,6 +34,7 @@ from typing import Any, Dict, Final, Iterator, List, Mapping, Optional, Sequence
 import yaml
 from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE, PP_PLACEHOLDER
+from pptx.dml.color import RGBColor
 from pptx.enum.text import MSO_AUTO_SIZE
 from pptx.oxml.ns import qn
 from pptx.slide import Slide, SlideLayout
@@ -56,6 +59,7 @@ PRACTICE_SUFFIX: Final[str] = "_practice"
 NUCLEOTIDE_RE: Final[re.Pattern[str]] = re.compile(r"[ACGTN]+")
 DECK_NAME_RE: Final[re.Pattern[str]] = re.compile(r"exercise_(?P<lang>[a-z]{2})\.pptx")
 AUTHOR: Final[str] = "Baxter-lite"
+HIGHLIGHT: Final[RGBColor] = RGBColor(0xC0, 0x00, 0x00)
 
 
 @dataclass(frozen=True)
@@ -74,8 +78,12 @@ LOCALES: Final[Dict[str, Locale]] = {"en": Locale("en", "en-GB", "Noto Sans", Fa
                                      "ja": Locale("ja", "ja-JP", "Noto Sans CJK JP", True),
                                      "hr": Locale("hr", "hr-HR", "Noto Sans", False)}
 ALL_LANGS: Final[str] = "all"
-TASKS: Final[Tuple[str, ...]] = ("task1", "task2", "task3", "task4")
-PLACEHOLDERS: Final[Tuple[str, ...]] = ("code", "file", "pdb")
+TASKS: Final[Tuple[str, ...]] = ("task1", "task2", "task3", "task4", "task5")
+# The subtitle of each task slide in practice mode: a line for the student's name, or the note that it is team work.
+PRACTICE_SUBTITLES: Final[Dict[str, str]] = {"task1": "practice.student", "task2": "practice.student",
+                                             "task3": "practice.student", "task4": "practice.student",
+                                             "task5": "practice.team"}
+PLACEHOLDERS: Final[Tuple[str, ...]] = ("code", "pdb")
 PLACEHOLDER_RE: Final[re.Pattern[str]] = re.compile(r"\{(\w+)\}")
 BULLET_KEY_RE: Final[re.Pattern[str]] = re.compile(r"bullet(\d+)")
 # A blacklisted term matches only where it is not glued to other Latin letters or digits; CJK is a boundary.
@@ -324,14 +332,16 @@ def write_lines(shape: Any, lines: Sequence[Tuple[str, int, int, bool, bool]], l
 
 
 def add_title_slide(prs: Presentation, layout: SlideLayout, strings: Mapping[str, str], values: Mapping[str, str],
-                    locale: Locale, font: str, resize: bool) -> None:
+                    locale: Locale, font: str, resize: bool, mode: str = PRACTICE) -> None:
+    """The title slide: heading, subtitle and the sequence line; in exam mode also the exercise code."""
     slide = prs.slides.add_slide(layout)
     title = placeholder(slide, (PP_PLACEHOLDER.CENTER_TITLE, PP_PLACEHOLDER.TITLE))
     subtitle = placeholder(slide, (PP_PLACEHOLDER.SUBTITLE,))
     write_lines(title, [(strings["title.heading"], SIZES["heading"], 0, True, False)], locale, font)
-    lines = [(strings["title.subtitle"], SIZES["subtitle"], 0, False, False),
-             (fill(strings["title.code"], values), SIZES["subline"], 0, False, False),
-             (fill(strings["title.sequence"], values), SIZES["subline"], 0, False, False)]
+    lines = [(strings["title.subtitle"], SIZES["subtitle"], 0, False, False)]
+    if mode != PRACTICE:
+        lines.append((fill(strings["title.code"], values), SIZES["subline"], 0, False, False))
+    lines.append((fill(strings["title.sequence"], values), SIZES["subline"], 0, False, False))
     write_lines(subtitle, lines, locale, font)
     if resize:
         for shape, box in zip((title, subtitle), TITLE_SLIDE_BOXES):
@@ -340,12 +350,16 @@ def add_title_slide(prs: Presentation, layout: SlideLayout, strings: Mapping[str
 
 def add_content_slide(prs: Presentation, layout: SlideLayout, heading: str,
                       lines: Sequence[Tuple[str, int, int, bool, bool]], locale: Locale, font: str,
-                      resize: bool) -> Tuple[Slide, Any]:
-    """One slide: a title and a body of (text, size, level, bold, bulleted) lines; returns the slide and its body."""
+                      resize: bool, subtitle: str = "") -> Tuple[Slide, Any]:
+    """One slide: a title, optionally with a subtitle line under it, and a body of (text, size, level, bold, bulleted)
+    lines; returns the slide and its body."""
     slide = prs.slides.add_slide(layout)
     title = placeholder(slide, (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE))
     body = placeholder(slide, (PP_PLACEHOLDER.BODY, PP_PLACEHOLDER.OBJECT))
-    write_lines(title, [(heading, SIZES["title"], 0, True, False)], locale, font)
+    title_lines = [(heading, SIZES["title"], 0, True, False)]
+    if subtitle:
+        title_lines.append((subtitle, SIZES["subline"], 0, False, False))
+    write_lines(title, title_lines, locale, font)
     write_lines(body, lines, locale, font)
     if resize:
         for shape, box in zip((title, body), CONTENT_SLIDE_BOXES):
@@ -409,11 +423,28 @@ def statement(strings: Mapping[str, str], task: str, mode: str) -> str:
 
 def task_lines(strings: Mapping[str, str], task: str, mode: str,
                values: Mapping[str, str]) -> List[Tuple[str, int, int, bool, bool]]:
-    """The statement, the guidance questions as bullets, and what the answer slides should show."""
+    """The statement, the guidance questions as bullets, what the answer slides should show, and in practice mode
+    the hint, where the task has one."""
     lines = [(fill(statement(strings, task, mode), values), SIZES["statement"], 0, True, False)]
     lines += [(item, SIZES["bullet"], 1, False, True) for item in bullets(strings, task)]
     lines.append((strings[f"{task}.answer"], SIZES["answer"], 0, False, False))
+    hint = f"{task}.hint{PRACTICE_SUFFIX}"
+    if mode == PRACTICE and hint in strings:
+        lines.append((fill(strings[hint], values), SIZES["instruction"], 0, False, False))
     return lines
+
+
+def highlight_hint(body: Any, strings: Mapping[str, str], task: str, mode: str) -> None:
+    """In practice mode, the hint (the last paragraph of the task body, where the task has one) in red."""
+    if mode != PRACTICE or f"{task}.hint{PRACTICE_SUFFIX}" not in strings:
+        return
+    for run in body.text_frame.paragraphs[-1].runs:
+        run.font.color.rgb = HIGHLIGHT
+
+
+def task_subtitle(strings: Mapping[str, str], task: str, mode: str) -> str:
+    """The subtitle under the task title: in practice mode "Student:" or "Team work", in exam mode none."""
+    return strings[PRACTICE_SUBTITLES[task]] if mode == PRACTICE else ""
 
 
 def set_core_properties(prs: Presentation, strings: Mapping[str, str], code: str, locale: Locale, mode: str) -> None:
@@ -436,10 +467,9 @@ def set_core_properties(prs: Presentation, strings: Mapping[str, str], code: str
     props.modified = now
 
 
-def build_deck(strings: Mapping[str, str], locale: Locale, code: str, sequence_name: str, sequence: str,
-               mode: str = PRACTICE, pdb_id: str = "", template: Optional[Path] = None,
-               font: Optional[str] = None) -> Presentation:
-    """The six slides in order: title, instructions with the sequence, tasks 1-4."""
+def build_deck(strings: Mapping[str, str], locale: Locale, code: str, sequence: str, mode: str = PRACTICE,
+               pdb_id: str = "", template: Optional[Path] = None, font: Optional[str] = None) -> Presentation:
+    """The seven slides in order: title, instructions with the sequence, tasks 1-5."""
     if mode == PRACTICE and not pdb_id:
         msg = "a practice deck names the PDB id in Task 4; pdb_id is required"
         raise ValueError(msg)
@@ -447,12 +477,14 @@ def build_deck(strings: Mapping[str, str], locale: Locale, code: str, sequence_n
     title_layout, content_layout = pick_layouts(prs)
     font = font or locale.font
     resize = template is None
-    values = {"code": code, "file": sequence_name, "pdb": pdb_id}
-    add_title_slide(prs, title_layout, strings, values, locale, font, resize)
+    values = {"code": code, "pdb": pdb_id}
+    add_title_slide(prs, title_layout, strings, values, locale, font, resize, mode)
     add_instructions_slide(prs, content_layout, strings, values, sequence, locale, font, resize)
     for task in TASKS:
-        add_content_slide(prs, content_layout, strings[f"{task}.title"], task_lines(strings, task, mode, values),
-                          locale, font, resize)
+        _, body = add_content_slide(prs, content_layout, strings[f"{task}.title"],
+                                    task_lines(strings, task, mode, values), locale, font, resize,
+                                    task_subtitle(strings, task, mode))
+        highlight_hint(body, strings, task, mode)
     set_core_properties(prs, strings, code, locale, mode)
     return prs
 
@@ -515,10 +547,11 @@ def deck_mode(prs: Presentation) -> str:
 
 
 def exempt_texts(strings: Mapping[str, str], mode: str, values: Mapping[str, str]) -> List[str]:
-    """Text a deck may hold in spite of the blacklist: in practice mode, the statements that name the structure."""
+    """Text a deck may hold in spite of the blacklist: in practice mode, the practice-only strings (the statement
+    that names the structure, the hint that names a visualisation tool)."""
     if mode != PRACTICE:
         return []
-    return [fill(value, values) for key, value in strings.items() if key.endswith(f".statement{PRACTICE_SUFFIX}")]
+    return [fill(value, values) for key, value in strings.items() if key.endswith(PRACTICE_SUFFIX)]
 
 
 def find_forbidden(prs: Presentation, blacklist: Blacklist, exempt: Sequence[str] = ()) -> List[str]:
@@ -553,10 +586,6 @@ def deck_path(out_dir: Path, lang: str) -> Path:
 def kit_terms(state: Mapping[str, Any]) -> List[str]:
     """Kit-specific text no deck may contain: the kit id and the PDB id it is built from."""
     return sorted({state["kit_id"], state["pdb_id"]})
-
-
-def sequence_name(state: Mapping[str, Any]) -> str:
-    return Path((state.get("snv") or {}).get("student_fasta") or DEFAULT_SEQUENCE).name
 
 
 def existing_mode(path: Path) -> Optional[str]:
@@ -612,7 +641,8 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
                         help=f"deck language, repeatable: {', '.join(LOCALES)} or {ALL_LANGS} (default en; "
                              f"with --check, every deck present)")
     parser.add_argument("--mode", choices=MODES, default=PRACTICE,
-                        help="practice: Task 4 names the PDB id of the structure; exam: the student finds a structure "
+                        help="practice: Task 4 names the PDB id of the structure and a visualisation tool, and the "
+                             "task slides carry Student/Team work subtitles; exam: the student finds a structure "
                              "(default practice; --check reads the mode from each deck)")
     parser.add_argument("--template", type=Path, help="a .pptx whose layouts and theme to use (its slides are dropped)")
     parser.add_argument("--font", help="font for every language, instead of the per-language default")
@@ -636,7 +666,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 2
     blacklist = load_blacklist(extra_terms=kit_terms(state))
     code = exercise_code(state["kit_id"])
-    values = {"code": code, "file": sequence_name(state), "pdb": state["pdb_id"]}
+    values = {"code": code, "pdb": state["pdb_id"]}
     if args.check:
         return check_decks(out_dir, langs, blacklist, values, log)
     langs = langs or [REFERENCE_LANG]
@@ -662,8 +692,8 @@ def main(argv: Optional[List[str]] = None) -> int:
             continue
         try:
             strings = load_strings(lang)
-            prs = build_deck(strings, LOCALES[lang], code, values["file"], sequence, args.mode, state["pdb_id"],
-                             args.template, args.font)
+            prs = build_deck(strings, LOCALES[lang], code, sequence, args.mode, state["pdb_id"], args.template,
+                             args.font)
         except (I18nError, TemplateError) as err:
             log.error(str(err))
             return 1

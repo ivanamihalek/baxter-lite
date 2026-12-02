@@ -5,7 +5,7 @@ stage scripts of steps 0 and 2–8 in order, for one PDB entry or for every
 entry of a candidate list. It is also the **gate**: after the build, a
 validation pass checks that the kit *as a whole* is coherent, writes the
 result to the kit's `VALIDATION.md`, and files the kit by its verdict:
-`kits/<KIT_ID>/` (PASS), `kits/tentative/<KIT_ID>/` (TENTATIVE) or
+`kits/<KIT_ID>/` (PASS), `kits/tentative/<warning>/<KIT_ID>/` (TENTATIVE) or
 `kits/failed/<KIT_ID>/` (FAIL).
 
 Each stage script checks its own work. Nothing else checks that the sequence
@@ -14,9 +14,10 @@ base really sits in the codon of the residue the teacher notes discuss, that
 the residue really is at the ligand interface, and that nothing in the student
 material gives the answer away. A kit that fails any of these looks completely
 normal and wastes a classroom hour. Every check below therefore **fails the
-kit**. The one warning, a PDB numbering that differs from the reference
-protein sequence, does not fail it but makes it TENTATIVE (see *Numbering
-warning and filing by verdict*).
+kit**. Three warnings do not fail it but make it TENTATIVE: a PDB numbering
+that differs from the reference protein sequence, a UniProt entry without a
+Function annotation, and more than one copy of the target protein in the
+structure (see *Warnings and filing by verdict*).
 
 ## Usage
 
@@ -54,11 +55,12 @@ python scripts/09_make_kit.py --pdb 4EV4 --validate-only
 Outputs:
 
 * the kit tree (see `README.md`), as written by the stages, in `kits/<KIT_ID>/`,
-  `kits/tentative/<KIT_ID>/` or `kits/failed/<KIT_ID>/` by its verdict;
+  `kits/tentative/<warning>/<KIT_ID>/` or `kits/failed/<KIT_ID>/` by its verdict;
+* the UniProt Function and Caution texts, added to the kit's teacher notes;
 * `VALIDATION.md` in the kit, one line per check and a line per warning (format below);
 * one verdict line per kit on **stdout**, e.g.
   `5NJB: PASS, 12/12 checks passed`,
-  `4EV4: TENTATIVE, 11/11 checks passed; warning: numbering; filed under tentative/` or
+  `4EV4: TENTATIVE, 11/11 checks passed; warning: numbering_problem; filed under tentative/numbering_problem/` or
   `7LR9: FAIL, 0/12 checks passed; build stopped at scripts/05_fetch_cds.py (NCBI E-utilities require a contact address: …); filed under failed/`.
   Everything else (the stages' own logs and output) goes to stderr;
 * `kits/index.md`, a table of every kit built or validated so far.
@@ -211,14 +213,16 @@ The student **FASTA header** must not contain the PDB id either. Step 6
 therefore writes the kit's exercise code (`>BX-B42A25`), not the kit id (see
 `doc/06_make_snv.md`, *The neutral header*).
 
-## Numbering warning and filing by verdict
+## Warnings and filing by verdict
+
+### `numbering_problem`
 
 After the checks, the pass compares the **PDB author numbering** of the chain
 with the numbering of the **reference protein sequence** (UniProt
 `protein.accession`), run by run through the step-4 numbering map
 `protein.mapping`. When, in any run that is in UniProt, the author numbers are
 not the UniProt positions (a shift, an insertion code such as `140A`, a family
-numbering such as Ambler or BBL), the kit gets the warning `numbering`. Runs
+numbering such as Ambler or BBL), the kit gets the warning `numbering_problem`. Runs
 not in UniProt (expression tags, `"uniprot": null`) have no reference number
 and are left out. The observed value lists the differing runs and, from
 `snv.numbering`, the mutated residue in all three systems, e.g.
@@ -232,17 +236,50 @@ itself has the same number in both (1KZN: author 77 = UniProt 77, but
 insertions 82A–82D further on), since the notes discuss other residues too.
 A teacher should review it before use.
 
+### `missing_function`
+
+The pass looks up the comments of the UniProt entry `protein.accession`
+(`https://rest.uniprot.org/uniprotkb/<ACC>.json?fields=cc_function,cc_caution`,
+cached under `.cache/uniprot/function/<ACC>.json`). Its *Function* and
+*Caution* texts, the ones the UniProt page shows in its Function section, are
+written into `teacher/teacher_notes.md` as the section *UniProt function
+annotation*, before *Answer key*, between the markers
+`<!-- uniprot-function: … -->` and `<!-- /uniprot-function -->`; a re-run
+replaces the section, and a re-run of step 7 drops it until this script runs
+again. When the entry has no Function text, the kit gets the warning
+`missing_function`: a student asked for the role of the gene product (Task 2)
+finds no coherent description there. 1KLL is an example: its Function section
+holds only the automatic caution *Lacks conserved residue(s) required for the
+propagation of feature annotation*. A kit without a UniProt accession gets the
+warning too. When UniProt cannot be reached, the warning is not given and the
+log says so.
+
+### `multiple_chains`
+
+The pass reads the structure file and counts, in the first model, the chains
+holding a copy of the target entity (the entity of
+`ligand.target_entity.label_asym_id`). With more than one copy, the kit gets
+the warning `multiple_chains`; the observed value also lists the copies that
+the chosen ligand (any residue with its id) contacts within
+`ligand.cutoff_angstrom`, e.g. for 4MUS `the structure holds 2 copies of the
+target protein (chains A, B); ligand LY0 is bound to chain(s) A, B; the kit
+uses chain A`. A newcomer opening the entry may not know which copy and which
+ligand to look at. Only the deposited model counts, not the copies a
+biological assembly or symmetry mates would add.
+
+### Filing
+
 The verdict is then:
 
 | verdict | when | the kit is moved to |
 |---------|------|---------------------|
 | PASS | every check passed, no warning | stays in `kits/<KIT_ID>/` |
-| TENTATIVE | every check passed, with a warning | `kits/tentative/<KIT_ID>/` |
+| TENTATIVE | every check passed, with a warning | `kits/tentative/<warning>/<KIT_ID>/`, `<warning>` the first of `numbering_problem`, `missing_function`, `multiple_chains` the kit has |
 | FAIL | at least one check (or the build) failed | `kits/failed/<KIT_ID>/` |
 
 The stage scripts always work on `kits/<KIT_ID>/`. Before it builds or
-validates a kit, this script therefore moves a kit filed under `tentative/` or
-`failed/` back to `kits/<KIT_ID>/`, and files it again after the pass: fixing
+validates a kit, this script therefore moves a kit filed under `tentative/<warning>/`,
+`failed/` (or, from earlier runs, directly under `tentative/`) back to `kits/<KIT_ID>/`, and files it again after the pass: fixing
 a failed kit and re-running moves it out of `failed/`. Nothing is ever
 deleted. If `kits/<KIT_ID>/` exists and an older copy is also filed, the older
 copy is left where it is with a warning in the log; if the directory a kit
@@ -273,13 +310,13 @@ Each line: `[x]` passed or `[ ]` failed, the check, and what was observed.
 A TENTATIVE kit has, after the checklist, a warnings section:
 
 ```markdown
-**Verdict: TENTATIVE** — 11/11 checks passed, 1 warning(s). Filed under `tentative/`.
+**Verdict: TENTATIVE** — 11/11 checks passed, 1 warning(s). Filed under `tentative/numbering_problem/`.
 …
 ## Warnings
 
 A warning does not fail the kit, but makes it TENTATIVE: it needs a teacher's review before use.
 
-- [!] **numbering** (WARNING) — expected: PDB author numbering matches the numbering of the reference protein (UniProt) sequence. Observed: chain A: the PDB author numbers differ from the positions in UniProt Q6JP75 in 5 of 5 run(s) of the numbering map: author 22–57 = UniProt 27–62, …; mutated residue: author 166 = UniProt 171 = codon 171. …
+- [!] **numbering_problem** (WARNING) — expected: PDB author numbering matches the numbering of the reference protein (UniProt) sequence. Observed: chain A: the PDB author numbers differ from the positions in UniProt Q6JP75 in 5 of 5 run(s) of the numbering map: author 22–57 = UniProt 27–62, …; mutated residue: author 166 = UniProt 171 = codon 171. …
 ```
 
 One line per check in the order of the table above, `[x]`/`[ ]` so that the
@@ -295,7 +332,7 @@ on every run.
 | kit | verdict | checks | change | ligand | organism | gene | decks | problem | validated (UTC) |
 |---|---|---|---|---|---|---|---|---|---|
 | [3ZCB](3ZCB/VALIDATION.md) | PASS | 11/11 | p.Arg147Pro | ATP | Bartonella schoenbuchensis (…) | vbhT | en es hr ja zh | — | 2026-11-29T11:02:17Z |
-| [4EV4](tentative/4EV4/VALIDATION.md) | TENTATIVE | 11/11 | p.Glu171Ala | MER | Serratia fonticola | BLASFC-1 | en es hr ja zh | warning numbering: chain A: the PDB author numbers … | 2026-11-29T11:02:17Z |
+| [4EV4](tentative/numbering_problem/4EV4/VALIDATION.md) | TENTATIVE | 11/11 | p.Glu171Ala | MER | Serratia fonticola | BLASFC-1 | en es hr ja zh | warning numbering_problem: chain A: the PDB author numbers … | 2026-11-29T11:02:17Z |
 | [7LR9](failed/7LR9/VALIDATION.md) | FAIL | 0/12 | — | 8YF | Klebsiella pneumoniae | KPC-2 | — | build: scripts/05_fetch_cds.py: NCBI E-utilities require … | 2026-11-29T10:44:58Z |
 ```
 
@@ -338,7 +375,13 @@ stage raising in batch mode is recorded and the next candidate is still built,
 its section in `VALIDATION.md`, no warning for a matching map with a tag run, a
 warning for an insertion code, that a failed kit goes to `failed/`, comes back
 and moves to `tentative/` once fixed, that a PASS kit stays put, and that an
-older filed copy is never overwritten.
+older filed copy is never overwritten. The UniProt lookup is replaced by a
+stub: the tests check the `missing_function` warning and its directory, that
+`numbering_problem` takes precedence, that the function section enters the
+teacher notes once however often the pass runs, that an unreachable UniProt
+gives no warning, that a second copy of the chain with its ligand gives the
+`multiple_chains` warning, and that kits filed under a warning directory or
+the old `tentative/` are moved back.
 
 ```bash
 python -m pytest tests/test_09_make_kit.py
@@ -394,7 +437,7 @@ the `VALIDATION.md` shown above.
   without the `build` line, so the stage's message is replaced by the
   missing-block failures it caused.
 * The command examples of the earlier steps' docs use `kits/<KIT_ID>`; for a
-  filed kit the directory is `kits/tentative/<KIT_ID>` or
+  filed kit the directory is `kits/tentative/<warning>/<KIT_ID>` or
   `kits/failed/<KIT_ID>`.
 * Kit variants (`1ABC-b`) can be validated and built with `--pdb`, but
   `--from-candidates` always builds the unsuffixed kit of each entry.
